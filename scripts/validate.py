@@ -1,15 +1,23 @@
 """Bloque la publication si les données sont incohérentes."""
 from model import load
 
+MAX_CRITERIA = 3   # par catégorie : la grille ne peut pas gonfler sans fin
+
 
 def check():
-    criteria = {c["id"] for c in load("criteria.json")}
+    grid, categories = load("criteria.json"), {c["id"] for c in load("categories.json")}
+    criteria = {c["id"] for c in grid}
+    for category in categories:
+        shares = [c["share"] for c in grid if c["category"] == category]
+        assert 1 <= len(shares) <= MAX_CRITERIA, f"1 à {MAX_CRITERIA} critères par catégorie : {category}"
+        assert sum(shares) == 100, f"parts différentes de 100 : {category}"
+    assert {c["category"] for c in grid} == categories, "catégorie inconnue"
     scenarios = load("scenarios.json")
     countries = load("countries.json")
     assert sum(s["prior"] for s in scenarios) == 100, "les poids de départ doivent totaliser 100"
     for s in scenarios:
         if s["country_matters"]:
-            assert set(s["weights"]) == criteria, f"critères manquants : {s['id']}"
+            assert set(s["weights"]) == categories, f"catégories manquantes : {s['id']}"
             assert sum(s["weights"].values()) == 100, f"poids différents de 100 : {s['id']}"
     assert len({c["id"] for c in countries}) == len(countries), "pays en double"
     for c in countries:

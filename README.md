@@ -13,6 +13,10 @@ Classement ouvert et réglable de 22 pays selon leur résilience aux risques li�
 
 L'actualité du jour ne change pas l'agriculture d'un pays. Elle peut changer la plausibilité d'un scénario : c'est donc le seul réglage qu'elle touche.
 
+## Quatre catégories, pas plus
+
+Subsistance, Retrait, Société, Technique. Un scénario pondère les catégories, et chaque catégorie répartit 100 % entre ses critères (3 au maximum). Ajouter un critère affine donc sa catégorie sans lui donner plus de poids. Un critère n'entre que s'il distingue vraiment les pays, repose si possible sur une donnée publique et ne répète pas un critère existant.
+
 ## Garde-fous
 
 - Chaque citation est cherchée dans la page d'origine par un script. Si elle est introuvable, l'article ne compte pas. Si la page refuse les robots, il compte et le site l'indique.
@@ -37,8 +41,12 @@ python -m http.server -d site
 
 Python 3.13 et Node (pour un test), sans dépendance à installer.
 
+## Licences
+
+Police Alegreya Sans sous licence SIL OFL (`site/fonts/LICENSE`).
+
 ## Limites
 
-- Les notes des pays et les poids de départ sont des jugements. Prochaine étape : les remplacer par des indicateurs publics sourcés.
+- Huit critères sur neuf et tous les poids sont des jugements. Seule la préparation cyber repose sur une donnée publique (UIT, 2024). Prochaine étape : sourcer les autres.
 - La sélection des articles dépend des recherches de Claude, un modèle d'Anthropic, y compris quand un article parle d'Anthropic.
 - Aucun pays ne protège d'une ASI hostile.

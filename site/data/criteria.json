@@ -2,41 +2,75 @@
  {
   "id": "food",
   "name": "Nourriture et eau",
-  "question": "Le pays peut-il nourrir et abreuver sa population sans importations ?"
+  "question": "Le pays peut-il nourrir et abreuver sa population sans importations ?",
+  "category": "living",
+  "share": 60,
+  "basis": "Jugement, à remplacer par une donnée publique."
  },
  {
   "id": "energy",
   "name": "Énergie et intrants",
-  "question": "Électricité, carburant, engrais disponibles sur place."
+  "question": "Électricité, carburant, engrais disponibles sur place.",
+  "category": "living",
+  "share": 40,
+  "basis": "Jugement, à remplacer par une donnée publique."
  },
  {
   "id": "isolation",
   "name": "Isolement",
-  "question": "Distance des conflits probables et difficulté d'invasion."
+  "question": "Distance des conflits probables et difficulté d'invasion.",
+  "category": "shelter",
+  "share": 50,
+  "basis": "Jugement, à remplacer par une donnée publique."
  },
  {
   "id": "cohesion",
   "name": "Cohésion",
-  "question": "Confiance, institutions solides, faible violence."
+  "question": "Confiance, institutions solides, faible violence.",
+  "category": "society",
+  "share": 50,
+  "basis": "Jugement, à remplacer par une donnée publique."
  },
  {
   "id": "density",
   "name": "Faible pression humaine",
-  "question": "Peu d'habitants par terre cultivable, faible pression migratoire en crise."
+  "question": "Peu d'habitants par terre cultivable, faible pression migratoire en crise.",
+  "category": "shelter",
+  "share": 20,
+  "basis": "Jugement, à remplacer par une donnée publique."
  },
  {
   "id": "autonomy",
   "name": "Autonomie technique",
-  "question": "Capacité à réparer, fabriquer et fonctionner sans numérique mondial."
+  "question": "Capacité à réparer, fabriquer et fonctionner sans numérique mondial ni puces importées.",
+  "category": "craft",
+  "share": 60,
+  "basis": "Jugement, à remplacer par une donnée publique."
  },
  {
   "id": "target",
   "name": "Faible valeur de cible",
-  "question": "Peu de data centers, de puces, de bases ou d'alliances exposées."
+  "question": "Peu de data centers, de puces, de bases ou d'alliances exposées.",
+  "category": "shelter",
+  "share": 30,
+  "basis": "Jugement, à remplacer par une donnée publique."
  },
  {
   "id": "state",
   "name": "État protecteur",
-  "question": "Capacité à redistribuer si le travail perd sa valeur."
+  "question": "Capacité à redistribuer si le travail perd sa valeur.",
+  "category": "society",
+  "share": 50,
+  "basis": "Jugement, à remplacer par une donnée publique."
+ },
+ {
+  "id": "cyber",
+  "name": "Préparation cyber",
+  "question": "Engagement du pays pour protéger ses réseaux et ses services essentiels.",
+  "category": "craft",
+  "share": 40,
+  "basis": "Indice mondial de cybersécurité 2024 de l'UIT. Il mesure des engagements, pas la résistance réelle.",
+  "source": "https://www.itu.int/epublications/publication/global-cybersecurity-index-2024",
+  "unit": "/100"
  }
 ]

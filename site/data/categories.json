@@ -1,0 +1,22 @@
+[
+ {
+  "id": "living",
+  "name": "Subsistance",
+  "question": "De quoi vivre si les échanges s'arrêtent."
+ },
+ {
+  "id": "shelter",
+  "name": "Retrait",
+  "question": "Être loin des conflits, sans foule ni cible."
+ },
+ {
+  "id": "society",
+  "name": "Société",
+  "question": "Tenir ensemble et protéger les plus fragiles."
+ },
+ {
+  "id": "craft",
+  "name": "Technique",
+  "question": "Réparer, fabriquer et résister aux pannes."
+ }
+]

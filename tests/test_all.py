@@ -66,13 +66,21 @@ class Tests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 ingest.merge([{**good, **change}], [], ids, TODAY)
 
+    def test_splitting_a_criterion_changes_nothing(self):
+        """Ajouter un critère identique dans une catégorie ne gonfle pas son thème."""
+        countries, criteria = model.load("countries.json"), model.load("criteria.json")
+        before = model.country_scores(countries, self.scenarios, self.weights([]), criteria)
+        half = [dict(c, share=c["share"] / 2) if c["id"] == "food" else c for c in criteria]
+        half.append(next(c for c in half if c["id"] == "food"))
+        self.assertEqual(before, model.country_scores(countries, self.scenarios, self.weights([]), half))
+
     def test_browser_matches_python(self):
-        countries, weights = model.load("countries.json"), self.weights([])
-        code = ("const m=require('./site/model.js');const [c,s,w]=JSON.parse(process.argv[1]);"
-                "console.log(JSON.stringify(m.scores(c,s,w)))")
-        out = subprocess.run(["node", "-e", code, json.dumps([countries, self.scenarios, weights])],
+        countries, weights, criteria = model.load("countries.json"), self.weights([]), model.load("criteria.json")
+        code = ("const m=require('./site/model.js');const [c,s,w,k]=JSON.parse(process.argv[1]);"
+                "console.log(JSON.stringify(m.scores(c,s,w,k)))")
+        out = subprocess.run(["node", "-e", code, json.dumps([countries, self.scenarios, weights, criteria])],
                              cwd=ROOT, capture_output=True, text=True, check=True).stdout
-        for key, value in model.country_scores(countries, self.scenarios, weights).items():
+        for key, value in model.country_scores(countries, self.scenarios, weights, criteria).items():
             self.assertAlmostEqual(json.loads(out)[key], value, places=1)
 
 

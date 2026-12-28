@@ -14,7 +14,7 @@
 - `probabilities` : un chiffre explicitement publié, avec l'événement exact, l'horizon et l'auteur. Ne jamais le déduire.
 - `quote` : extrait exact de la page, 14 mots au maximum, sans coupure.
 - `summary` : une phrase en français, avec ses propres mots, sans tiret long. Signaler ce qui est contesté.
-- `criterion_idea` : critère pays absent de la grille, sinon chaîne vide.
+- `criterion_idea` : seulement si l'idée n'entre dans aucun critère existant de `site/data/criteria.json`, sinon chaîne vide. Préciser la catégorie visée.
 - Si l'article porte sur Anthropic ou s'appuie sur ses données, le dire dans `summary`.
 - Sources contradictoires sur un fait : ne garder que ce qui est établi.
 - Rien de nouveau : importer une liste vide. C'est un résultat normal.

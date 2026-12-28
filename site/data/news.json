@@ -32,7 +32,7 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": "Préparation cyber des infrastructures essentielles",
+  "criterion_idea": "",
   "check": "ok"
  },
  {
@@ -50,7 +50,7 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": "Dépendance aux puces importées",
+  "criterion_idea": "",
   "check": "ok"
  },
  {

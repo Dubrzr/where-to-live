@@ -14,14 +14,10 @@
   "prior": 25,
   "country_matters": true,
   "weights": {
-   "food": 25,
-   "energy": 20,
-   "isolation": 5,
-   "cohesion": 15,
-   "density": 10,
-   "autonomy": 20,
-   "target": 5,
-   "state": 0
+   "living": 40,
+   "shelter": 15,
+   "society": 15,
+   "craft": 30
   }
  },
  {
@@ -31,14 +27,10 @@
   "prior": 20,
   "country_matters": true,
   "weights": {
-   "food": 20,
-   "energy": 15,
-   "isolation": 25,
-   "cohesion": 10,
-   "density": 5,
-   "autonomy": 5,
-   "target": 20,
-   "state": 0
+   "living": 30,
+   "shelter": 50,
+   "society": 10,
+   "craft": 10
   }
  },
  {
@@ -48,14 +40,10 @@
   "prior": 10,
   "country_matters": true,
   "weights": {
-   "food": 15,
-   "energy": 5,
-   "isolation": 25,
-   "cohesion": 20,
-   "density": 15,
-   "autonomy": 10,
-   "target": 0,
-   "state": 10
+   "living": 20,
+   "shelter": 40,
+   "society": 30,
+   "craft": 10
   }
  },
  {
@@ -65,14 +53,10 @@
   "prior": 25,
   "country_matters": true,
   "weights": {
-   "food": 10,
-   "energy": 10,
-   "isolation": 0,
-   "cohesion": 20,
-   "density": 5,
-   "autonomy": 5,
-   "target": 0,
-   "state": 50
+   "living": 20,
+   "shelter": 5,
+   "society": 70,
+   "craft": 5
   }
  }
 ]

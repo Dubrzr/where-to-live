@@ -10,11 +10,14 @@
    "density": 5,
    "autonomy": 3,
    "target": 4,
-   "state": 4
+   "state": 4,
+   "cyber": 3
   },
   "note": "Excédent alimentaire et éloignement, mais carburant importé.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 82.6
+  }
  },
  {
   "id": "AR",
@@ -27,11 +30,14 @@
    "density": 5,
    "autonomy": 4,
    "target": 4,
-   "state": 2
+   "state": 2,
+   "cyber": 2
   },
   "note": "Nourriture et énergie abondantes, économie et institutions instables.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 51.5
+  }
  },
  {
   "id": "AU",
@@ -44,11 +50,14 @@
    "density": 5,
    "autonomy": 4,
    "target": 1,
-   "state": 4
+   "state": 4,
+   "cyber": 5
   },
   "note": "Très résiliente, mais alliée militaire des États-Unis.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 96.2
+  }
  },
  {
   "id": "UY",
@@ -61,11 +70,14 @@
    "density": 5,
    "autonomy": 3,
    "target": 5,
-   "state": 3
+   "state": 3,
+   "cyber": 4
   },
   "note": "Exportateur alimentaire stable, petit entre deux géants.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 94.7
+  }
  },
  {
   "id": "PY",
@@ -78,11 +90,14 @@
    "density": 5,
    "autonomy": 2,
    "target": 5,
-   "state": 1
+   "state": 1,
+   "cyber": 3
   },
   "note": "Nourriture et hydroélectricité, institutions faibles, enclavé.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 74.9
+  }
  },
  {
   "id": "IS",
@@ -95,11 +110,14 @@
    "density": 5,
    "autonomy": 2,
    "target": 3,
-   "state": 4
+   "state": 4,
+   "cyber": 5
   },
   "note": "Énergie locale et cohésion, cultures limitées.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 98.8
+  }
  },
  {
   "id": "IE",
@@ -112,11 +130,14 @@
    "density": 4,
    "autonomy": 3,
    "target": 2,
-   "state": 4
+   "state": 4,
+   "cyber": 4
   },
   "note": "Élevage excédentaire, énergie importée, nombreux data centers.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 90.9
+  }
  },
  {
   "id": "CL",
@@ -129,11 +150,14 @@
    "density": 4,
    "autonomy": 3,
    "target": 4,
-   "state": 3
+   "state": 3,
+   "cyber": 3
   },
   "note": "Géographie protectrice, carburants importés.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 70.2
+  }
  },
  {
   "id": "FR",
@@ -146,11 +170,14 @@
    "density": 3,
    "autonomy": 4,
    "target": 2,
-   "state": 4
+   "state": 4,
+   "cyber": 5
   },
   "note": "Agriculture et nucléaire civil, mais puissance nucléaire donc cible.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 99.0
+  }
  },
  {
   "id": "CH",
@@ -163,11 +190,14 @@
    "density": 2,
    "autonomy": 4,
    "target": 3,
-   "state": 5
+   "state": 5,
+   "cyber": 4
   },
   "note": "Institutions solides, dépendance alimentaire.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 91.3
+  }
  },
  {
   "id": "NO",
@@ -180,11 +210,14 @@
    "density": 4,
    "autonomy": 4,
    "target": 2,
-   "state": 5
+   "state": 5,
+   "cyber": 5
   },
   "note": "Énergie et richesse publique, peu de terres, voisine de la Russie.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 97.0
+  }
  },
  {
   "id": "SE",
@@ -197,11 +230,14 @@
    "density": 4,
    "autonomy": 4,
    "target": 2,
-   "state": 5
+   "state": 5,
+   "cyber": 5
   },
   "note": "Industrie et État solides, région exposée.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 99.3
+  }
  },
  {
   "id": "FI",
@@ -214,11 +250,14 @@
    "density": 4,
    "autonomy": 4,
    "target": 2,
-   "state": 5
+   "state": 5,
+   "cyber": 5
   },
   "note": "Culture de la préparation, longue frontière russe.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 100.0
+  }
  },
  {
   "id": "CA",
@@ -231,11 +270,14 @@
    "density": 5,
    "autonomy": 4,
    "target": 2,
-   "state": 4
+   "state": 4,
+   "cyber": 4
   },
   "note": "Ressources immenses, destin lié aux États-Unis.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 93.2
+  }
  },
  {
   "id": "BR",
@@ -248,11 +290,14 @@
    "density": 4,
    "autonomy": 4,
    "target": 4,
-   "state": 2
+   "state": 2,
+   "cyber": 5
   },
   "note": "Géant agricole, violence et inégalités.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 96.5
+  }
  },
  {
   "id": "CR",
@@ -265,11 +310,14 @@
    "density": 3,
    "autonomy": 2,
    "target": 5,
-   "state": 3
+   "state": 3,
+   "cyber": 3
   },
   "note": "Pas d'armée, céréales importées.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 75.1
+  }
  },
  {
   "id": "PT",
@@ -282,11 +330,14 @@
    "density": 3,
    "autonomy": 3,
    "target": 3,
-   "state": 4
+   "state": 4,
+   "cyber": 5
   },
   "note": "Paisible et périphérique, céréales importées.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 99.9
+  }
  },
  {
   "id": "JP",
@@ -299,11 +350,14 @@
    "density": 1,
    "autonomy": 5,
    "target": 1,
-   "state": 4
+   "state": 4,
+   "cyber": 5
   },
   "note": "Industrie et cohésion, forte dépendance aux importations, région tendue.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 97.6
+  }
  },
  {
   "id": "BT",
@@ -316,11 +370,14 @@
    "density": 4,
    "autonomy": 1,
    "target": 5,
-   "state": 2
+   "state": 2,
+   "cyber": 3
   },
   "note": "Paisible et hydroélectrique, coincé entre Inde et Chine.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 60.8
+  }
  },
  {
   "id": "GY",
@@ -333,11 +390,14 @@
    "density": 5,
    "autonomy": 1,
    "target": 4,
-   "state": 2
+   "state": 2,
+   "cyber": 2
   },
   "note": "Autosuffisance alimentaire, différend territorial avec le Venezuela.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 47.4
+  }
  },
  {
   "id": "SG",
@@ -350,11 +410,14 @@
    "density": 1,
    "autonomy": 4,
    "target": 1,
-   "state": 5
+   "state": 5,
+   "cyber": 5
   },
   "note": "État très efficace, presque tout est importé.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 99.9
+  }
  },
  {
   "id": "US",
@@ -367,10 +430,13 @@
    "density": 4,
    "autonomy": 5,
    "target": 1,
-   "state": 3
+   "state": 3,
+   "cyber": 5
   },
   "note": "Ressources complètes, mais au centre de la course à l'IA.",
-  "basis": "jugement",
-  "reviewed": "2026-12-28"
+  "reviewed": "2026-12-28",
+  "measures": {
+   "cyber": 99.9
+  }
  }
 ]

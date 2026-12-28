@@ -47,15 +47,23 @@ def scenario_weights(scenarios, news, today):
     return {key: 100 * value / total for key, value in raw.items()}
 
 
-def country_scores(countries, scenarios, weights):
+def category_scores(country, criteria):
+    """Note de 1 à 5 par catégorie : moyenne pondérée de ses critères."""
+    result = {}
+    for c in criteria:
+        result[c["category"]] = result.get(c["category"], 0) + c["share"] / 100 * country["scores"][c["id"]]
+    return result
+
+
+def country_scores(countries, scenarios, weights, criteria):
     """Score sur 100, sur les seuls scénarios où le pays change quelque chose."""
     useful = [s for s in scenarios if s["country_matters"]]
     total = sum(weights[s["id"]] for s in useful)
     result = {}
     for country in countries:
-        score = 0.0
+        score, categories = 0.0, category_scores(country, criteria)
         for s in useful:
-            fit = sum(w * country["scores"][c] / 5 for c, w in s["weights"].items())
+            fit = sum(w * categories[c] / 5 for c, w in s["weights"].items())
             score += weights[s["id"]] / total * fit
         result[country["id"]] = round(score, 2)
     return result
@@ -67,5 +75,5 @@ def recompute(day):
     weights = scenario_weights(scenarios, load("news.json"), date.fromisoformat(day))
     history = [h for h in load("history.json") if h["date"] != day]
     history.append({"date": day, "weights": {k: round(v, 2) for k, v in weights.items()},
-                    "scores": country_scores(load("countries.json"), scenarios, weights)})
+                    "scores": country_scores(load("countries.json"), scenarios, weights, load("criteria.json"))})
     save("history.json", sorted(history, key=lambda h: h["date"]))
