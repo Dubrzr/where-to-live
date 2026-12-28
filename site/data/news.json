@@ -14,7 +14,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-28",
@@ -31,7 +32,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": "Préparation cyber des infrastructures essentielles"
+  "criterion_idea": "Préparation cyber des infrastructures essentielles",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-28",
@@ -48,7 +50,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": "Dépendance aux puces importées"
+  "criterion_idea": "Dépendance aux puces importées",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-28",
@@ -65,7 +68,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-28",
@@ -82,7 +86,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-28",
@@ -99,7 +104,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-28",
@@ -127,7 +133,8 @@
     "quote": "the median forecast among superforecasters was 2.0%"
    }
   ],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-28",
@@ -147,6 +154,7 @@
     "quote": "median 10% chance of human extinction or similarly permanent and severe disempowerment"
    }
   ],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  }
 ]
