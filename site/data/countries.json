@@ -1,0 +1,376 @@
+[
+ {
+  "id": "NZ",
+  "name": "Nouvelle-Zélande",
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "isolation": 5,
+   "cohesion": 5,
+   "density": 5,
+   "autonomy": 3,
+   "target": 4,
+   "state": 4
+  },
+  "note": "Excédent alimentaire et éloignement, mais carburant importé.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "AR",
+  "name": "Argentine",
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 5,
+   "autonomy": 4,
+   "target": 4,
+   "state": 2
+  },
+  "note": "Nourriture et énergie abondantes, économie et institutions instables.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "AU",
+  "name": "Australie",
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 5,
+   "autonomy": 4,
+   "target": 1,
+   "state": 4
+  },
+  "note": "Très résiliente, mais alliée militaire des États-Unis.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "UY",
+  "name": "Uruguay",
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 5,
+   "autonomy": 3,
+   "target": 5,
+   "state": 3
+  },
+  "note": "Exportateur alimentaire stable, petit entre deux géants.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "PY",
+  "name": "Paraguay",
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "isolation": 3,
+   "cohesion": 2,
+   "density": 5,
+   "autonomy": 2,
+   "target": 5,
+   "state": 1
+  },
+  "note": "Nourriture et hydroélectricité, institutions faibles, enclavé.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "IS",
+  "name": "Islande",
+  "scores": {
+   "food": 3,
+   "energy": 4,
+   "isolation": 4,
+   "cohesion": 5,
+   "density": 5,
+   "autonomy": 2,
+   "target": 3,
+   "state": 4
+  },
+  "note": "Énergie locale et cohésion, cultures limitées.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "IE",
+  "name": "Irlande",
+  "scores": {
+   "food": 4,
+   "energy": 2,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 4,
+   "autonomy": 3,
+   "target": 2,
+   "state": 4
+  },
+  "note": "Élevage excédentaire, énergie importée, nombreux data centers.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "CL",
+  "name": "Chili",
+  "scores": {
+   "food": 3,
+   "energy": 2,
+   "isolation": 4,
+   "cohesion": 3,
+   "density": 4,
+   "autonomy": 3,
+   "target": 4,
+   "state": 3
+  },
+  "note": "Géographie protectrice, carburants importés.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "FR",
+  "name": "France",
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 3,
+   "autonomy": 4,
+   "target": 2,
+   "state": 4
+  },
+  "note": "Agriculture et nucléaire civil, mais puissance nucléaire donc cible.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "CH",
+  "name": "Suisse",
+  "scores": {
+   "food": 2,
+   "energy": 3,
+   "isolation": 3,
+   "cohesion": 5,
+   "density": 2,
+   "autonomy": 4,
+   "target": 3,
+   "state": 5
+  },
+  "note": "Institutions solides, dépendance alimentaire.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "NO",
+  "name": "Norvège",
+  "scores": {
+   "food": 2,
+   "energy": 5,
+   "isolation": 2,
+   "cohesion": 5,
+   "density": 4,
+   "autonomy": 4,
+   "target": 2,
+   "state": 5
+  },
+  "note": "Énergie et richesse publique, peu de terres, voisine de la Russie.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "SE",
+  "name": "Suède",
+  "scores": {
+   "food": 3,
+   "energy": 4,
+   "isolation": 2,
+   "cohesion": 4,
+   "density": 4,
+   "autonomy": 4,
+   "target": 2,
+   "state": 5
+  },
+  "note": "Industrie et État solides, région exposée.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "FI",
+  "name": "Finlande",
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 4,
+   "autonomy": 4,
+   "target": 2,
+   "state": 5
+  },
+  "note": "Culture de la préparation, longue frontière russe.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "CA",
+  "name": "Canada",
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 5,
+   "autonomy": 4,
+   "target": 2,
+   "state": 4
+  },
+  "note": "Ressources immenses, destin lié aux États-Unis.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "BR",
+  "name": "Brésil",
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 4,
+   "autonomy": 4,
+   "target": 4,
+   "state": 2
+  },
+  "note": "Géant agricole, violence et inégalités.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "CR",
+  "name": "Costa Rica",
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 3,
+   "autonomy": 2,
+   "target": 5,
+   "state": 3
+  },
+  "note": "Pas d'armée, céréales importées.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "PT",
+  "name": "Portugal",
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 3,
+   "autonomy": 3,
+   "target": 3,
+   "state": 4
+  },
+  "note": "Paisible et périphérique, céréales importées.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "JP",
+  "name": "Japon",
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "isolation": 2,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 5,
+   "target": 1,
+   "state": 4
+  },
+  "note": "Industrie et cohésion, forte dépendance aux importations, région tendue.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "BT",
+  "name": "Bhoutan",
+  "scores": {
+   "food": 2,
+   "energy": 4,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2
+  },
+  "note": "Paisible et hydroélectrique, coincé entre Inde et Chine.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "GY",
+  "name": "Guyana",
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 5,
+   "autonomy": 1,
+   "target": 4,
+   "state": 2
+  },
+  "note": "Autosuffisance alimentaire, différend territorial avec le Venezuela.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "SG",
+  "name": "Singapour",
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "isolation": 2,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 4,
+   "target": 1,
+   "state": 5
+  },
+  "note": "État très efficace, presque tout est importé.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ },
+ {
+  "id": "US",
+  "name": "États-Unis",
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "isolation": 3,
+   "cohesion": 2,
+   "density": 4,
+   "autonomy": 5,
+   "target": 1,
+   "state": 3
+  },
+  "note": "Ressources complètes, mais au centre de la course à l'IA.",
+  "basis": "jugement",
+  "reviewed": "2026-12-28"
+ }
+]

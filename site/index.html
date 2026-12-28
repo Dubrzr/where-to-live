@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Où vivre face à l'IA avancée</title>
+<meta name="description" content="Classement ouvert et réglable des pays selon leur résilience aux risques liés à l'AGI et l'ASI.">
+<style>
+:root{color-scheme:light dark;--bg:#f2f5f6;--card:#fff;--ink:#15232b;--mute:#566870;--line:#d5dee2;--bar:#1f6f8b;--soft:#dbe9ee}
+@media(prefers-color-scheme:dark){:root{--bg:#0f181d;--card:#17232a;--ink:#e6eef1;--mute:#9db0b8;--line:#2b3b44;--bar:#62b4d0;--soft:#233943}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,sans-serif}
+main{max-width:1060px;margin:auto;padding:28px 16px 60px}
+h1{font-size:clamp(1.7rem,6vw,2.6rem);line-height:1.12;margin:0 0 10px;text-wrap:balance}
+h2{font-size:1.25rem;margin:0 0 6px}
+p{margin:0 0 12px;max-width:68ch}.mute{color:var(--mute);font-size:.9rem}
+.grid{display:grid;gap:32px;margin-top:26px}
+@media(min-width:860px){.grid{grid-template-columns:320px 1fr;align-items:start}aside{position:sticky;top:16px}}
+label{display:block;margin:14px 0}
+label span{display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:.95rem}
+input[type=range]{width:100%;accent-color:var(--bar);height:28px;margin:0}
+label small{display:block;color:var(--mute);line-height:1.35}
+button{font:inherit;padding:8px 14px;border:1px solid var(--line);background:var(--card);color:inherit;border-radius:8px;cursor:pointer}
+ol{list-style:none;margin:0;padding:0;background:var(--card);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+#ranking>li+li{border-top:1px solid var(--line)}
+summary{display:grid;grid-template-columns:30px 1fr auto;gap:2px 10px;padding:11px 14px;cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--bar);outline-offset:-3px}
+.rank{color:var(--mute);font-variant-numeric:tabular-nums}.name{font-weight:650}.score{font-weight:650;font-variant-numeric:tabular-nums}
+.track{grid-column:2/4;height:6px;background:var(--soft);border-radius:3px}.track i{display:block;height:100%;background:var(--bar);border-radius:3px}
+.range{grid-column:2/4;font-size:.82rem;color:var(--mute)}
+.detail{padding:2px 14px 16px 54px}
+.crit{display:grid;grid-template-columns:1fr 90px 32px;gap:10px;align-items:center;font-size:.9rem;padding:3px 0}
+.crit .track{grid-column:auto}output{white-space:nowrap}
+section{margin-top:44px}.card{padding:14px 0;border-top:1px solid var(--line)}
+.card a{color:inherit;font-weight:600;overflow-wrap:anywhere}
+.card p{margin:4px 0 0}
+.note{background:var(--soft);padding:12px 14px;border-radius:10px}
+</style>
+</head>
+<body><main>
+<h1>Où vivre face à l'IA avancée ?</h1>
+<p>Un classement ouvert de pays selon leur capacité à encaisser les chocs que l'AGI ou l'ASI pourrait provoquer. Règle les scénarios selon ce que tu crois : l'ordre change.</p>
+<p class="mute" id="status"></p>
+<div class="grid">
+<aside><h2>Ce que tu crains</h2>
+<p class="mute">Importance relative de chaque scénario, et non probabilité qu'il se produise.</p>
+<div id="sliders"></div><button id="reset" type="button">Revenir aux poids du jour</button></aside>
+<div><p class="note" id="useless" aria-live="polite"></p><ol id="ranking"></ol></div>
+</div>
+<section><h2>Veille</h2><p class="mute">Faits récents qui rendent un scénario plus ou moins plausible.</p><div id="news"></div></section>
+<section><h2>Probabilités citées dans les articles</h2><p class="mute">Relevées telles quelles. Elles portent sur des événements et des horizons différents, donc elles ne sont pas moyennées et ne modifient pas le calcul.</p><div id="probs"></div></section>
+<section><h2>Critères suggérés par la veille</h2><p class="mute">À examiner par un humain avant tout ajout à la grille.</p><div id="ideas"></div></section>
+<section><h2>Méthode et limites</h2>
+<p>Chaque pays reçoit une note de 1 à 5 sur huit critères. Chaque scénario pondère ces critères à sa façon, et l'importance des scénarios donne le score sur 100.</p>
+<p><strong>Les notes actuelles sont des jugements, pas des mesures.</strong> Le rang plausible montre ce qui se passe si chaque note se trompe d'un point au plus : quand deux pays ont des plages qui se recouvrent, leur ordre ne veut pas dire grand-chose.</p>
+<p>La veille ne modifie que l'importance des scénarios, de façon lente et bornée. Elle ne change jamais la note d'un pays.</p>
+<div id="criteria"></div></section>
+</main>
+<script src="model.js"></script>
+<script>
+const $ = id => document.getElementById(id);
+const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+const add = (p, ...k) => (p.append(...k), p);
+const day = d => new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
+const get = async n => { if (window.PREVIEW) return window.PREVIEW[n]; const r = await fetch(`data/${n}.json`); if (!r.ok) throw Error(n); return r.json(); };
+async function start() {
+  const [countries, scenarios, criteria, news, history] =
+    await Promise.all(["countries", "scenarios", "criteria", "news", "history"].map(get));
+  const last = history.at(-1);
+  const base = last ? last.weights : Object.fromEntries(scenarios.map(s => [s.id, s.prior]));
+  let weights = { ...base };
+  const open = new Set();
+  $("status").textContent = last
+    ? `Dernière veille : ${day(last.date)}, ${last.articles_read} articles lus.` + (last.feeds_failed.length ? ` Sources en échec : ${last.feeds_failed.join(", ")}.` : "")
+    : "La veille quotidienne n'a pas encore tourné : ce sont les poids de départ.";
+  const share = id => { const t = Object.values(weights).reduce((a, b) => a + b, 0); return t ? Math.round(100 * weights[id] / t) : 0; };
+  const outs = {};
+  function render() {
+    for (const s of scenarios) outs[s.id].textContent = share(s.id) + " %";
+    const usable = scenarios.some(s => s.country_matters && weights[s.id] > 0);
+    $("useless").textContent = usable
+      ? `Pour ${share("hostile")} % de tes craintes, le pays ne change rien. Le classement ne porte que sur le reste.`
+      : "Avec ces réglages, aucun pays ne protège mieux qu'un autre.";
+    $("ranking").hidden = !usable;
+    if (!usable) return;
+    const sc = scores(countries, scenarios, weights), rg = rankRanges(countries, scenarios, weights);
+    $("ranking").replaceChildren(...[...countries].sort((a, b) => sc[b.id] - sc[a.id]).map((c, i) => {
+      const d = el("details"); d.open = open.has(c.id);
+      d.ontoggle = () => d.open ? open.add(c.id) : open.delete(c.id);
+      const bar = el("i"); bar.style.width = sc[c.id] + "%";
+      const [lo, hi] = rg[c.id];
+      const box = add(el("div", "detail"), el("p", "", c.note));
+      for (const k of criteria) {
+        const b = el("i"); b.style.width = c.scores[k.id] * 20 + "%";
+        add(box, add(el("div", "crit"), el("span", "", k.name), add(el("span", "track"), b), el("span", "", c.scores[k.id] + "/5")));
+      }
+      box.append(el("p", "mute", `Base : ${c.basis}, revu le ${day(c.reviewed)}.`));
+      add(d, add(el("summary"), el("span", "rank", i + 1), el("span", "name", c.name), el("span", "score", Math.round(sc[c.id])),
+        add(el("span", "track"), bar), el("span", "range", lo === hi ? `Rang plausible : ${lo}` : `Rang plausible : ${lo} à ${hi}`)), box);
+      return add(el("li"), d);
+    }));
+  }
+  const inputs = scenarios.map(s => {
+    const input = Object.assign(el("input"), { type: "range", min: 0, max: 60, step: 1, value: base[s.id] });
+    input.oninput = () => { weights[s.id] = +input.value; render(); };
+    outs[s.id] = el("output");
+    $("sliders").append(add(el("label"), add(el("span"), s.name, outs[s.id]), input, el("small", "", s.description)));
+    return input;
+  });
+  $("reset").onclick = () => { weights = { ...base }; scenarios.forEach((s, i) => inputs[i].value = base[s.id]); render(); };
+  render();
+
+  const names = Object.fromEntries(scenarios.map(s => [s.id, s.name]));
+  const link = n => { const a = el("a", "", n.title); if (/^https?:/.test(n.url)) a.href = n.url; a.rel = "noopener"; return a; };
+  const fill = (id, cards, empty) => $(id).replaceChildren(...(cards.length ? cards : [el("p", "mute", empty)]));
+  fill("news", news.filter(n => n.signals.length).slice(0, 20).map(n => add(el("div", "card"), link(n), el("p", "", n.summary),
+    el("p", "mute", `${n.source}, ${day(n.published)}. ` + n.signals.map(s => `${names[s.scenario]} : ${s.direction > 0 ? "plus" : "moins"} plausible`).join(". ") + "."))),
+    "Aucun signal pour l'instant.");
+  fill("probs", news.flatMap(n => n.probabilities.map(p => add(el("div", "card"), el("strong", "", `${p.percent} % : ${p.event}`),
+    el("p", "mute", `Horizon : ${p.horizon}. Auteur : ${p.author}. « ${p.quote} »`), link(n)))).slice(0, 30), "Aucune probabilité relevée pour l'instant.");
+  fill("ideas", news.filter(n => n.criterion_idea).slice(0, 15).map(n => add(el("div", "card"), el("p", "", n.criterion_idea), link(n))), "Aucune suggestion pour l'instant.");
+  $("criteria").append(...criteria.map(c => add(el("p"), el("strong", "", c.name + " : "), c.question)));
+}
+start().catch(() => { $("status").textContent = "Impossible de charger les données. Recharge la page."; });
+</script></body></html>

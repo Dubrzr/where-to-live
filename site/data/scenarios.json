@@ -1,0 +1,78 @@
+[
+ {
+  "id": "hostile",
+  "name": "ASI hostile hors de contrôle",
+  "description": "Une superintelligence agit contre l'humanité. Aucun pays ne protège.",
+  "prior": 20,
+  "country_matters": false,
+  "weights": {}
+ },
+ {
+  "id": "infra",
+  "name": "Rupture des infrastructures",
+  "description": "Cyberattaques ou pannes en chaîne : réseau, logistique, paiements.",
+  "prior": 25,
+  "country_matters": true,
+  "weights": {
+   "food": 25,
+   "energy": 20,
+   "isolation": 5,
+   "cohesion": 15,
+   "density": 10,
+   "autonomy": 20,
+   "target": 5,
+   "state": 0
+  }
+ },
+ {
+  "id": "conflict",
+  "name": "Guerre liée à la course à l'IA",
+  "description": "Affrontement entre puissances, frappes, blocus.",
+  "prior": 20,
+  "country_matters": true,
+  "weights": {
+   "food": 20,
+   "energy": 15,
+   "isolation": 25,
+   "cohesion": 10,
+   "density": 5,
+   "autonomy": 5,
+   "target": 20,
+   "state": 0
+  }
+ },
+ {
+  "id": "bio",
+  "name": "Pandémie conçue avec l'IA",
+  "description": "Un acteur malveillant ou un accident libère un agent biologique.",
+  "prior": 10,
+  "country_matters": true,
+  "weights": {
+   "food": 15,
+   "energy": 5,
+   "isolation": 25,
+   "cohesion": 20,
+   "density": 15,
+   "autonomy": 10,
+   "target": 0,
+   "state": 10
+  }
+ },
+ {
+  "id": "socio",
+  "name": "Choc social et concentration du pouvoir",
+  "description": "Chômage massif, captation des richesses, surveillance.",
+  "prior": 25,
+  "country_matters": true,
+  "weights": {
+   "food": 10,
+   "energy": 10,
+   "isolation": 0,
+   "cohesion": 20,
+   "density": 5,
+   "autonomy": 5,
+   "target": 0,
+   "state": 50
+  }
+ }
+]
