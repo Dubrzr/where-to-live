@@ -7,7 +7,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-import ingest, model, validate, verify  # noqa: E402
+import indicators, ingest, model, validate, verify  # noqa: E402
 
 TODAY = date(2026, 12, 28)
 
@@ -73,6 +73,10 @@ class Tests(unittest.TestCase):
         half = [dict(c, share=c["share"] / 2) if c["id"] == "food" else c for c in criteria]
         half.append(next(c for c in half if c["id"] == "food"))
         self.assertEqual(before, model.country_scores(countries, self.scenarios, self.weights([]), half))
+
+    def test_grade(self):
+        self.assertEqual([indicators.grade(v, (200, 133, 100, 65)) for v in (200, 199, 100, 65, 64)], [5, 4, 3, 2, 1])
+        self.assertEqual([indicators.grade(v, (0, 25, 50, 75)) for v in (-9, 0, 25, 75, 76)], [5, 5, 4, 2, 1])
 
     def test_browser_matches_python(self):
         countries, weights, criteria = model.load("countries.json"), self.weights([]), model.load("criteria.json")

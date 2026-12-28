@@ -5,7 +5,10 @@
   "question": "Le pays peut-il nourrir et abreuver sa population sans importations ?",
   "category": "living",
   "share": 60,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "FAO, bilans alimentaires 2022, et Banque mondiale pour l'eau",
+  "source": "https://www.fao.org/faostat/en/#data/FBS",
+  "rule": "Part des besoins en calories couverte si les échanges s'arrêtent. 200 % donne 5 : le pays tient même si la récolte est divisée par deux. 100 % donne 3. Un point de moins si le pays puise plus de 25 % de son eau renouvelable.",
+  "limit": "Suppose assez de carburant, d'engrais et de bras pour cultiver."
  },
  {
   "id": "energy",
@@ -13,7 +16,10 @@
   "question": "Électricité, carburant, engrais disponibles sur place.",
   "category": "living",
   "share": 40,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "Banque mondiale, importations nettes d'énergie",
+  "source": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS",
+  "rule": "Exportateur net : 5. Moins de 25 % importés : 4. Plus de 75 % : 1.",
+  "limit": "Ne voit pas le carburant : un pays peut exporter du charbon et importer tout son diesel. Islande, Bhoutan et Guyana sont estimés avec Our World in Data."
  },
  {
   "id": "isolation",
@@ -21,7 +27,10 @@
   "question": "Distance des conflits probables et difficulté d'invasion.",
   "category": "shelter",
   "share": 50,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "Natural Earth, calcul du projet",
+  "source": "https://www.naturalearthdata.com/",
+  "rule": "Distance entre la capitale et l'État doté de l'arme nucléaire le plus proche. Plus de 6 000 km : 5. Moins de 500 km : 1.",
+  "limit": "Un voisin ami compte aussi, car une frappe sur lui a des retombées. Les conflits locaux n'apparaissent pas."
  },
  {
   "id": "cohesion",
@@ -29,7 +38,10 @@
   "question": "Confiance, institutions solides, faible violence.",
   "category": "society",
   "share": 50,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "Banque mondiale, indicateurs de gouvernance 2025",
+  "source": "https://www.worldbank.org/en/publication/worldwide-governance-indicators",
+  "rule": "Moyenne de la stabilité politique et de l'État de droit. Plus de 85 sur 100 : 5. Moins de 55 : 1.",
+  "limit": "Mesure une perception par des experts, pas la confiance entre habitants."
  },
  {
   "id": "density",
@@ -37,7 +49,10 @@
   "question": "Peu d'habitants par terre cultivable, faible pression migratoire en crise.",
   "category": "shelter",
   "share": 20,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "Banque mondiale, terres agricoles et population",
+  "source": "https://data.worldbank.org/indicator/AG.LND.AGRI.K2",
+  "rule": "Hectares agricoles par habitant. Plus de 2 : 5. Moins de 0,2 : 1.",
+  "limit": "Compte pareil un désert à moutons et une plaine à blé."
  },
  {
   "id": "autonomy",
@@ -45,7 +60,10 @@
   "question": "Capacité à réparer, fabriquer et fonctionner sans numérique mondial ni puces importées.",
   "category": "craft",
   "share": 60,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "Banque mondiale, industrie de moyenne et haute technologie",
+  "source": "https://data.worldbank.org/indicator/NV.MNF.TECH.ZS.UN",
+  "rule": "Moyenne de la taille de l'industrie avancée et de sa valeur par habitant.",
+  "limit": "Ne dit pas si les usines tournent sans pièces importées. Gonflé en Irlande par les multinationales."
  },
  {
   "id": "target",
@@ -53,7 +71,10 @@
   "question": "Peu de data centers, de puces, de bases ou d'alliances exposées.",
   "category": "shelter",
   "share": 30,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "Règle du projet, parcs de calcul d'après Epoch AI",
+  "source": "https://epoch.ai/data/gpu-clusters",
+  "rule": "On part de 5. Alliance militaire avec les États-Unis : 2 points de moins. Puissance nucléaire : 2 de moins. Dix premiers parcs de calcul IA : 1 de moins.",
+  "limit": "C'est la règle la plus discutable de la grille."
  },
  {
   "id": "state",
@@ -61,7 +82,10 @@
   "question": "Capacité à redistribuer si le travail perd sa valeur.",
   "category": "society",
   "share": 50,
-  "basis": "Jugement, à remplacer par une donnée publique."
+  "basis": "FMI et Banque mondiale",
+  "source": "https://www.imf.org/en/Publications/WEO",
+  "rule": "Recettes publiques par habitant, en dollars à pouvoir d'achat égal. Plus de 25 000 : 5. Moins de 4 000 : 1.",
+  "limit": "Mesure les moyens, pas la volonté de partager. Gonflé en Irlande et au Guyana, où le PIB dépasse le revenu réel des habitants."
  },
  {
   "id": "cyber",
@@ -69,8 +93,9 @@
   "question": "Engagement du pays pour protéger ses réseaux et ses services essentiels.",
   "category": "craft",
   "share": 40,
-  "basis": "Indice mondial de cybersécurité 2024 de l'UIT. Il mesure des engagements, pas la résistance réelle.",
+  "basis": "Union internationale des télécommunications, indice 2024",
   "source": "https://www.itu.int/epublications/publication/global-cybersecurity-index-2024",
-  "unit": "/100"
+  "rule": "Plus de 95 sur 100 : 5. Moins de 20 : 1.",
+  "limit": "Mesure des engagements, pas la résistance réelle."
  }
 ]

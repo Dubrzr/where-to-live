@@ -6,17 +6,25 @@
    "food": 5,
    "energy": 3,
    "isolation": 5,
+   "target": 5,
+   "density": 4,
    "cohesion": 5,
-   "density": 5,
-   "autonomy": 3,
-   "target": 4,
    "state": 4,
+   "autonomy": 3,
    "cyber": 3
   },
-  "note": "Excédent alimentaire et éloignement, mais carburant importé.",
+  "note": "Nourriture, distance et cohésion. Son point faible reste le carburant importé.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 82.6
+   "food": "474 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "35 % importés (2024)",
+   "isolation": "7 360 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "1,82 ha agricole par habitant (2024)",
+   "cohesion": "86 sur 100 (2025)",
+   "state": "22 000 $ de recettes publiques par habitant",
+   "autonomy": "5,2 Md$ d'industrie avancée, 972 $ par habitant",
+   "cyber": "82,6 sur 100 (2024)"
   }
  },
  {
@@ -25,18 +33,26 @@
   "scores": {
    "food": 5,
    "energy": 5,
-   "isolation": 4,
+   "isolation": 5,
+   "target": 5,
+   "density": 4,
    "cohesion": 2,
-   "density": 5,
-   "autonomy": 4,
-   "target": 4,
-   "state": 2,
+   "state": 3,
+   "autonomy": 3,
    "cyber": 2
   },
-  "note": "Nourriture et énergie abondantes, économie et institutions instables.",
+  "note": "Nourriture et énergie abondantes, loin de tout, institutions fragiles.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 51.5
+   "food": "778 % des besoins couverts sans importations, stress hydrique 10 % (2022)",
+   "energy": "exportateur net (2024)",
+   "isolation": "7 010 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "1,76 ha agricole par habitant (2024)",
+   "cohesion": "63 sur 100 (2025)",
+   "state": "10 400 $ de recettes publiques par habitant",
+   "autonomy": "27,1 Md$ d'industrie avancée, 590 $ par habitant",
+   "cyber": "51,5 sur 100 (2024)"
   }
  },
  {
@@ -44,19 +60,27 @@
   "name": "Australie",
   "scores": {
    "food": 5,
-   "energy": 4,
-   "isolation": 4,
-   "cohesion": 4,
+   "energy": 5,
+   "isolation": 5,
+   "target": 3,
    "density": 5,
-   "autonomy": 4,
-   "target": 1,
-   "state": 4,
+   "cohesion": 4,
+   "state": 5,
+   "autonomy": 3,
    "cyber": 5
   },
-  "note": "Très résiliente, mais alliée militaire des États-Unis.",
+  "note": "Ressources, distance et État solide, mais alliée militaire des États-Unis.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 96.2
+   "food": "679 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
+   "energy": "exportateur net (2024)",
+   "isolation": "7 260 km, Chine",
+   "target": "alliance militaire",
+   "density": "13,16 ha agricole par habitant (2024)",
+   "cohesion": "81 sur 100 (2025)",
+   "state": "26 100 $ de recettes publiques par habitant",
+   "autonomy": "27,3 Md$ d'industrie avancée, 990 $ par habitant",
+   "cyber": "96,2 sur 100 (2024)"
   }
  },
  {
@@ -65,18 +89,26 @@
   "scores": {
    "food": 5,
    "energy": 3,
-   "isolation": 3,
-   "cohesion": 4,
-   "density": 5,
-   "autonomy": 3,
+   "isolation": 5,
    "target": 5,
+   "density": 5,
+   "cohesion": 4,
    "state": 3,
+   "autonomy": 2,
    "cyber": 4
   },
-  "note": "Exportateur alimentaire stable, petit entre deux géants.",
+  "note": "Loin, nourricier et stable, avec peu d'industrie.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 94.7
+   "food": "432 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
+   "energy": "38 % importés (2024)",
+   "isolation": "7 130 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "4,52 ha agricole par habitant (2024)",
+   "cohesion": "81 sur 100 (2025)",
+   "state": "10 900 $ de recettes publiques par habitant",
+   "autonomy": "1,7 Md$ d'industrie avancée, 504 $ par habitant",
+   "cyber": "94,7 sur 100 (2024)"
   }
  },
  {
@@ -85,98 +117,138 @@
   "scores": {
    "food": 5,
    "energy": 4,
-   "isolation": 3,
-   "cohesion": 2,
-   "density": 5,
-   "autonomy": 2,
+   "isolation": 5,
    "target": 5,
+   "density": 5,
+   "cohesion": 2,
    "state": 1,
+   "autonomy": 1,
    "cyber": 3
   },
-  "note": "Nourriture et hydroélectricité, institutions faibles, enclavé.",
+  "note": "Terre et hydroélectricité, État sans moyens et peu d'industrie.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 74.9
+   "food": "551 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "17 % importés (2024)",
+   "isolation": "6 100 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "3,06 ha agricole par habitant (2024)",
+   "cohesion": "58 sur 100 (2025)",
+   "state": "3 800 $ de recettes publiques par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 21 $ par habitant",
+   "cyber": "74,9 sur 100 (2024)"
   }
  },
  {
   "id": "IS",
   "name": "Islande",
   "scores": {
-   "food": 3,
+   "food": 5,
    "energy": 4,
-   "isolation": 4,
-   "cohesion": 5,
-   "density": 5,
-   "autonomy": 2,
+   "isolation": 2,
    "target": 3,
-   "state": 4,
+   "density": 5,
+   "cohesion": 5,
+   "state": 5,
+   "autonomy": 3,
    "cyber": 5
   },
-  "note": "Énergie locale et cohésion, cultures limitées.",
+  "note": "Énergie locale, pêche et cohésion. Petite, donc dépendante des pièces importées.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 98.8
+   "food": "239 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "20 % importés (2024)",
+   "isolation": "1 030 km, Royaume-Uni",
+   "target": "alliance militaire",
+   "density": "4,17 ha agricole par habitant (2024)",
+   "cohesion": "87 sur 100 (2025)",
+   "state": "36 300 $ de recettes publiques par habitant",
+   "autonomy": "0,5 Md$ d'industrie avancée, 1 287 $ par habitant",
+   "cyber": "98,8 sur 100 (2024)"
   }
  },
  {
   "id": "IE",
   "name": "Irlande",
   "scores": {
-   "food": 4,
-   "energy": 2,
-   "isolation": 3,
+   "food": 5,
+   "energy": 1,
+   "isolation": 1,
+   "target": 5,
+   "density": 3,
    "cohesion": 4,
-   "density": 4,
-   "autonomy": 3,
-   "target": 2,
-   "state": 4,
+   "state": 5,
+   "autonomy": 5,
    "cyber": 4
   },
-  "note": "Élevage excédentaire, énergie importée, nombreux data centers.",
+  "note": "De quoi manger grâce à l'élevage, mais presque toute l'énergie est importée.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 90.9
+   "food": "224 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "87 % importés (2024)",
+   "isolation": "80 km, Royaume-Uni",
+   "target": "aucun des trois facteurs",
+   "density": "0,82 ha agricole par habitant (2024)",
+   "cohesion": "81 sur 100 (2025)",
+   "state": "43 000 $ de recettes publiques par habitant",
+   "autonomy": "133,5 Md$ d'industrie avancée, 24 336 $ par habitant",
+   "cyber": "90,9 sur 100 (2024)"
   }
  },
  {
   "id": "CL",
   "name": "Chili",
   "scores": {
-   "food": 3,
+   "food": 2,
    "energy": 2,
-   "isolation": 4,
+   "isolation": 5,
+   "target": 5,
+   "density": 3,
    "cohesion": 3,
-   "density": 4,
-   "autonomy": 3,
-   "target": 4,
    "state": 3,
+   "autonomy": 2,
    "cyber": 3
   },
-  "note": "Géographie protectrice, carburants importés.",
+  "note": "Loin des conflits, mais énergie et céréales importées.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 70.2
+   "food": "91 % des besoins couverts sans importations, stress hydrique 9 % (2022)",
+   "energy": "62 % importés (2024)",
+   "isolation": "6 550 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "0,54 ha agricole par habitant (2024)",
+   "cohesion": "69 sur 100 (2025)",
+   "state": "9 300 $ de recettes publiques par habitant",
+   "autonomy": "6,8 Md$ d'industrie avancée, 344 $ par habitant",
+   "cyber": "70,2 sur 100 (2024)"
   }
  },
  {
   "id": "FR",
   "name": "France",
   "scores": {
-   "food": 4,
+   "food": 5,
    "energy": 3,
-   "isolation": 2,
+   "isolation": 1,
+   "target": 1,
+   "density": 2,
    "cohesion": 3,
-   "density": 3,
-   "autonomy": 4,
-   "target": 2,
-   "state": 4,
+   "state": 5,
+   "autonomy": 5,
    "cyber": 5
   },
   "note": "Agriculture et nucléaire civil, mais puissance nucléaire donc cible.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 99.0
+   "food": "291 % des besoins couverts sans importations, stress hydrique 21 % (2022)",
+   "energy": "42 % importés (2024)",
+   "isolation": "250 km, Royaume-Uni",
+   "target": "puissance nucléaire, alliance militaire, grand parc de calcul IA",
+   "density": "0,41 ha agricole par habitant (2024)",
+   "cohesion": "69 sur 100 (2025)",
+   "state": "32 800 $ de recettes publiques par habitant",
+   "autonomy": "165,3 Md$ d'industrie avancée, 2 405 $ par habitant",
+   "cyber": "99,0 sur 100 (2024)"
   }
  },
  {
@@ -185,78 +257,110 @@
   "scores": {
    "food": 2,
    "energy": 3,
-   "isolation": 3,
+   "isolation": 1,
+   "target": 5,
+   "density": 1,
    "cohesion": 5,
-   "density": 2,
-   "autonomy": 4,
-   "target": 3,
    "state": 5,
+   "autonomy": 5,
    "cyber": 4
   },
   "note": "Institutions solides, dépendance alimentaire.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 91.3
+   "food": "71 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "48 % importés (2024)",
+   "isolation": "60 km, France",
+   "target": "aucun des trois facteurs",
+   "density": "0,16 ha agricole par habitant (2024)",
+   "cohesion": "86 sur 100 (2025)",
+   "state": "33 000 $ de recettes publiques par habitant",
+   "autonomy": "140,4 Md$ d'industrie avancée, 15 445 $ par habitant",
+   "cyber": "91,3 sur 100 (2024)"
   }
  },
  {
   "id": "NO",
   "name": "Norvège",
   "scores": {
-   "food": 2,
+   "food": 3,
    "energy": 5,
    "isolation": 2,
+   "target": 3,
+   "density": 1,
    "cohesion": 5,
-   "density": 4,
-   "autonomy": 4,
-   "target": 2,
    "state": 5,
+   "autonomy": 4,
    "cyber": 5
   },
-  "note": "Énergie et richesse publique, peu de terres, voisine de la Russie.",
+  "note": "Énergie, pêche et richesse publique, peu de terres.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 97.0
+   "food": "119 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "exportateur net (2024)",
+   "isolation": "640 km, Royaume-Uni",
+   "target": "alliance militaire",
+   "density": "0,18 ha agricole par habitant (2024)",
+   "cohesion": "88 sur 100 (2025)",
+   "state": "60 500 $ de recettes publiques par habitant",
+   "autonomy": "13,2 Md$ d'industrie avancée, 2 346 $ par habitant",
+   "cyber": "97,0 sur 100 (2024)"
   }
  },
  {
   "id": "SE",
   "name": "Suède",
   "scores": {
-   "food": 3,
-   "energy": 4,
-   "isolation": 2,
+   "food": 4,
+   "energy": 3,
+   "isolation": 1,
+   "target": 3,
+   "density": 2,
    "cohesion": 4,
-   "density": 4,
-   "autonomy": 4,
-   "target": 2,
    "state": 5,
+   "autonomy": 5,
    "cyber": 5
   },
   "note": "Industrie et État solides, région exposée.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 99.3
+   "food": "175 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "28 % importés (2024)",
+   "isolation": "480 km, Russie",
+   "target": "alliance militaire",
+   "density": "0,28 ha agricole par habitant (2024)",
+   "cohesion": "84 sur 100 (2025)",
+   "state": "34 100 $ de recettes publiques par habitant",
+   "autonomy": "46,8 Md$ d'industrie avancée, 4 415 $ par habitant",
+   "cyber": "99,3 sur 100 (2024)"
   }
  },
  {
   "id": "FI",
   "name": "Finlande",
   "scores": {
-   "food": 3,
+   "food": 4,
    "energy": 3,
    "isolation": 1,
-   "cohesion": 5,
-   "density": 4,
-   "autonomy": 4,
    "target": 2,
+   "density": 2,
+   "cohesion": 5,
    "state": 5,
+   "autonomy": 4,
    "cyber": 5
   },
   "note": "Culture de la préparation, longue frontière russe.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 100.0
+   "food": "188 % des besoins couverts sans importations, stress hydrique 7 % (2022)",
+   "energy": "34 % importés (2024)",
+   "isolation": "160 km, Russie",
+   "target": "alliance militaire, grand parc de calcul IA",
+   "density": "0,40 ha agricole par habitant (2024)",
+   "cohesion": "87 sur 100 (2025)",
+   "state": "35 000 $ de recettes publiques par habitant",
+   "autonomy": "23,1 Md$ d'industrie avancée, 4 096 $ par habitant",
+   "cyber": "100,0 sur 100 (2024)"
   }
  },
  {
@@ -265,18 +369,26 @@
   "scores": {
    "food": 5,
    "energy": 5,
-   "isolation": 3,
+   "isolation": 1,
+   "target": 3,
+   "density": 4,
    "cohesion": 4,
-   "density": 5,
+   "state": 5,
    "autonomy": 4,
-   "target": 2,
-   "state": 4,
    "cyber": 4
   },
   "note": "Ressources immenses, destin lié aux États-Unis.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 93.2
+   "food": "567 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "exportateur net (2024)",
+   "isolation": "70 km, États-Unis",
+   "target": "alliance militaire",
+   "density": "1,36 ha agricole par habitant (2024)",
+   "cohesion": "81 sur 100 (2025)",
+   "state": "27 500 $ de recettes publiques par habitant",
+   "autonomy": "71,8 Md$ d'industrie avancée, 1 724 $ par habitant",
+   "cyber": "93,2 sur 100 (2024)"
   }
  },
  {
@@ -284,119 +396,167 @@
   "name": "Brésil",
   "scores": {
    "food": 5,
-   "energy": 4,
+   "energy": 5,
    "isolation": 4,
-   "cohesion": 2,
+   "target": 5,
    "density": 4,
-   "autonomy": 4,
-   "target": 4,
-   "state": 2,
+   "cohesion": 1,
+   "state": 3,
+   "autonomy": 3,
    "cyber": 5
   },
   "note": "Géant agricole, violence et inégalités.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 96.5
+   "food": "412 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "exportateur net (2024)",
+   "isolation": "5 750 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "1,11 ha agricole par habitant (2024)",
+   "cohesion": "55 sur 100 (2025)",
+   "state": "9 200 $ de recettes publiques par habitant",
+   "autonomy": "85,7 Md$ d'industrie avancée, 403 $ par habitant",
+   "cyber": "96,5 sur 100 (2024)"
   }
  },
  {
   "id": "CR",
   "name": "Costa Rica",
   "scores": {
-   "food": 3,
-   "energy": 3,
+   "food": 4,
+   "energy": 2,
    "isolation": 3,
-   "cohesion": 4,
-   "density": 3,
-   "autonomy": 2,
    "target": 5,
-   "state": 3,
+   "density": 2,
+   "cohesion": 4,
+   "state": 2,
+   "autonomy": 2,
    "cyber": 3
   },
-  "note": "Pas d'armée, céréales importées.",
+  "note": "Pas d'armée, récoltes locales, énergie importée.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 75.1
+   "food": "198 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "59 % importés (2024)",
+   "isolation": "1 640 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "0,31 ha agricole par habitant (2024)",
+   "cohesion": "78 sur 100 (2025)",
+   "state": "5 000 $ de recettes publiques par habitant",
+   "autonomy": "1,8 Md$ d'industrie avancée, 355 $ par habitant",
+   "cyber": "75,1 sur 100 (2024)"
   }
  },
  {
   "id": "PT",
   "name": "Portugal",
   "scores": {
-   "food": 3,
-   "energy": 3,
-   "isolation": 3,
-   "cohesion": 4,
-   "density": 3,
-   "autonomy": 3,
+   "food": 2,
+   "energy": 2,
+   "isolation": 2,
    "target": 3,
+   "density": 2,
+   "cohesion": 4,
    "state": 4,
+   "autonomy": 3,
    "cyber": 5
   },
-  "note": "Paisible et périphérique, céréales importées.",
+  "note": "Paisible, mais céréales et énergie importées.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 99.9
+   "food": "72 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
+   "energy": "74 % importés (2024)",
+   "isolation": "800 km, France",
+   "target": "alliance militaire",
+   "density": "0,35 ha agricole par habitant (2024)",
+   "cohesion": "77 sur 100 (2025)",
+   "state": "23 100 $ de recettes publiques par habitant",
+   "autonomy": "10,4 Md$ d'industrie avancée, 959 $ par habitant",
+   "cyber": "99,9 sur 100 (2024)"
   }
  },
  {
   "id": "JP",
   "name": "Japon",
   "scores": {
-   "food": 2,
+   "food": 1,
    "energy": 1,
    "isolation": 2,
-   "cohesion": 5,
+   "target": 3,
    "density": 1,
-   "autonomy": 5,
-   "target": 1,
+   "cohesion": 5,
    "state": 4,
+   "autonomy": 5,
    "cyber": 5
   },
   "note": "Industrie et cohésion, forte dépendance aux importations, région tendue.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 97.6
+   "food": "47 % des besoins couverts sans importations, stress hydrique 37 % (2022)",
+   "energy": "87 % importés (2024)",
+   "isolation": "950 km, Russie",
+   "target": "alliance militaire",
+   "density": "0,04 ha agricole par habitant (2024)",
+   "cohesion": "86 sur 100 (2025)",
+   "state": "20 000 $ de recettes publiques par habitant",
+   "autonomy": "458,9 Md$ d'industrie avancée, 3 719 $ par habitant",
+   "cyber": "97,6 sur 100 (2024)"
   }
  },
  {
   "id": "BT",
   "name": "Bhoutan",
   "scores": {
-   "food": 2,
+   "food": 1,
    "energy": 4,
    "isolation": 1,
-   "cohesion": 4,
-   "density": 4,
-   "autonomy": 1,
    "target": 5,
-   "state": 2,
+   "density": 3,
+   "cohesion": 4,
+   "state": 1,
+   "autonomy": 1,
    "cyber": 3
   },
   "note": "Paisible et hydroélectrique, coincé entre Inde et Chine.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 60.8
+   "food": "39 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "24 % importés (2023)",
+   "isolation": "50 km, Chine",
+   "target": "aucun des trois facteurs",
+   "density": "0,66 ha agricole par habitant (2024)",
+   "cohesion": "80 sur 100 (2025)",
+   "state": "3 900 $ de recettes publiques par habitant",
+   "autonomy": "pas de donnée, industrie très réduite",
+   "cyber": "60,8 sur 100 (2024)"
   }
  },
  {
   "id": "GY",
   "name": "Guyana",
   "scores": {
-   "food": 4,
-   "energy": 3,
-   "isolation": 1,
+   "food": 5,
+   "energy": 5,
+   "isolation": 4,
+   "target": 5,
+   "density": 3,
    "cohesion": 2,
-   "density": 5,
+   "state": 4,
    "autonomy": 1,
-   "target": 4,
-   "state": 2,
    "cyber": 2
   },
-  "note": "Autosuffisance alimentaire, différend territorial avec le Venezuela.",
+  "note": "Riz, pétrole et peu d'habitants. Industrie quasi absente et différend territorial avec le Venezuela.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 47.4
+   "food": "320 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
+   "energy": "exportateur net (2023)",
+   "isolation": "3 120 km, États-Unis",
+   "target": "aucun des trois facteurs",
+   "density": "0,86 ha agricole par habitant (2024)",
+   "cohesion": "61 sur 100 (2025)",
+   "state": "17 400 $ de recettes publiques par habitant",
+   "autonomy": "pas de donnée, industrie très réduite",
+   "cyber": "47,4 sur 100 (2024)"
   }
  },
  {
@@ -406,37 +566,53 @@
    "food": 1,
    "energy": 1,
    "isolation": 2,
-   "cohesion": 5,
+   "target": 5,
    "density": 1,
-   "autonomy": 4,
-   "target": 1,
+   "cohesion": 5,
    "state": 5,
+   "autonomy": 5,
    "cyber": 5
   },
   "note": "État très efficace, presque tout est importé.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 99.9
+   "food": "moins de 10 % des besoins couverts sans importations, stress hydrique 33 % (2022)",
+   "energy": "294 % importés (2024)",
+   "isolation": "1 260 km, Inde",
+   "target": "aucun des trois facteurs",
+   "density": "0 ha agricole par habitant (2024)",
+   "cohesion": "86 sur 100 (2025)",
+   "state": "30 100 $ de recettes publiques par habitant",
+   "autonomy": "81,6 Md$ d'industrie avancée, 13 357 $ par habitant",
+   "cyber": "99,9 sur 100 (2024)"
   }
  },
  {
   "id": "US",
   "name": "États-Unis",
   "scores": {
-   "food": 5,
+   "food": 4,
    "energy": 5,
-   "isolation": 3,
-   "cohesion": 2,
-   "density": 4,
-   "autonomy": 5,
+   "isolation": 4,
    "target": 1,
-   "state": 3,
+   "density": 4,
+   "cohesion": 3,
+   "state": 5,
+   "autonomy": 5,
    "cyber": 5
   },
-  "note": "Ressources complètes, mais au centre de la course à l'IA.",
+  "note": "Ressources complètes, mais au centre de la course à l'IA et cible évidente.",
   "reviewed": "2026-12-28",
   "measures": {
-   "cyber": 99.9
+   "food": "361 % des besoins couverts sans importations, stress hydrique 28 % (2022)",
+   "energy": "exportateur net (2024)",
+   "isolation": "5 280 km, Royaume-Uni",
+   "target": "puissance nucléaire, alliance militaire, grand parc de calcul IA",
+   "density": "1,23 ha agricole par habitant (2024)",
+   "cohesion": "66 sur 100 (2025)",
+   "state": "26 900 $ de recettes publiques par habitant",
+   "autonomy": "1 322,6 Md$ d'industrie avancée, 3 870 $ par habitant",
+   "cyber": "99,9 sur 100 (2024)"
   }
  }
 ]

@@ -68,6 +68,8 @@ button:hover{background:var(--lake)}
 .pips{display:flex;gap:4px;align-items:center}
 .pips i{width:11px;height:11px;border-radius:50%;border:1.5px solid var(--c)}.pips i.on{background:var(--c)}
 
+#rules{display:grid;gap:26px 56px;margin-top:18px}
+.rule{border-bottom:1px solid var(--line);padding:6px 0}.rule summary{cursor:pointer;min-height:40px;display:list-item;padding:6px 0;font-weight:500}
 section{padding-top:58px}
 .item{padding:16px 0;border-bottom:1px solid var(--line)}
 .item>a{font-weight:500;font-size:1.2rem;line-height:1.25}
@@ -79,6 +81,7 @@ footer{margin-top:60px;padding:26px 0 40px;background:var(--lake)}
 #fears{position:sticky;top:20px}
 .cats{grid-template-columns:1fr 1fr}
 #ranking summary{grid-template-columns:34px 1fr 150px 48px}.mini{width:150px;height:50px}.detail{padding-left:44px}
+#rules{grid-template-columns:1fr 1fr}
 .two{display:grid;grid-template-columns:1fr 1fr;gap:56px}.two>div+div{margin-top:0}}
 @media(prefers-reduced-motion:reduce){#scene .hill{transition:none}}
 </style>
@@ -102,10 +105,11 @@ footer{margin-top:60px;padding:26px 0 40px;background:var(--lake)}
 <div><h2>Les probabilités publiées</h2><p class="quiet">Relevées telles quelles, hors calcul : événements et horizons diffèrent.</p><div id="probs"></div></div>
 <div><h2>Comment lire tout ça</h2>
 <p>Chaque pays est noté de 1 à 5 sur neuf critères, rangés en quatre catégories. Un scénario donne un poids à chaque catégorie, jamais à un critère : en ajouter un affine l'image sans la déformer.</p>
-<p><strong>La plupart des notes sont des jugements, pas des mesures.</strong> Le rang plausible montre ce qui se passe si chaque note se trompe d'un point au plus. Si deux pays se recouvrent, leur ordre ne veut pas dire grand-chose.</p>
+<p><strong>Les notes viennent de données publiques, les seuils et les poids sont des choix.</strong> Le rang plausible montre ce qui se passe si chaque note se trompe d'un point au plus. Si deux pays se recouvrent, leur ordre ne veut pas dire grand-chose.</p>
 <p>La veille ajuste seulement l'importance des scénarios, lentement. Elle ne change jamais la note d'un pays.</p>
 <div id="ideas"></div></div>
 </section>
+<section><h2>D'où viennent les notes</h2><p class="quiet">Pour chaque critère : la règle, sa limite et sa source.</p><div id="rules"></div></section>
 </main>
 <footer><div class="wrap quiet">Données et code ouverts sur <a href="https://github.com/Dubrzr/where-to-live">GitHub</a>. Ceci n'est pas un conseil d'expatriation.</div></footer>
 <script src="model.js"></script>
@@ -148,7 +152,7 @@ async function start() {
         const pips = el("span", "pips"); pips.setAttribute("role", "img"); pips.setAttribute("aria-label", c.scores[q.id] + " sur 5");
         for (let n = 1; n <= 5; n++) pips.append(el("i", n <= c.scores[q.id] ? "on" : ""));
         const row = add(el("div", "crit"), el("span", "", q.name), pips);
-        if (c.measures && c.measures[q.id] != null) row.append(el("small", "", `Mesuré : ${num(c.measures[q.id])}${q.unit}`));
+        row.append(el("small", "", c.measures[q.id]));
         box.append(row);
       }
       cats.append(box);
@@ -210,8 +214,13 @@ async function start() {
   $("probs").replaceChildren(...(probs.length ? probs : [el("p", "quiet", "Aucune probabilité relevée pour l'instant.")]));
   const ideas = [...new Set(news.map(n => n.criterion_idea).filter(Boolean))].slice(0, 5);
   if (ideas.length) $("ideas").append(el("p", "", "Critères suggérés par la veille, à examiner : " + ideas.join(", ") + "."));
-  const sources = criteria.filter(c => c.source);
-  $("ideas").append(...sources.map(c => { const a = el("a", "", c.basis); a.href = c.source; return add(el("p", "quiet", c.name + " : "), a); }));
+  $("rules").append(...categories.map(k => {
+    const box = el("div", "cat"); box.style.setProperty("--c", color(k.id));
+    return add(box, add(el("h3"), el("span", "", k.name)), ...criteria.filter(q => q.category === k.id).map(q => {
+      const d = el("details", "rule"), a = el("a", "", q.basis); a.href = q.source; a.rel = "noopener";
+      return add(d, el("summary", "", q.name), el("p", "", q.rule), el("p", "quiet", "Limite : " + q.limit), add(el("p", "quiet", "Source : "), a));
+    }));
+  }));
 }
 start().catch(() => { $("lead").textContent = "Impossible de charger les données. Recharge la page."; });
 </script></body></html>

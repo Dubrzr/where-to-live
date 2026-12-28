@@ -6,7 +6,7 @@ Classement ouvert et réglable de 22 pays selon leur résilience aux risques li�
 
 | Élément | Rythme | Qui décide |
 |---|---|---|
-| Notes des pays (`site/data/countries.json`) | Rare | Un humain, par commit ou pull request |
+| Notes des pays (`site/data/countries.json`) | Une fois par an | Script `scripts/indicators.py`, à partir de données publiques |
 | Critères et scénarios | Rare | Un humain, par commit ou pull request |
 | Importance des scénarios | Chaque jour, bornée | Calcul fixe, à partir des signaux relevés |
 | Signaux et probabilités citées | Chaque jour | Claude, citations contrôlées par GitHub Actions |
@@ -37,6 +37,7 @@ Seul réglage requis : Settings, Pages, Source, **GitHub Actions**.
 ```
 python -m unittest discover tests
 python -m http.server -d site
+python scripts/indicators.py     # recalcule les notes des pays
 ```
 
 Python 3.13 et Node (pour un test), sans dépendance à installer.
@@ -47,6 +48,7 @@ Police Alegreya Sans sous licence SIL OFL (`site/fonts/LICENSE`).
 
 ## Limites
 
-- Huit critères sur neuf et tous les poids sont des jugements. Seule la préparation cyber repose sur une donnée publique (UIT, 2024). Prochaine étape : sourcer les autres.
+- Les notes sont calculées, mais les seuils, les parts des critères et les poids des catégories restent des choix.
+- FAO et Banque mondiale sont lues par les miroirs GitHub d'Open Numbers. Les recettes publiques (FMI) et l'indice cyber (UIT) ont été relevés sur des sites qui les republient, puis recopiés dans le script.
 - La sélection des articles dépend des recherches de Claude, un modèle d'Anthropic, y compris quand un article parle d'Anthropic.
 - Aucun pays ne protège d'une ASI hostile.

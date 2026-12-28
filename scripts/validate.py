@@ -23,6 +23,9 @@ def check():
     for c in countries:
         assert set(c["scores"]) == criteria, f"critères manquants : {c['id']}"
         assert all(1 <= v <= 5 for v in c["scores"].values()), f"note hors 1 à 5 : {c['id']}"
+        assert set(c["measures"]) == criteria, f"note sans mesure : {c['id']}"
+    for c in grid:
+        assert c["rule"] and c["limit"] and c["source"].startswith("https://"), f"règle ou source absente : {c['id']}"
     for item in load("news.json"):
         assert item["url"].startswith(("https://", "http://")), "lien invalide"
 
