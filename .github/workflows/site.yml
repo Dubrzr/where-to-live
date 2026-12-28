@@ -1,8 +1,6 @@
-name: Veille et publication
+name: Contrôle et publication
 
 on:
-  schedule:
-    - cron: "17 5 * * *"   # tous les jours à 5 h 17 UTC
   push:
     branches: [main]
   workflow_dispatch:
@@ -31,21 +29,16 @@ jobs:
           python-version: "3.13"
       - name: Tests
         run: python -m unittest discover tests
-      - name: Veille quotidienne
-        if: github.event_name != 'push'
-        env:
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          CLAUDE_MODEL: ${{ vars.CLAUDE_MODEL }}
-        run: python scripts/update.py
+      - name: Contrôle des citations
+        run: python scripts/verify.py
       - name: Validation
         run: python scripts/validate.py
-      - name: Enregistrer la veille
-        if: github.event_name != 'push'
+      - name: Enregistrer le contrôle
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add site/data
-          git diff --cached --quiet || (git commit -m "Veille du $(date -u +%F)" && git push)
+          git diff --cached --quiet || (git commit -m "Contrôle des citations du $(date -u +%F)" && git push)
       - uses: actions/upload-pages-artifact@v5
         with:
           path: site

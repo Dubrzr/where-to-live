@@ -23,12 +23,14 @@ def scenario_weights(scenarios, news, today):
     """Poids de départ, ajustés par la moyenne quotidienne des signaux.
 
     On moyenne par source puis par jour : dix articles sur le même sujet
-    ne comptent pas dix fois.
+    ne comptent pas dix fois. Un signal dont la citation est introuvable est ignoré.
     """
     raw = {}
     for scenario in scenarios:
         days = {}
         for item in news:
+            if item.get("check") == "absent":
+                continue
             for signal in item["signals"]:
                 if signal["scenario"] == scenario["id"]:
                     by_source = days.setdefault(item["analyzed"], {})
@@ -57,3 +59,13 @@ def country_scores(countries, scenarios, weights):
             score += weights[s["id"]] / total * fit
         result[country["id"]] = round(score, 2)
     return result
+
+
+def recompute(day):
+    """Recalcule l'entrée d'historique d'un jour à partir des données présentes."""
+    scenarios = load("scenarios.json")
+    weights = scenario_weights(scenarios, load("news.json"), date.fromisoformat(day))
+    history = [h for h in load("history.json") if h["date"] != day]
+    history.append({"date": day, "weights": {k: round(v, 2) for k, v in weights.items()},
+                    "scores": country_scores(load("countries.json"), scenarios, weights)})
+    save("history.json", sorted(history, key=lambda h: h["date"]))

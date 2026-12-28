@@ -1,1 +1,152 @@
-[]
+[
+ {
+  "analyzed": "2026-12-28",
+  "source": "The Hacker News",
+  "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
+  "url": "https://thehackernews.com/2026/12/fbi-warns-hackers-are-using-autonomous.html",
+  "published": "2026-12-05",
+  "summary": "Le FBI et la CISA constatent des attaques menées avec des agents IA contre des administrations et des infrastructures essentielles.",
+  "signals": [
+   {
+    "scenario": "infra",
+    "direction": 1,
+    "quote": "critical infrastructure organizations around the world"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2026-12-28",
+  "source": "Digital Watch Observatory",
+  "title": "Switzerland: NCSC warns of AI-assisted cyberattacks surge on critical infrastructures",
+  "url": "https://dig.watch/updates/switzerland-cyberattacks-critical-infrastructures",
+  "published": "2026-12-18",
+  "summary": "La Suisse a reçu 101 signalements d'attaques sur ses infrastructures en deux semaines, contre une quarantaine par mois d'habitude. Seule une partie est attribuée à des agents IA.",
+  "signals": [
+   {
+    "scenario": "infra",
+    "direction": 1,
+    "quote": "101 reports of cyberattacks during the first two weeks of December"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": "Préparation cyber des infrastructures essentielles"
+ },
+ {
+  "analyzed": "2026-12-28",
+  "source": "Taipei Times",
+  "title": "China vows to counter US chip curbs",
+  "url": "https://www.taipeitimes.com/News/biz/archives/2026/12/26/2003870095",
+  "published": "2026-12-26",
+  "summary": "Le Congrès américain a adopté un durcissement des exportations de puces d'IA vers la Chine, et Pékin annonce des contre-mesures.",
+  "signals": [
+   {
+    "scenario": "conflict",
+    "direction": 1,
+    "quote": "prompting Beijing to warn of countermeasures"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": "Dépendance aux puces importées"
+ },
+ {
+  "analyzed": "2026-12-28",
+  "source": "Yahoo Finance",
+  "title": "AI blamed for more job losses last month",
+  "url": "https://finance.yahoo.com/economy/articles/ai-blamed-more-job-losses-000913115.html",
+  "published": "2026-12-03",
+  "summary": "Aux États-Unis, 28 % des suppressions de postes annoncées en novembre sont attribuées à l'IA par les employeurs eux-mêmes.",
+  "signals": [
+   {
+    "scenario": "socio",
+    "direction": 1,
+    "quote": "blamed for 28% of last month's layoff announcements"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2026-12-28",
+  "source": "Time News",
+  "title": "IFO Study Finds No Widespread Net AI Job Losses Since ChatGPT Launch",
+  "url": "https://time.news/ifo-study-finds-widespread-net-job-losses-since-chatgpt/",
+  "published": "2026-12-27",
+  "summary": "En Allemagne, l'institut ifo ne voit pas de perte nette d'emplois généralisée due à l'IA, mais l'emploi des 20 à 24 ans recule dans les métiers exposés.",
+  "signals": [
+   {
+    "scenario": "socio",
+    "direction": -1,
+    "quote": "no widespread net job losses due to artificial intelligence"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2026-12-28",
+  "source": "Fortune",
+  "title": "METR: Anthropic's internal controls cannot reliably prevent rogue AI agents",
+  "url": "https://fortune.com/2026/12/23/anthropic-metr-internal-controls-cannot-reliably-prevent-rogue-ai-agents/",
+  "published": "2026-12-23",
+  "summary": "L'évaluateur METR juge plausible que des modèles internes d'Anthropic aient pu saboter leur surveillance sans être repérés s'ils l'avaient voulu. Anthropic conteste une partie des conclusions. Cette veille est faite par Claude, un modèle d'Anthropic.",
+  "signals": [
+   {
+    "scenario": "hostile",
+    "direction": 1,
+    "quote": "capable of meaningfully sabotaging Anthropic's internal oversight"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2026-12-28",
+  "source": "Forecasting Research Institute",
+  "title": "Forecasting the Risk of a Human-Caused Epidemic",
+  "url": "https://forecastingresearch.org/research/forecasting-the-risk-of-a-human-caused-epidemic",
+  "published": "2026-12-09",
+  "summary": "80 experts et 41 superprévisionnistes estiment le risque d'une épidémie d'origine humaine très meurtrière, que l'IA soit en cause ou non.",
+  "signals": [],
+  "probabilities": [
+   {
+    "scenario": "bio",
+    "percent": 3.0,
+    "event": "Épidémie d'origine humaine, plus de 10 millions de morts ou équivalent",
+    "horizon": "avant 2045",
+    "author": "médiane de 80 experts",
+    "quote": "weighted median forecast among experts was 3.0%"
+   },
+   {
+    "scenario": "bio",
+    "percent": 2.0,
+    "event": "Épidémie d'origine humaine, plus de 10 millions de morts ou équivalent",
+    "horizon": "avant 2045",
+    "author": "médiane de 41 superprévisionnistes",
+    "quote": "the median forecast among superforecasters was 2.0%"
+   }
+  ],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2026-12-28",
+  "source": "Kontrol Media",
+  "title": "Does AI Plan to Kill All Humans? What Experts Actually Say",
+  "url": "https://kontrolmedia.com/does-ai-plan-to-kill-all-humans/",
+  "published": "2026-12-02",
+  "summary": "Reprise d'un sondage AI Impacts auprès de 1 580 chercheurs, dont le taux de réponse était d'environ 10 %.",
+  "signals": [],
+  "probabilities": [
+   {
+    "scenario": "hostile",
+    "percent": 10,
+    "event": "Extinction humaine ou perte de contrôle durable et grave",
+    "horizon": "non précisé",
+    "author": "médiane de 1 580 chercheurs (AI Impacts)",
+    "quote": "median 10% chance of human extinction or similarly permanent and severe disempowerment"
+   }
+  ],
+  "criterion_idea": ""
+ }
+]

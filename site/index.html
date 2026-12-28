@@ -72,7 +72,7 @@ async function start() {
   let weights = { ...base };
   const open = new Set();
   $("status").textContent = last
-    ? `Dernière veille : ${day(last.date)}, ${last.articles_read} articles lus.` + (last.feeds_failed.length ? ` Sources en échec : ${last.feeds_failed.join(", ")}.` : "")
+    ? `Dernière veille : ${day(last.date)}, ${news.filter(n => n.analyzed === last.date).length} articles retenus.`
     : "La veille quotidienne n'a pas encore tourné : ce sont les poids de départ.";
   const share = id => { const t = Object.values(weights).reduce((a, b) => a + b, 0); return t ? Math.round(100 * weights[id] / t) : 0; };
   const outs = {};
@@ -111,14 +111,16 @@ async function start() {
   $("reset").onclick = () => { weights = { ...base }; scenarios.forEach((s, i) => inputs[i].value = base[s.id]); render(); };
   render();
 
+  const checks = { ok: "Citation retrouvée dans la page.", inaccessible: "Page fermée aux robots, citation non contrôlée.", absent: "Citation introuvable, signal non compté." };
+  const status = n => checks[n.check] || "Citation à contrôler.";
   const names = Object.fromEntries(scenarios.map(s => [s.id, s.name]));
   const link = n => { const a = el("a", "", n.title); if (/^https?:/.test(n.url)) a.href = n.url; a.rel = "noopener"; return a; };
   const fill = (id, cards, empty) => $(id).replaceChildren(...(cards.length ? cards : [el("p", "mute", empty)]));
   fill("news", news.filter(n => n.signals.length).slice(0, 20).map(n => add(el("div", "card"), link(n), el("p", "", n.summary),
-    el("p", "mute", `${n.source}, ${day(n.published)}. ` + n.signals.map(s => `${names[s.scenario]} : ${s.direction > 0 ? "plus" : "moins"} plausible`).join(". ") + "."))),
+    el("p", "mute", `${n.source}, ${day(n.published)}. ` + n.signals.map(s => `${names[s.scenario]} : ${s.direction > 0 ? "plus" : "moins"} plausible`).join(". ") + ". " + status(n)))),
     "Aucun signal pour l'instant.");
   fill("probs", news.flatMap(n => n.probabilities.map(p => add(el("div", "card"), el("strong", "", `${p.percent} % : ${p.event}`),
-    el("p", "mute", `Horizon : ${p.horizon}. Auteur : ${p.author}. « ${p.quote} »`), link(n)))).slice(0, 30), "Aucune probabilité relevée pour l'instant.");
+    el("p", "mute", `Horizon : ${p.horizon}. Auteur : ${p.author}. « ${p.quote} » ${status(n)}`), link(n)))).slice(0, 30), "Aucune probabilité relevée pour l'instant.");
   fill("ideas", news.filter(n => n.criterion_idea).slice(0, 15).map(n => add(el("div", "card"), el("p", "", n.criterion_idea), link(n))), "Aucune suggestion pour l'instant.");
   $("criteria").append(...criteria.map(c => add(el("p"), el("strong", "", c.name + " : "), c.question)));
 }

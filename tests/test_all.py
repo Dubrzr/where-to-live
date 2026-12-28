@@ -2,12 +2,12 @@ import json
 import subprocess
 import sys
 import unittest
-from datetime import date, datetime, timezone
+from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
-import model, update, validate  # noqa: E402
+import ingest, model, validate, verify  # noqa: E402
 
 TODAY = date(2026, 12, 28)
 
@@ -40,28 +40,31 @@ class Tests(unittest.TestCase):
         news = [item(1, day=date.fromordinal(TODAY.toordinal() - i).isoformat()) for i in range(180)]
         self.assertLess(self.weights(news)["bio"], 14.2)
 
-    def test_invented_quotes_rejected(self):
-        article = {"title": "T", "text": "Experts give a 10% chance of doom by 2050.", "source": "A",
-                   "url": "https://x.org", "published": "2026-12-28"}
-        prob = {"scenario": "hostile", "event": "e", "horizon": "2050", "author": "x"}
-        result = {"index": 0, "summary": "s", "criterion_idea": "",
-                  "signals": [{"scenario": "bio", "direction": 1, "quote": "never written"}],
-                  "probabilities": [{**prob, "percent": 10, "quote": "a 10% chance of doom"},
-                                    {**prob, "percent": 1, "quote": "a 10% chance of doom"}]}
-        out = update.to_records([result, {**result, "index": 9}], [article], TODAY)
-        self.assertEqual(len(out), 1)
-        self.assertEqual(out[0]["signals"], [])
-        self.assertEqual([p["percent"] for p in out[0]["probabilities"]], [10])
+    def test_missing_quote_does_not_count(self):
+        self.assertEqual(self.weights([{**item(1), "check": "absent"}]), self.weights([]))
+        self.assertNotEqual(self.weights([{**item(1), "check": "inaccessible"}]), self.weights([]))
 
-    def test_feed(self):
-        def node(title, link, day):
-            return f"<item><title>{title}</title><link>{link}</link><pubDate>{day} 10:00:00 GMT</pubDate></item>"
-        raw = ("<rss><channel>" + node("AI risk", "https://a.org", "Sun, 27 Dec 2026")
-               + node("AI old", "https://b.org", "Tue, 01 Dec 2026")
-               + node("AI bad", "javascript:x", "Sun, 27 Dec 2026")
-               + node("Insects", "https://c.org", "Sun, 27 Dec 2026") + "</channel></rss>")
-        got = update.parse_feed(raw, "A", datetime(2026, 12, 28, tzinfo=timezone.utc))
-        self.assertEqual([a["url"] for a in got], ["https://a.org"])
+    def test_quote_check(self):
+        page = "<title>T</title><script>secret</script><p>A <b>10%</b> chance, it\u2019s said &amp; done.</p>"
+        self.assertEqual(verify.status(page, ["10% chance, it's said"]), "ok")
+        self.assertEqual(verify.status(page, ["a 1% chance"]), "absent")
+        self.assertEqual(verify.status(page, ["secret"]), "absent")
+
+    def test_ingest(self):
+        prob = {"scenario": "bio", "percent": 3.0, "event": "e", "horizon": "h", "author": "a", "quote": "was 3.0% for"}
+        good = {"source": "A", "title": "T", "url": "https://a.org", "published": "2026-12-28", "summary": "s",
+                "signals": [{"scenario": "bio", "direction": 1, "quote": "q"}], "probabilities": [prob],
+                "criterion_idea": ""}
+        ids = {s["id"] for s in self.scenarios}
+        added, news = ingest.merge([good, good], [], ids, TODAY)
+        self.assertEqual((len(added), len(news)), (1, 1))
+        bad = [{"url": "javascript:x"}, {"published": "2027-01-01"},
+               {"probabilities": [{**prob, "percent": 30}]},
+               {"signals": [{"scenario": "zzz", "direction": 1, "quote": "q"}]},
+               {"signals": [{"scenario": "bio", "direction": 1, "quote": "mot " * 15}]}]
+        for change in bad:
+            with self.assertRaises(ValueError):
+                ingest.merge([{**good, **change}], [], ids, TODAY)
 
     def test_browser_matches_python(self):
         countries, weights = model.load("countries.json"), self.weights([])
