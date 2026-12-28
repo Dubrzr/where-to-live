@@ -19,21 +19,26 @@ function scores(countries, scenarios, weights, criteria) {
 
 // Rang plausible (80 % des tirages) si chaque note est fausse d'un point au plus
 // et chaque poids de scénario de 30 % au plus. Tirage à graine fixe.
-function rankRanges(countries, scenarios, weights, criteria, draws = 400) {
+function rankRanges(countries, scenarios, weights, criteria, draws = 200) {
   let seed = 42;
   const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647;
-  const ranks = Object.fromEntries(countries.map(c => [c.id, []]));
-  for (let i = 0; i < draws; i++) {
-    const w = Object.fromEntries(Object.entries(weights).map(([k, v]) => [k, v * (0.7 + 0.6 * rnd())]));
-    const cs = countries.map(c => ({ id: c.id, scores: Object.fromEntries(Object.entries(c.scores)
-      .map(([k, v]) => [k, Math.min(5, Math.max(1, v - 1 + 2 * rnd()))])) }));
-    const s = scores(cs, scenarios, w, criteria);
-    Object.keys(ranks).sort((a, b) => s[b] - s[a]).forEach((id, r) => ranks[id].push(r + 1));
+  const useful = scenarios.filter(s => s.country_matters), n = countries.length;
+  const notes = countries.map(c => criteria.map(k => c.scores[k.id]));
+  const ranks = countries.map(() => new Uint16Array(draws)), value = new Float64Array(n), order = [...Array(n).keys()];
+  for (let d = 0; d < draws; d++) {
+    // Le score est linéaire : on calcule d'abord le poids effectif de chaque critère.
+    const w = useful.map(s => weights[s.id] * (0.7 + 0.6 * rnd()));
+    const effective = criteria.map(k => useful.reduce((t, s, i) => t + w[i] * s.weights[k.category] * k.share, 0));
+    for (let i = 0; i < n; i++) {
+      let t = 0;
+      for (let j = 0; j < effective.length; j++) t += effective[j] * Math.min(5, Math.max(1, notes[i][j] - 1 + 2 * rnd()));
+      value[i] = t;
+    }
+    order.sort((a, b) => value[b] - value[a]).forEach((i, r) => { ranks[i][d] = r + 1; });
   }
-  for (const id in ranks) {
-    const r = ranks[id].sort((a, b) => a - b);
-    ranks[id] = [r[Math.floor(draws * 0.1)], r[Math.floor(draws * 0.9) - 1]];
-  }
-  return ranks;
+  return Object.fromEntries(countries.map((c, i) => {
+    const r = ranks[i].sort();
+    return [c.id, [r[Math.floor(draws * 0.1)], r[Math.floor(draws * 0.9) - 1]]];
+  }));
 }
 if (typeof module !== "undefined") module.exports = { categoryScores, scores, rankRanges };

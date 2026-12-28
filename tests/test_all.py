@@ -78,11 +78,16 @@ class Tests(unittest.TestCase):
         self.assertEqual([indicators.grade(v, (200, 133, 100, 65)) for v in (200, 199, 100, 65, 64)], [5, 4, 3, 2, 1])
         self.assertEqual([indicators.grade(v, (0, 25, 50, 75)) for v in (-9, 0, 25, 75, 76)], [5, 5, 4, 2, 1])
 
+    def test_missing_data_never_helps(self):
+        for country in model.load("countries.json"):
+            for criterion in country["missing"]:
+                self.assertEqual(country["scores"][criterion], 1)
+
     def test_browser_matches_python(self):
         countries, weights, criteria = model.load("countries.json"), self.weights([]), model.load("criteria.json")
-        code = ("const m=require('./site/model.js');const [c,s,w,k]=JSON.parse(process.argv[1]);"
+        code = ("const m=require('./site/model.js');const [c,s,w,k]=JSON.parse(require('fs').readFileSync(0));"
                 "console.log(JSON.stringify(m.scores(c,s,w,k)))")
-        out = subprocess.run(["node", "-e", code, json.dumps([countries, self.scenarios, weights, criteria])],
+        out = subprocess.run(["node", "-e", code], input=json.dumps([countries, self.scenarios, weights, criteria]),
                              cwd=ROOT, capture_output=True, text=True, check=True).stdout
         for key, value in model.country_scores(countries, self.scenarios, weights, criteria).items():
             self.assertAlmostEqual(json.loads(out)[key], value, places=1)

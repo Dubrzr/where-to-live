@@ -1,618 +1,6232 @@
 [
  {
-  "id": "NZ",
-  "name": "Nouvelle-Zélande",
+  "id": "AF",
+  "name": "Afghanistan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
   "scores": {
-   "food": 5,
-   "energy": 3,
-   "isolation": 5,
+   "food": 1,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
    "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "52 % des besoins couverts sans importations, stress hydrique 55 % (2022)",
+   "energy": "70 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "90 km, Pakistan, conflit armé en cours (260 morts au combat en 2024)",
+   "cohesion": "29 sur 100",
+   "density": "0,87 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 3 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "18,4 sur 100"
+  }
+ },
+ {
+  "id": "ZA",
+  "name": "Afrique du Sud",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 1,
+   "isolation": 5,
+   "cohesion": 2,
    "density": 4,
-   "cohesion": 5,
-   "state": 4,
-   "autonomy": 3,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "135 % des besoins couverts sans importations, stress hydrique 68 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "1 % du pétrole consommé produit sur place",
+   "isolation": "7 260 km, Israël",
+   "cohesion": "59 sur 100",
+   "density": "1,49 ha agricole par habitant",
+   "autonomy": "6,8 Md$ d'industrie avancée, 105 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 700 $ de recettes publiques par habitant",
+   "cyber": "86,2 sur 100"
+  }
+ },
+ {
+  "id": "AL",
+  "name": "Albanie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 3,
+   "state": 2,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "110 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
+   "energy": "29 % importés (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "860 km, France",
+   "cohesion": "63 sur 100",
+   "density": "0,48 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie avancée, 70 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "7 400 $ de recettes publiques par habitant",
+   "cyber": "86,5 sur 100"
+  }
+ },
+ {
+  "id": "DZ",
+  "name": "Algérie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
    "cyber": 3
   },
-  "note": "Nourriture, distance et cohésion. Son point faible reste le carburant importé.",
-  "reviewed": "2026-12-28",
   "measures": {
-   "food": "474 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
-   "energy": "35 % importés (2024)",
-   "isolation": "7 360 km, États-Unis",
+   "food": "43 % des besoins couverts sans importations, stress hydrique 145 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "620 km, France",
+   "cohesion": "51 sur 100",
+   "density": "0,87 ha agricole par habitant",
+   "autonomy": "0,7 Md$ d'industrie avancée, 14 $ par habitant",
    "target": "aucun des trois facteurs",
-   "density": "1,82 ha agricole par habitant (2024)",
-   "cohesion": "86 sur 100 (2025)",
-   "state": "22 000 $ de recettes publiques par habitant",
-   "autonomy": "5,2 Md$ d'industrie avancée, 972 $ par habitant",
-   "cyber": "82,6 sur 100 (2024)"
+   "state": "5 400 $ de recettes publiques par habitant",
+   "cyber": "66,0 sur 100"
+  }
+ },
+ {
+  "id": "DE",
+  "name": "Allemagne",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 5,
+   "target": 2,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "182 % des besoins couverts sans importations, stress hydrique 35 % (2022)",
+   "energy": "70 % importés (2024)",
+   "fuel": "3 % du pétrole consommé produit sur place",
+   "isolation": "460 km, Russie",
+   "cohesion": "77 sur 100",
+   "density": "0,20 ha agricole par habitant",
+   "autonomy": "545,1 Md$ d'industrie avancée, 6 529 $ par habitant",
+   "target": "alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "33 900 $ de recettes publiques par habitant",
+   "cyber": "97,9 sur 100"
+  }
+ },
+ {
+  "id": "AD",
+  "name": "Andorre",
+  "region": "Europe",
+  "ranked": false,
+  "missing": [
+   "food",
+   "energy",
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "10 km, France",
+   "cohesion": "89 sur 100",
+   "density": "0,24 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "76,5 sur 100"
+  }
+ },
+ {
+  "id": "AO",
+  "name": "Angola",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "86 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "4 850 km, Israël, conflit armé en cours (25 morts au combat en 2024)",
+   "cohesion": "49 sur 100",
+   "density": "1,16 ha agricole par habitant",
+   "autonomy": "0,4 Md$ d'industrie avancée, 9 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 900 $ de recettes publiques par habitant",
+   "cyber": "39,6 sur 100"
+  }
+ },
+ {
+  "id": "AG",
+  "name": "Antigua-et-Barbuda",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "9 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "99 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 110 km, États-Unis",
+   "cohesion": "77 sur 100",
+   "density": "0,10 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "6 100 $ de recettes publiques par habitant",
+   "cyber": "18,2 sur 100"
+  }
+ },
+ {
+  "id": "SA",
+  "name": "Arabie saoudite",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 5,
+   "autonomy": 4,
+   "target": 2,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "16 % des besoins couverts sans importations, stress hydrique 974 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "1 280 km, Israël",
+   "cohesion": "65 sur 100",
+   "density": "4,75 ha agricole par habitant",
+   "autonomy": "54,7 Md$ d'industrie avancée, 1 479 $ par habitant",
+   "target": "alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "21 400 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
   }
  },
  {
   "id": "AR",
   "name": "Argentine",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
   "scores": {
    "food": 5,
    "energy": 5,
+   "fuel": 5,
    "isolation": 5,
-   "target": 5,
-   "density": 4,
    "cohesion": 2,
-   "state": 3,
+   "density": 4,
    "autonomy": 3,
+   "target": 5,
+   "state": 3,
    "cyber": 2
   },
-  "note": "Nourriture et énergie abondantes, loin de tout, institutions fragiles.",
-  "reviewed": "2026-12-28",
   "measures": {
    "food": "778 % des besoins couverts sans importations, stress hydrique 10 % (2022)",
    "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
    "isolation": "7 010 km, États-Unis",
-   "target": "aucun des trois facteurs",
-   "density": "1,76 ha agricole par habitant (2024)",
-   "cohesion": "63 sur 100 (2025)",
-   "state": "10 400 $ de recettes publiques par habitant",
+   "cohesion": "63 sur 100",
+   "density": "1,76 ha agricole par habitant",
    "autonomy": "27,1 Md$ d'industrie avancée, 590 $ par habitant",
-   "cyber": "51,5 sur 100 (2024)"
+   "target": "aucun des trois facteurs",
+   "state": "11 200 $ de recettes publiques par habitant",
+   "cyber": "51,5 sur 100"
+  }
+ },
+ {
+  "id": "AM",
+  "name": "Arménie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "62 % des besoins couverts sans importations, stress hydrique 62 % (2022)",
+   "energy": "76 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "240 km, Russie",
+   "cohesion": "56 sur 100",
+   "density": "0,54 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie avancée, 72 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 600 $ de recettes publiques par habitant",
+   "cyber": "54,0 sur 100"
   }
  },
  {
   "id": "AU",
   "name": "Australie",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
   "scores": {
    "food": 5,
    "energy": 5,
+   "fuel": 2,
    "isolation": 5,
-   "target": 3,
-   "density": 5,
    "cohesion": 4,
-   "state": 5,
+   "density": 5,
    "autonomy": 3,
+   "target": 3,
+   "state": 5,
    "cyber": 5
   },
-  "note": "Ressources, distance et État solide, mais alliée militaire des États-Unis.",
-  "reviewed": "2026-12-28",
   "measures": {
    "food": "679 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
    "energy": "exportateur net (2024)",
+   "fuel": "28 % du pétrole consommé produit sur place",
    "isolation": "7 260 km, Chine",
-   "target": "alliance militaire",
-   "density": "13,16 ha agricole par habitant (2024)",
-   "cohesion": "81 sur 100 (2025)",
-   "state": "26 100 $ de recettes publiques par habitant",
+   "cohesion": "81 sur 100",
+   "density": "13,16 ha agricole par habitant",
    "autonomy": "27,3 Md$ d'industrie avancée, 990 $ par habitant",
-   "cyber": "96,2 sur 100 (2024)"
+   "target": "alliance avec une puissance nucléaire",
+   "state": "25 600 $ de recettes publiques par habitant",
+   "cyber": "96,2 sur 100"
   }
  },
  {
-  "id": "UY",
-  "name": "Uruguay",
+  "id": "AT",
+  "name": "Autriche",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
   "scores": {
    "food": 5,
-   "energy": 3,
-   "isolation": 5,
-   "target": 5,
-   "density": 5,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
    "cohesion": 4,
-   "state": 3,
-   "autonomy": 2,
+   "density": 2,
+   "autonomy": 5,
+   "target": 5,
+   "state": 5,
    "cyber": 4
   },
-  "note": "Loin, nourricier et stable, avec peu d'industrie.",
-  "reviewed": "2026-12-28",
   "measures": {
-   "food": "432 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
-   "energy": "38 % importés (2024)",
-   "isolation": "7 130 km, États-Unis",
+   "food": "232 % des besoins couverts sans importations, stress hydrique 9 % (2022)",
+   "energy": "56 % importés (2024)",
+   "fuel": "7 % du pétrole consommé produit sur place",
+   "isolation": "610 km, France",
+   "cohesion": "80 sur 100",
+   "density": "0,28 ha agricole par habitant",
+   "autonomy": "41,6 Md$ d'industrie avancée, 4 517 $ par habitant",
    "target": "aucun des trois facteurs",
-   "density": "4,52 ha agricole par habitant (2024)",
-   "cohesion": "81 sur 100 (2025)",
-   "state": "10 900 $ de recettes publiques par habitant",
-   "autonomy": "1,7 Md$ d'industrie avancée, 504 $ par habitant",
-   "cyber": "94,7 sur 100 (2024)"
+   "state": "36 800 $ de recettes publiques par habitant",
+   "cyber": "89,1 sur 100"
   }
  },
  {
-  "id": "PY",
-  "name": "Paraguay",
+  "id": "AZ",
+  "name": "Azerbaïdjan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
   "scores": {
-   "food": 5,
-   "energy": 4,
-   "isolation": 5,
-   "target": 5,
-   "density": 5,
+   "food": 2,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 1,
    "cohesion": 2,
-   "state": 1,
+   "density": 2,
    "autonomy": 1,
-   "cyber": 3
-  },
-  "note": "Terre et hydroélectricité, État sans moyens et peu d'industrie.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "551 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
-   "energy": "17 % importés (2024)",
-   "isolation": "6 100 km, États-Unis",
-   "target": "aucun des trois facteurs",
-   "density": "3,06 ha agricole par habitant (2024)",
-   "cohesion": "58 sur 100 (2025)",
-   "state": "3 800 $ de recettes publiques par habitant",
-   "autonomy": "0,1 Md$ d'industrie avancée, 21 $ par habitant",
-   "cyber": "74,9 sur 100 (2024)"
-  }
- },
- {
-  "id": "IS",
-  "name": "Islande",
-  "scores": {
-   "food": 5,
-   "energy": 4,
-   "isolation": 2,
-   "target": 3,
-   "density": 5,
-   "cohesion": 5,
-   "state": 5,
-   "autonomy": 3,
-   "cyber": 5
-  },
-  "note": "Énergie locale, pêche et cohésion. Petite, donc dépendante des pièces importées.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "239 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
-   "energy": "20 % importés (2024)",
-   "isolation": "1 030 km, Royaume-Uni",
-   "target": "alliance militaire",
-   "density": "4,17 ha agricole par habitant (2024)",
-   "cohesion": "87 sur 100 (2025)",
-   "state": "36 300 $ de recettes publiques par habitant",
-   "autonomy": "0,5 Md$ d'industrie avancée, 1 287 $ par habitant",
-   "cyber": "98,8 sur 100 (2024)"
-  }
- },
- {
-  "id": "IE",
-  "name": "Irlande",
-  "scores": {
-   "food": 5,
-   "energy": 1,
-   "isolation": 1,
    "target": 5,
-   "density": 3,
-   "cohesion": 4,
-   "state": 5,
-   "autonomy": 5,
-   "cyber": 4
-  },
-  "note": "De quoi manger grâce à l'élevage, mais presque toute l'énergie est importée.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "224 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
-   "energy": "87 % importés (2024)",
-   "isolation": "80 km, Royaume-Uni",
-   "target": "aucun des trois facteurs",
-   "density": "0,82 ha agricole par habitant (2024)",
-   "cohesion": "81 sur 100 (2025)",
-   "state": "43 000 $ de recettes publiques par habitant",
-   "autonomy": "133,5 Md$ d'industrie avancée, 24 336 $ par habitant",
-   "cyber": "90,9 sur 100 (2024)"
-  }
- },
- {
-  "id": "CL",
-  "name": "Chili",
-  "scores": {
-   "food": 2,
-   "energy": 2,
-   "isolation": 5,
-   "target": 5,
-   "density": 3,
-   "cohesion": 3,
    "state": 3,
-   "autonomy": 2,
-   "cyber": 3
-  },
-  "note": "Loin des conflits, mais énergie et céréales importées.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "91 % des besoins couverts sans importations, stress hydrique 9 % (2022)",
-   "energy": "62 % importés (2024)",
-   "isolation": "6 550 km, États-Unis",
-   "target": "aucun des trois facteurs",
-   "density": "0,54 ha agricole par habitant (2024)",
-   "cohesion": "69 sur 100 (2025)",
-   "state": "9 300 $ de recettes publiques par habitant",
-   "autonomy": "6,8 Md$ d'industrie avancée, 344 $ par habitant",
-   "cyber": "70,2 sur 100 (2024)"
-  }
- },
- {
-  "id": "FR",
-  "name": "France",
-  "scores": {
-   "food": 5,
-   "energy": 3,
-   "isolation": 1,
-   "target": 1,
-   "density": 2,
-   "cohesion": 3,
-   "state": 5,
-   "autonomy": 5,
-   "cyber": 5
-  },
-  "note": "Agriculture et nucléaire civil, mais puissance nucléaire donc cible.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "291 % des besoins couverts sans importations, stress hydrique 21 % (2022)",
-   "energy": "42 % importés (2024)",
-   "isolation": "250 km, Royaume-Uni",
-   "target": "puissance nucléaire, alliance militaire, grand parc de calcul IA",
-   "density": "0,41 ha agricole par habitant (2024)",
-   "cohesion": "69 sur 100 (2025)",
-   "state": "32 800 $ de recettes publiques par habitant",
-   "autonomy": "165,3 Md$ d'industrie avancée, 2 405 $ par habitant",
-   "cyber": "99,0 sur 100 (2024)"
-  }
- },
- {
-  "id": "CH",
-  "name": "Suisse",
-  "scores": {
-   "food": 2,
-   "energy": 3,
-   "isolation": 1,
-   "target": 5,
-   "density": 1,
-   "cohesion": 5,
-   "state": 5,
-   "autonomy": 5,
    "cyber": 4
   },
-  "note": "Institutions solides, dépendance alimentaire.",
-  "reviewed": "2026-12-28",
   "measures": {
-   "food": "71 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
-   "energy": "48 % importés (2024)",
-   "isolation": "60 km, France",
-   "target": "aucun des trois facteurs",
-   "density": "0,16 ha agricole par habitant (2024)",
-   "cohesion": "86 sur 100 (2025)",
-   "state": "33 000 $ de recettes publiques par habitant",
-   "autonomy": "140,4 Md$ d'industrie avancée, 15 445 $ par habitant",
-   "cyber": "91,3 sur 100 (2024)"
-  }
- },
- {
-  "id": "NO",
-  "name": "Norvège",
-  "scores": {
-   "food": 3,
-   "energy": 5,
-   "isolation": 2,
-   "target": 3,
-   "density": 1,
-   "cohesion": 5,
-   "state": 5,
-   "autonomy": 4,
-   "cyber": 5
-  },
-  "note": "Énergie, pêche et richesse publique, peu de terres.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "119 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "food": "103 % des besoins couverts sans importations, stress hydrique 58 % (2022)",
    "energy": "exportateur net (2024)",
-   "isolation": "640 km, Royaume-Uni",
-   "target": "alliance militaire",
-   "density": "0,18 ha agricole par habitant (2024)",
-   "cohesion": "88 sur 100 (2025)",
-   "state": "60 500 $ de recettes publiques par habitant",
-   "autonomy": "13,2 Md$ d'industrie avancée, 2 346 $ par habitant",
-   "cyber": "97,0 sur 100 (2024)"
-  }
- },
- {
-  "id": "SE",
-  "name": "Suède",
-  "scores": {
-   "food": 4,
-   "energy": 3,
-   "isolation": 1,
-   "target": 3,
-   "density": 2,
-   "cohesion": 4,
-   "state": 5,
-   "autonomy": 5,
-   "cyber": 5
-  },
-  "note": "Industrie et État solides, région exposée.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "175 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
-   "energy": "28 % importés (2024)",
-   "isolation": "480 km, Russie",
-   "target": "alliance militaire",
-   "density": "0,28 ha agricole par habitant (2024)",
-   "cohesion": "84 sur 100 (2025)",
-   "state": "34 100 $ de recettes publiques par habitant",
-   "autonomy": "46,8 Md$ d'industrie avancée, 4 415 $ par habitant",
-   "cyber": "99,3 sur 100 (2024)"
-  }
- },
- {
-  "id": "FI",
-  "name": "Finlande",
-  "scores": {
-   "food": 4,
-   "energy": 3,
-   "isolation": 1,
-   "target": 2,
-   "density": 2,
-   "cohesion": 5,
-   "state": 5,
-   "autonomy": 4,
-   "cyber": 5
-  },
-  "note": "Culture de la préparation, longue frontière russe.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "188 % des besoins couverts sans importations, stress hydrique 7 % (2022)",
-   "energy": "34 % importés (2024)",
-   "isolation": "160 km, Russie",
-   "target": "alliance militaire, grand parc de calcul IA",
-   "density": "0,40 ha agricole par habitant (2024)",
-   "cohesion": "87 sur 100 (2025)",
-   "state": "35 000 $ de recettes publiques par habitant",
-   "autonomy": "23,1 Md$ d'industrie avancée, 4 096 $ par habitant",
-   "cyber": "100,0 sur 100 (2024)"
-  }
- },
- {
-  "id": "CA",
-  "name": "Canada",
-  "scores": {
-   "food": 5,
-   "energy": 5,
-   "isolation": 1,
-   "target": 3,
-   "density": 4,
-   "cohesion": 4,
-   "state": 5,
-   "autonomy": 4,
-   "cyber": 4
-  },
-  "note": "Ressources immenses, destin lié aux États-Unis.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "567 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
-   "energy": "exportateur net (2024)",
-   "isolation": "70 km, États-Unis",
-   "target": "alliance militaire",
-   "density": "1,36 ha agricole par habitant (2024)",
-   "cohesion": "81 sur 100 (2025)",
-   "state": "27 500 $ de recettes publiques par habitant",
-   "autonomy": "71,8 Md$ d'industrie avancée, 1 724 $ par habitant",
-   "cyber": "93,2 sur 100 (2024)"
-  }
- },
- {
-  "id": "BR",
-  "name": "Brésil",
-  "scores": {
-   "food": 5,
-   "energy": 5,
-   "isolation": 4,
-   "target": 5,
-   "density": 4,
-   "cohesion": 1,
-   "state": 3,
-   "autonomy": 3,
-   "cyber": 5
-  },
-  "note": "Géant agricole, violence et inégalités.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "412 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
-   "energy": "exportateur net (2024)",
-   "isolation": "5 750 km, États-Unis",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "180 km, Russie, conflit armé en cours (442 morts au combat en 2023)",
+   "cohesion": "58 sur 100",
+   "density": "0,47 ha agricole par habitant",
+   "autonomy": "0,9 Md$ d'industrie avancée, 87 $ par habitant",
    "target": "aucun des trois facteurs",
-   "density": "1,11 ha agricole par habitant (2024)",
-   "cohesion": "55 sur 100 (2025)",
-   "state": "9 200 $ de recettes publiques par habitant",
-   "autonomy": "85,7 Md$ d'industrie avancée, 403 $ par habitant",
-   "cyber": "96,5 sur 100 (2024)"
+   "state": "8 600 $ de recettes publiques par habitant",
+   "cyber": "93,9 sur 100"
   }
  },
  {
-  "id": "CR",
-  "name": "Costa Rica",
-  "scores": {
-   "food": 4,
-   "energy": 2,
-   "isolation": 3,
-   "target": 5,
-   "density": 2,
-   "cohesion": 4,
-   "state": 2,
-   "autonomy": 2,
-   "cyber": 3
-  },
-  "note": "Pas d'armée, récoltes locales, énergie importée.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "198 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
-   "energy": "59 % importés (2024)",
-   "isolation": "1 640 km, États-Unis",
-   "target": "aucun des trois facteurs",
-   "density": "0,31 ha agricole par habitant (2024)",
-   "cohesion": "78 sur 100 (2025)",
-   "state": "5 000 $ de recettes publiques par habitant",
-   "autonomy": "1,8 Md$ d'industrie avancée, 355 $ par habitant",
-   "cyber": "75,1 sur 100 (2024)"
-  }
- },
- {
-  "id": "PT",
-  "name": "Portugal",
-  "scores": {
-   "food": 2,
-   "energy": 2,
-   "isolation": 2,
-   "target": 3,
-   "density": 2,
-   "cohesion": 4,
-   "state": 4,
-   "autonomy": 3,
-   "cyber": 5
-  },
-  "note": "Paisible, mais céréales et énergie importées.",
-  "reviewed": "2026-12-28",
-  "measures": {
-   "food": "72 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
-   "energy": "74 % importés (2024)",
-   "isolation": "800 km, France",
-   "target": "alliance militaire",
-   "density": "0,35 ha agricole par habitant (2024)",
-   "cohesion": "77 sur 100 (2025)",
-   "state": "23 100 $ de recettes publiques par habitant",
-   "autonomy": "10,4 Md$ d'industrie avancée, 959 $ par habitant",
-   "cyber": "99,9 sur 100 (2024)"
-  }
- },
- {
-  "id": "JP",
-  "name": "Japon",
+  "id": "BS",
+  "name": "Bahamas",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
   "scores": {
    "food": 1,
    "energy": 1,
-   "isolation": 2,
-   "target": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 3,
    "density": 1,
-   "cohesion": 5,
-   "state": 4,
-   "autonomy": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 3,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "17 % des besoins couverts sans importations (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "290 km, États-Unis",
+   "cohesion": "73 sur 100",
+   "density": "0,03 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 69 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "8 300 $ de recettes publiques par habitant",
+   "cyber": "34,0 sur 100"
+  }
+ },
+ {
+  "id": "BH",
+  "name": "Bahreïn",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 3,
+   "target": 5,
+   "state": 3,
    "cyber": 5
   },
-  "note": "Industrie et cohésion, forte dépendance aux importations, région tendue.",
-  "reviewed": "2026-12-28",
   "measures": {
-   "food": "47 % des besoins couverts sans importations, stress hydrique 37 % (2022)",
-   "energy": "87 % importés (2024)",
-   "isolation": "950 km, Russie",
-   "target": "alliance militaire",
-   "density": "0,04 ha agricole par habitant (2024)",
-   "cohesion": "86 sur 100 (2025)",
-   "state": "20 000 $ de recettes publiques par habitant",
-   "autonomy": "458,9 Md$ d'industrie avancée, 3 719 $ par habitant",
-   "cyber": "97,6 sur 100 (2024)"
+   "food": "8 % des besoins couverts sans importations, stress hydrique 134 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "1 080 km, Pakistan",
+   "cohesion": "61 sur 100",
+   "density": "0,01 ha agricole par habitant",
+   "autonomy": "2,4 Md$ d'industrie avancée, 1 499 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "13 000 $ de recettes publiques par habitant",
+   "cyber": "97,9 sur 100"
+  }
+ },
+ {
+  "id": "BD",
+  "name": "Bangladesh",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 2,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "115 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "48 % importés (2024)",
+   "fuel": "2 % du pétrole consommé produit sur place",
+   "isolation": "80 km, Inde",
+   "cohesion": "46 sur 100",
+   "density": "0,05 ha agricole par habitant",
+   "autonomy": "8,3 Md$ d'industrie avancée, 47 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 000 $ de recettes publiques par habitant",
+   "cyber": "97,0 sur 100"
+  }
+ },
+ {
+  "id": "BB",
+  "name": "Barbade",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "26 % des besoins couverts sans importations, stress hydrique 88 % (2022)",
+   "energy": "84 % importés (2023), estimation",
+   "fuel": "13 % du pétrole consommé produit sur place",
+   "isolation": "2 550 km, États-Unis",
+   "cohesion": "79 sur 100",
+   "density": "0,04 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 507 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "7 800 $ de recettes publiques par habitant",
+   "cyber": "36,6 sur 100"
+  }
+ },
+ {
+  "id": "BE",
+  "name": "Belgique",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 1,
+   "autonomy": 5,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "155 % des besoins couverts sans importations, stress hydrique 53 % (2022)",
+   "energy": "89 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "60 km, France",
+   "cohesion": "74 sur 100",
+   "density": "0,11 ha agricole par habitant",
+   "autonomy": "41,2 Md$ d'industrie avancée, 3 450 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "37 600 $ de recettes publiques par habitant",
+   "cyber": "96,8 sur 100"
+  }
+ },
+ {
+  "id": "BZ",
+  "name": "Belize",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 2,
+   "fuel": 2,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "362 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "56 % importés (2023), estimation",
+   "fuel": "37 % du pétrole consommé produit sur place",
+   "isolation": "1 090 km, États-Unis",
+   "cohesion": "66 sur 100",
+   "density": "0,44 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 92 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 500 $ de recettes publiques par habitant",
+   "cyber": "32,4 sur 100"
+  }
+ },
+ {
+  "id": "BJ",
+  "name": "Bénin",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "139 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "44 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 950 km, France, conflit armé en cours (77 morts au combat en 2024)",
+   "cohesion": "55 sur 100",
+   "density": "0,33 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "900 $ de recettes publiques par habitant",
+   "cyber": "91,5 sur 100"
   }
  },
  {
   "id": "BT",
   "name": "Bhoutan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
   "scores": {
    "food": 1,
    "energy": 4,
+   "fuel": 1,
    "isolation": 1,
-   "target": 5,
-   "density": 3,
    "cohesion": 4,
-   "state": 1,
+   "density": 3,
    "autonomy": 1,
+   "target": 5,
+   "state": 2,
    "cyber": 3
   },
-  "note": "Paisible et hydroélectrique, coincé entre Inde et Chine.",
-  "reviewed": "2026-12-28",
   "measures": {
    "food": "39 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
-   "energy": "24 % importés (2023)",
+   "energy": "22 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
    "isolation": "50 km, Chine",
+   "cohesion": "80 sur 100",
+   "density": "0,66 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
    "target": "aucun des trois facteurs",
-   "density": "0,66 ha agricole par habitant (2024)",
-   "cohesion": "80 sur 100 (2025)",
-   "state": "3 900 $ de recettes publiques par habitant",
-   "autonomy": "pas de donnée, industrie très réduite",
-   "cyber": "60,8 sur 100 (2024)"
+   "state": "4 900 $ de recettes publiques par habitant",
+   "cyber": "60,8 sur 100"
   }
  },
  {
-  "id": "GY",
-  "name": "Guyana",
+  "id": "BY",
+  "name": "Biélorussie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 2,
+   "target": 3,
+   "state": 3,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "289 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
+   "energy": "71 % importés (2024)",
+   "fuel": "22 % du pétrole consommé produit sur place",
+   "isolation": "230 km, Russie",
+   "cohesion": "50 sur 100",
+   "density": "0,87 ha agricole par habitant",
+   "autonomy": "3,8 Md$ d'industrie avancée, 418 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "12 700 $ de recettes publiques par habitant",
+   "cyber": "61,5 sur 100"
+  }
+ },
+ {
+  "id": "MM",
+  "name": "Birmanie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 5,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 3,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "186 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "13 % du pétrole consommé produit sur place",
+   "isolation": "410 km, Inde, conflit armé en cours (2 332 morts au combat en 2024)",
+   "cohesion": "29 sur 100",
+   "density": "0,24 ha agricole par habitant",
+   "autonomy": "16,0 Md$ d'industrie avancée, 291 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 100 $ de recettes publiques par habitant",
+   "cyber": "73,6 sur 100"
+  }
+ },
+ {
+  "id": "BO",
+  "name": "Bolivie",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
   "scores": {
    "food": 5,
    "energy": 5,
+   "fuel": 3,
    "isolation": 4,
-   "target": 5,
-   "density": 3,
-   "cohesion": 2,
-   "state": 4,
+   "cohesion": 1,
+   "density": 5,
    "autonomy": 1,
+   "target": 5,
+   "state": 1,
    "cyber": 2
   },
-  "note": "Riz, pétrole et peu d'habitants. Industrie quasi absente et différend territorial avec le Venezuela.",
-  "reviewed": "2026-12-28",
   "measures": {
-   "food": "320 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
-   "energy": "exportateur net (2023)",
-   "isolation": "3 120 km, États-Unis",
+   "food": "268 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "65 % du pétrole consommé produit sur place",
+   "isolation": "4 790 km, États-Unis",
+   "cohesion": "50 sur 100",
+   "density": "3,12 ha agricole par habitant",
+   "autonomy": "0,9 Md$ d'industrie avancée, 68 $ par habitant",
    "target": "aucun des trois facteurs",
-   "density": "0,86 ha agricole par habitant (2024)",
-   "cohesion": "61 sur 100 (2025)",
-   "state": "17 400 $ de recettes publiques par habitant",
-   "autonomy": "pas de donnée, industrie très réduite",
-   "cyber": "47,4 sur 100 (2024)"
+   "state": "3 800 $ de recettes publiques par habitant",
+   "cyber": "43,2 sur 100"
   }
  },
  {
-  "id": "SG",
-  "name": "Singapour",
+  "id": "BA",
+  "name": "Bosnie-Herzégovine",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 2,
+   "target": 5,
+   "state": 3,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "120 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "28 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "730 km, France",
+   "cohesion": "56 sur 100",
+   "density": "0,37 ha agricole par habitant",
+   "autonomy": "0,8 Md$ d'industrie avancée, 269 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "10 800 $ de recettes publiques par habitant",
+   "cyber": "33,6 sur 100"
+  }
+ },
+ {
+  "id": "BW",
+  "name": "Botswana",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 5,
+   "cohesion": 3,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "18 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "25 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "6 090 km, Israël",
+   "cohesion": "74 sur 100",
+   "density": "10,09 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie avancée, 117 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "6 000 $ de recettes publiques par habitant",
+   "cyber": "78,8 sur 100"
+  }
+ },
+ {
+  "id": "BR",
+  "name": "Brésil",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 3,
+   "target": 5,
+   "state": 2,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "412 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "5 750 km, États-Unis",
+   "cohesion": "55 sur 100",
+   "density": "1,11 ha agricole par habitant",
+   "autonomy": "85,7 Md$ d'industrie avancée, 403 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "7 200 $ de recettes publiques par habitant",
+   "cyber": "96,5 sur 100"
+  }
+ },
+ {
+  "id": "BN",
+  "name": "Brunei",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [
+   "food"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 4,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "1 590 km, Chine",
+   "cohesion": "81 sur 100",
+   "density": "0,03 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 106 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "21 100 $ de recettes publiques par habitant",
+   "cyber": "70,4 sur 100"
+  }
+ },
+ {
+  "id": "BG",
+  "name": "Bulgarie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 1,
+   "target": 3,
+   "state": 4,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "462 % des besoins couverts sans importations, stress hydrique 40 % (2022)",
+   "energy": "43 % importés (2024)",
+   "fuel": "1 % du pétrole consommé produit sur place",
+   "isolation": "1 100 km, Russie",
+   "cohesion": "64 sur 100",
+   "density": "0,78 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "15 400 $ de recettes publiques par habitant",
+   "cyber": "74,6 sur 100"
+  }
+ },
+ {
+  "id": "BF",
+  "name": "Burkina Faso",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "106 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "99 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 350 km, France, conflit armé en cours (2 199 morts au combat en 2024)",
+   "cohesion": "39 sur 100",
+   "density": "0,71 ha agricole par habitant",
+   "autonomy": "1,8 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "70,4 sur 100"
+  }
+ },
+ {
+  "id": "BI",
+  "name": "Burundi",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "87 % des besoins couverts sans importations, stress hydrique 10 % (2022)",
+   "energy": "90 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 700 km, Israël",
+   "cohesion": "40 sur 100",
+   "density": "0,13 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 1 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "200 $ de recettes publiques par habitant",
+   "cyber": "16,8 sur 100"
+  }
+ },
+ {
+  "id": "KH",
+  "name": "Cambodge",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "287 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "67 % importés (2023)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "880 km, Chine",
+   "cohesion": "56 sur 100",
+   "density": "0,34 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 2 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 800 $ de recettes publiques par habitant",
+   "cyber": "37,1 sur 100"
+  }
+ },
+ {
+  "id": "CM",
+  "name": "Cameroun",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "129 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "3 770 km, Israël, conflit armé en cours (231 morts au combat en 2024)",
+   "cohesion": "37 sur 100",
+   "density": "0,33 ha agricole par habitant",
+   "autonomy": "0,4 Md$ d'industrie avancée, 12 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "900 $ de recettes publiques par habitant",
+   "cyber": "65,5 sur 100"
+  }
+ },
+ {
+  "id": "CA",
+  "name": "Canada",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 4,
+   "autonomy": 4,
+   "target": 3,
+   "state": 5,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "567 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "70 km, États-Unis",
+   "cohesion": "81 sur 100",
+   "density": "1,36 ha agricole par habitant",
+   "autonomy": "71,8 Md$ d'industrie avancée, 1 724 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "26 700 $ de recettes publiques par habitant",
+   "cyber": "93,2 sur 100"
+  }
+ },
+ {
+  "id": "CV",
+  "name": "Cap-Vert",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
   "scores": {
    "food": 1,
    "energy": 1,
-   "isolation": 2,
-   "target": 5,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 3,
    "density": 1,
-   "cohesion": 5,
-   "state": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "13 % des besoins couverts sans importations, stress hydrique 60 % (2022)",
+   "energy": "95 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 770 km, France",
+   "cohesion": "73 sur 100",
+   "density": "0,19 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 82 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 500 $ de recettes publiques par habitant",
+   "cyber": "51,5 sur 100"
+  }
+ },
+ {
+  "id": "CL",
+  "name": "Chili",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 5,
+   "cohesion": 3,
+   "density": 3,
+   "autonomy": 2,
+   "target": 5,
+   "state": 3,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "91 % des besoins couverts sans importations, stress hydrique 9 % (2022)",
+   "energy": "62 % importés (2024)",
+   "fuel": "1 % du pétrole consommé produit sur place",
+   "isolation": "6 550 km, États-Unis",
+   "cohesion": "69 sur 100",
+   "density": "0,54 ha agricole par habitant",
+   "autonomy": "6,8 Md$ d'industrie avancée, 344 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "8 800 $ de recettes publiques par habitant",
+   "cyber": "70,2 sur 100"
+  }
+ },
+ {
+  "id": "CN",
+  "name": "Chine",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 4,
+   "fuel": 2,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 2,
    "autonomy": 5,
+   "target": 1,
+   "state": 3,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "136 % des besoins couverts sans importations, stress hydrique 42 % (2022)",
+   "energy": "24 % importés (2024)",
+   "fuel": "28 % du pétrole consommé produit sur place",
+   "isolation": "680 km, Corée du Nord",
+   "cohesion": "59 sur 100",
+   "density": "0,28 ha agricole par habitant",
+   "autonomy": "1 999,1 Md$ d'industrie avancée, 1 421 $ par habitant",
+   "target": "puissance nucléaire, alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "8 200 $ de recettes publiques par habitant",
+   "cyber": "91,7 sur 100"
+  }
+ },
+ {
+  "id": "CY",
+  "name": "Chypre",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 1,
+   "autonomy": 2,
+   "target": 5,
+   "state": 4,
    "cyber": 5
   },
-  "note": "État très efficace, presque tout est importé.",
-  "reviewed": "2026-12-28",
   "measures": {
-   "food": "moins de 10 % des besoins couverts sans importations, stress hydrique 33 % (2022)",
-   "energy": "294 % importés (2024)",
-   "isolation": "1 260 km, Inde",
+   "food": "34 % des besoins couverts sans importations, stress hydrique 30 % (2022)",
+   "energy": "100 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "280 km, Israël",
+   "cohesion": "72 sur 100",
+   "density": "0,09 ha agricole par habitant",
+   "autonomy": "0,5 Md$ d'industrie avancée, 344 $ par habitant",
    "target": "aucun des trois facteurs",
-   "density": "0 ha agricole par habitant (2024)",
-   "cohesion": "86 sur 100 (2025)",
-   "state": "30 100 $ de recettes publiques par habitant",
-   "autonomy": "81,6 Md$ d'industrie avancée, 13 357 $ par habitant",
-   "cyber": "99,9 sur 100 (2024)"
+   "state": "24 300 $ de recettes publiques par habitant",
+   "cyber": "98,0 sur 100"
+  }
+ },
+ {
+  "id": "VA",
+  "name": "Cité du Vatican",
+  "region": "Europe",
+  "ranked": false,
+  "missing": [
+   "food",
+   "energy",
+   "fuel",
+   "cohesion",
+   "density",
+   "autonomy",
+   "state",
+   "cyber"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "pas de donnée, compté 1 par prudence",
+   "isolation": "240 km, France",
+   "cohesion": "pas de donnée, compté 1 par prudence",
+   "density": "pas de donnée, compté 1 par prudence",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "pas de donnée, compté 1 par prudence"
+  }
+ },
+ {
+  "id": "CO",
+  "name": "Colombie",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 3,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "120 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "2 360 km, États-Unis, conflit armé en cours (225 morts au combat en 2024)",
+   "cohesion": "49 sur 100",
+   "density": "0,76 ha agricole par habitant",
+   "autonomy": "10,8 Md$ d'industrie avancée, 202 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 800 $ de recettes publiques par habitant",
+   "cyber": "65,7 sur 100"
+  }
+ },
+ {
+  "id": "KM",
+  "name": "Comores",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "72 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 970 km, Inde",
+   "cohesion": "52 sur 100",
+   "density": "0,17 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "1 200 $ de recettes publiques par habitant",
+   "cyber": "39,2 sur 100"
+  }
+ },
+ {
+  "id": "CG",
+  "name": "Congo",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "58 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "4 300 km, Israël",
+   "cohesion": "48 sur 100",
+   "density": "1,64 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 18 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "2 500 $ de recettes publiques par habitant",
+   "cyber": "27,6 sur 100"
+  }
+ },
+ {
+  "id": "KP",
+  "name": "Corée du Nord",
+  "region": "Asie",
+  "ranked": false,
+  "missing": [
+   "food",
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 1,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "5 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "160 km, Chine",
+   "cohesion": "51 sur 100",
+   "density": "0,10 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "puissance nucléaire, alliance avec une puissance nucléaire",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "6,2 sur 100"
+  }
+ },
+ {
+  "id": "KR",
+  "name": "Corée du Sud",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 5,
+   "target": 2,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "42 % des besoins couverts sans importations, stress hydrique 85 % (2022)",
+   "energy": "83 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "40 km, Corée du Nord",
+   "cohesion": "80 sur 100",
+   "density": "0,03 ha agricole par habitant",
+   "autonomy": "314,3 Md$ d'industrie avancée, 6 081 $ par habitant",
+   "target": "alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "15 400 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "CR",
+  "name": "Costa Rica",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "198 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "59 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 640 km, États-Unis",
+   "cohesion": "78 sur 100",
+   "density": "0,31 ha agricole par habitant",
+   "autonomy": "1,8 Md$ d'industrie avancée, 355 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 200 $ de recettes publiques par habitant",
+   "cyber": "75,1 sur 100"
+  }
+ },
+ {
+  "id": "CI",
+  "name": "Côte d'Ivoire",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 4,
+   "fuel": 3,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "116 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
+   "energy": "12 % importés (2024)",
+   "fuel": "63 % du pétrole consommé produit sur place",
+   "isolation": "4 160 km, France",
+   "cohesion": "52 sur 100",
+   "density": "0,82 ha agricole par habitant",
+   "autonomy": "0,9 Md$ d'industrie avancée, 27 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 700 $ de recettes publiques par habitant",
+   "cyber": "78,9 sur 100"
+  }
+ },
+ {
+  "id": "HR",
+  "name": "Croatie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 3,
+   "target": 3,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "229 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "63 % importés (2024)",
+   "fuel": "19 % du pétrole consommé produit sur place",
+   "isolation": "610 km, France",
+   "cohesion": "72 sur 100",
+   "density": "0,38 ha agricole par habitant",
+   "autonomy": "3,3 Md$ d'industrie avancée, 839 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "23 600 $ de recettes publiques par habitant",
+   "cyber": "88,3 sur 100"
+  }
+ },
+ {
+  "id": "CU",
+  "name": "Cuba",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 2,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "47 % des besoins couverts sans importations, stress hydrique 24 % (2022)",
+   "energy": "69 % importés (2024)",
+   "fuel": "40 % du pétrole consommé produit sur place",
+   "isolation": "170 km, États-Unis",
+   "cohesion": "56 sur 100",
+   "density": "0,59 ha agricole par habitant",
+   "autonomy": "1,9 Md$ d'industrie avancée, 171 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "72,9 sur 100"
+  }
+ },
+ {
+  "id": "DK",
+  "name": "Danemark",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 2,
+   "autonomy": 4,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "565 % des besoins couverts sans importations, stress hydrique 25 % (2022)",
+   "energy": "45 % importés (2024)",
+   "fuel": "38 % du pétrole consommé produit sur place",
+   "isolation": "470 km, Russie",
+   "cohesion": "86 sur 100",
+   "density": "0,43 ha agricole par habitant",
+   "autonomy": "23,0 Md$ d'industrie avancée, 3 834 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "42 200 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "DJ",
+  "name": "Djibouti",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "4 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "98 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 160 km, Israël",
+   "cohesion": "49 sur 100",
+   "density": "1,44 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "2 200 $ de recettes publiques par habitant",
+   "cyber": "31,5 sur 100"
+  }
+ },
+ {
+  "id": "DM",
+  "name": "Dominique",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "117 % des besoins couverts sans importations, stress hydrique 10 % (2022)",
+   "energy": "97 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 260 km, États-Unis",
+   "cohesion": "74 sur 100",
+   "density": "0,37 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "6 400 $ de recettes publiques par habitant",
+   "cyber": "22,8 sur 100"
+  }
+ },
+ {
+  "id": "EG",
+  "name": "Égypte",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 3,
+   "fuel": 4,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "82 % des besoins couverts sans importations, stress hydrique 141 % (2022)",
+   "energy": "26 % importés (2024)",
+   "fuel": "82 % du pétrole consommé produit sur place",
+   "isolation": "310 km, Israël",
+   "cohesion": "49 sur 100",
+   "density": "0,04 ha agricole par habitant",
+   "autonomy": "10,0 Md$ d'industrie avancée, 84 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 000 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "AE",
+  "name": "Émirats arabes unis",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 1,
+   "autonomy": 4,
+   "target": 4,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "14 % des besoins couverts sans importations, stress hydrique 1 510 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "730 km, Pakistan",
+   "cohesion": "74 sur 100",
+   "density": "0,03 ha agricole par habitant",
+   "autonomy": "22,6 Md$ d'industrie avancée, 1 966 $ par habitant",
+   "target": "grand parc de calcul IA",
+   "state": "21 700 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "EC",
+  "name": "Équateur",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "174 % des besoins couverts sans importations, stress hydrique 7 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "2 780 km, États-Unis",
+   "cohesion": "48 sur 100",
+   "density": "0,28 ha agricole par habitant",
+   "autonomy": "2,7 Md$ d'industrie avancée, 148 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 800 $ de recettes publiques par habitant",
+   "cyber": "87,1 sur 100"
+  }
+ },
+ {
+  "id": "ER",
+  "name": "Érythrée",
+  "region": "Afrique",
+  "ranked": false,
+  "missing": [
+   "food",
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "98 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 630 km, Israël",
+   "cohesion": "42 sur 100",
+   "density": "2,10 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "2,2 sur 100"
+  }
+ },
+ {
+  "id": "ES",
+  "name": "Espagne",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 4,
+   "target": 3,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "159 % des besoins couverts sans importations, stress hydrique 43 % (2022)",
+   "energy": "78 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "350 km, France",
+   "cohesion": "71 sur 100",
+   "density": "0,50 ha agricole par habitant",
+   "autonomy": "78,5 Md$ d'industrie avancée, 1 590 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "23 000 $ de recettes publiques par habitant",
+   "cyber": "99,7 sur 100"
+  }
+ },
+ {
+  "id": "EE",
+  "name": "Estonie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 3,
+   "autonomy": 2,
+   "target": 3,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "369 % des besoins couverts sans importations, stress hydrique 13 % (2022)",
+   "energy": "6 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "170 km, Russie",
+   "cohesion": "82 sur 100",
+   "density": "0,72 ha agricole par habitant",
+   "autonomy": "1,6 Md$ d'industrie avancée, 1 181 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "20 400 $ de recettes publiques par habitant",
+   "cyber": "95,0 sur 100"
+  }
+ },
+ {
+  "id": "SZ",
+  "name": "Eswatini",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "303 % des besoins couverts sans importations, stress hydrique 78 % (2022)",
+   "energy": "17 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "5 930 km, Inde",
+   "cohesion": "51 sur 100",
+   "density": "0,95 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 26 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 200 $ de recettes publiques par habitant",
+   "cyber": "79,4 sur 100"
   }
  },
  {
   "id": "US",
   "name": "États-Unis",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
   "scores": {
    "food": 4,
    "energy": 5,
+   "fuel": 5,
    "isolation": 4,
-   "target": 1,
-   "density": 4,
    "cohesion": 3,
-   "state": 5,
+   "density": 4,
    "autonomy": 5,
+   "target": 1,
+   "state": 5,
    "cyber": 5
   },
-  "note": "Ressources complètes, mais au centre de la course à l'IA et cible évidente.",
-  "reviewed": "2026-12-28",
   "measures": {
    "food": "361 % des besoins couverts sans importations, stress hydrique 28 % (2022)",
    "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
    "isolation": "5 280 km, Royaume-Uni",
-   "target": "puissance nucléaire, alliance militaire, grand parc de calcul IA",
-   "density": "1,23 ha agricole par habitant (2024)",
-   "cohesion": "66 sur 100 (2025)",
-   "state": "26 900 $ de recettes publiques par habitant",
+   "cohesion": "66 sur 100",
+   "density": "1,23 ha agricole par habitant",
    "autonomy": "1 322,6 Md$ d'industrie avancée, 3 870 $ par habitant",
-   "cyber": "99,9 sur 100 (2024)"
+   "target": "puissance nucléaire, alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "29 100 $ de recettes publiques par habitant",
+   "cyber": "99,9 sur 100"
+  }
+ },
+ {
+  "id": "ET",
+  "name": "Éthiopie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "92 % des besoins couverts sans importations, stress hydrique 32 % (2022)",
+   "energy": "10 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 310 km, Israël, conflit armé en cours (2 824 morts au combat en 2024)",
+   "cohesion": "38 sur 100",
+   "density": "0,28 ha agricole par habitant",
+   "autonomy": "0,9 Md$ d'industrie avancée, 6 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "500 $ de recettes publiques par habitant",
+   "cyber": "76,5 sur 100"
+  }
+ },
+ {
+  "id": "FJ",
+  "name": "Fidji",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "143 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "89 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "5 000 km, États-Unis",
+   "cohesion": "74 sur 100",
+   "density": "0,33 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 48 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 900 $ de recettes publiques par habitant",
+   "cyber": "53,8 sur 100"
+  }
+ },
+ {
+  "id": "FI",
+  "name": "Finlande",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 2,
+   "autonomy": 4,
+   "target": 2,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "188 % des besoins couverts sans importations, stress hydrique 7 % (2022)",
+   "energy": "34 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "160 km, Russie",
+   "cohesion": "87 sur 100",
+   "density": "0,40 ha agricole par habitant",
+   "autonomy": "23,1 Md$ d'industrie avancée, 4 096 $ par habitant",
+   "target": "alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "34 100 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "FR",
+  "name": "France",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 5,
+   "target": 1,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "291 % des besoins couverts sans importations, stress hydrique 21 % (2022)",
+   "energy": "42 % importés (2024)",
+   "fuel": "1 % du pétrole consommé produit sur place",
+   "isolation": "250 km, Royaume-Uni",
+   "cohesion": "69 sur 100",
+   "density": "0,41 ha agricole par habitant",
+   "autonomy": "165,3 Md$ d'industrie avancée, 2 405 $ par habitant",
+   "target": "puissance nucléaire, alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "32 900 $ de recettes publiques par habitant",
+   "cyber": "99,0 sur 100"
+  }
+ },
+ {
+  "id": "GA",
+  "name": "Gabon",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "54 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "4 210 km, Israël",
+   "cohesion": "55 sur 100",
+   "density": "0,68 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie avancée, 85 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 300 $ de recettes publiques par habitant",
+   "cyber": "39,8 sur 100"
+  }
+ },
+ {
+  "id": "GM",
+  "name": "Gambie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "37 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 600 km, France",
+   "cohesion": "59 sur 100",
+   "density": "0,27 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 0 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "61,7 sur 100"
+  }
+ },
+ {
+  "id": "GE",
+  "name": "Géorgie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 3,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "57 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "81 % importés (2024)",
+   "fuel": "2 % du pétrole consommé produit sur place",
+   "isolation": "90 km, Russie",
+   "cohesion": "59 sur 100",
+   "density": "0,60 ha agricole par habitant",
+   "autonomy": "0,5 Md$ d'industrie avancée, 121 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "8 000 $ de recettes publiques par habitant",
+   "cyber": "92,1 sur 100"
+  }
+ },
+ {
+  "id": "GH",
+  "name": "Ghana",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 5,
+   "fuel": 4,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "168 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "96 % du pétrole consommé produit sur place",
+   "isolation": "4 090 km, France",
+   "cohesion": "63 sur 100",
+   "density": "0,36 ha agricole par habitant",
+   "autonomy": "1,3 Md$ d'industrie avancée, 36 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 400 $ de recettes publiques par habitant",
+   "cyber": "99,3 sur 100"
+  }
+ },
+ {
+  "id": "GR",
+  "name": "Grèce",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 3,
+   "target": 3,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "207 % des besoins couverts sans importations, stress hydrique 20 % (2022)",
+   "energy": "94 % importés (2024)",
+   "fuel": "1 % du pétrole consommé produit sur place",
+   "isolation": "1 160 km, Israël",
+   "cohesion": "67 sur 100",
+   "density": "0,48 ha agricole par habitant",
+   "autonomy": "5,4 Md$ d'industrie avancée, 520 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "19 900 $ de recettes publiques par habitant",
+   "cyber": "97,2 sur 100"
+  }
+ },
+ {
+  "id": "GD",
+  "name": "Grenade",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "33 % des besoins couverts sans importations, stress hydrique 7 % (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 440 km, États-Unis",
+   "cohesion": "78 sur 100",
+   "density": "0,07 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "5 400 $ de recettes publiques par habitant",
+   "cyber": "24,7 sur 100"
+  }
+ },
+ {
+  "id": "GT",
+  "name": "Guatemala",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 2,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "190 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "40 % importés (2024)",
+   "fuel": "8 % du pétrole consommé produit sur place",
+   "isolation": "1 430 km, États-Unis",
+   "cohesion": "52 sur 100",
+   "density": "0,26 ha agricole par habitant",
+   "autonomy": "3,6 Md$ d'industrie avancée, 195 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 700 $ de recettes publiques par habitant",
+   "cyber": "40,0 sur 100"
+  }
+ },
+ {
+  "id": "GN",
+  "name": "Guinée",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 4,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "146 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "86 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 910 km, France",
+   "cohesion": "46 sur 100",
+   "density": "1,19 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "800 $ de recettes publiques par habitant",
+   "cyber": "56,5 sur 100"
+  }
+ },
+ {
+  "id": "GQ",
+  "name": "Guinée équatoriale",
+  "region": "Afrique",
+  "ranked": false,
+  "missing": [
+   "food",
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "3 970 km, Israël",
+   "cohesion": "48 sur 100",
+   "density": "0,05 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "2 300 $ de recettes publiques par habitant",
+   "cyber": "25,4 sur 100"
+  }
+ },
+ {
+  "id": "GW",
+  "name": "Guinée-Bissau",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "122 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 730 km, France",
+   "cohesion": "47 sur 100",
+   "density": "0,39 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "6,4 sur 100"
+  }
+ },
+ {
+  "id": "GY",
+  "name": "Guyana",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 5,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "320 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
+   "energy": "exportateur net (2023), estimation",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "3 120 km, États-Unis",
+   "cohesion": "61 sur 100",
+   "density": "0,86 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "29 100 $ de recettes publiques par habitant",
+   "cyber": "47,4 sur 100"
+  }
+ },
+ {
+  "id": "HT",
+  "name": "Haïti",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "39 % des besoins couverts sans importations, stress hydrique 13 % (2022)",
+   "energy": "99 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 110 km, États-Unis, conflit armé en cours (193 morts au combat en 2024)",
+   "cohesion": "37 sur 100",
+   "density": "0,15 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie avancée, 29 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "500 $ de recettes publiques par habitant",
+   "cyber": "24,3 sur 100"
+  }
+ },
+ {
+  "id": "HN",
+  "name": "Honduras",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "134 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
+   "energy": "62 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 290 km, États-Unis",
+   "cohesion": "49 sur 100",
+   "density": "0,29 ha agricole par habitant",
+   "autonomy": "0,4 Md$ d'industrie avancée, 39 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "2 000 $ de recettes publiques par habitant",
+   "cyber": "28,1 sur 100"
+  }
+ },
+ {
+  "id": "HU",
+  "name": "Hongrie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 3,
+   "autonomy": 4,
+   "target": 3,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "277 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "49 % importés (2024)",
+   "fuel": "13 % du pétrole consommé produit sur place",
+   "isolation": "770 km, Russie",
+   "cohesion": "68 sur 100",
+   "density": "0,53 ha agricole par habitant",
+   "autonomy": "20,3 Md$ d'industrie avancée, 2 132 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "21 000 $ de recettes publiques par habitant",
+   "cyber": "88,6 sur 100"
+  }
+ },
+ {
+  "id": "MH",
+  "name": "Îles Marshall",
+  "region": "Océanie",
+  "ranked": false,
+  "missing": [
+   "energy",
+   "autonomy"
+  ],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "434 % des besoins couverts sans importations (2022)",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 460 km, États-Unis",
+   "cohesion": "83 sur 100",
+   "density": "0,20 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "5 900 $ de recettes publiques par habitant",
+   "cyber": "14,2 sur 100"
+  }
+ },
+ {
+  "id": "SB",
+  "name": "Îles Salomon",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 3,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "307 % des besoins couverts sans importations (2022)",
+   "energy": "99 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "5 560 km, États-Unis",
+   "cohesion": "70 sur 100",
+   "density": "0,14 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "1 200 $ de recettes publiques par habitant",
+   "cyber": "17,7 sur 100"
+  }
+ },
+ {
+  "id": "IN",
+  "name": "Inde",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 3,
+   "target": 2,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "130 % des besoins couverts sans importations, stress hydrique 66 % (2022)",
+   "energy": "36 % importés (2024)",
+   "fuel": "13 % du pétrole consommé produit sur place",
+   "isolation": "340 km, Chine, conflit armé en cours (437 morts au combat en 2024)",
+   "cohesion": "56 sur 100",
+   "density": "0,12 ha agricole par habitant",
+   "autonomy": "242,0 Md$ d'industrie avancée, 165 $ par habitant",
+   "target": "puissance nucléaire, grand parc de calcul IA",
+   "state": "2 400 $ de recettes publiques par habitant",
+   "cyber": "98,5 sur 100"
+  }
+ },
+ {
+  "id": "ID",
+  "name": "Indonésie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 5,
+   "fuel": 2,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 3,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "420 % des besoins couverts sans importations, stress hydrique 30 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "40 % du pétrole consommé produit sur place",
+   "isolation": "2 040 km, Inde, conflit armé en cours (57 morts au combat en 2024)",
+   "cohesion": "54 sur 100",
+   "density": "0,19 ha agricole par habitant",
+   "autonomy": "88,6 Md$ d'industrie avancée, 310 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "2 700 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "IQ",
+  "name": "Irak",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "27 % des besoins couverts sans importations, stress hydrique 60 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "790 km, Israël, conflit armé en cours (396 morts au combat en 2024)",
+   "cohesion": "34 sur 100",
+   "density": "0,20 ha agricole par habitant",
+   "autonomy": "0,4 Md$ d'industrie avancée, 8 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 800 $ de recettes publiques par habitant",
+   "cyber": "53,1 sur 100"
+  }
+ },
+ {
+  "id": "IR",
+  "name": "Iran",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 3,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "72 % des besoins couverts sans importations, stress hydrique 81 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "690 km, Russie, conflit armé en cours (123 morts au combat en 2024)",
+   "cohesion": "37 sur 100",
+   "density": "0,51 ha agricole par habitant",
+   "autonomy": "35,6 Md$ d'industrie avancée, 385 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "2 600 $ de recettes publiques par habitant",
+   "cyber": "65,5 sur 100"
+  }
+ },
+ {
+  "id": "IE",
+  "name": "Irlande",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 3,
+   "autonomy": 5,
+   "target": 5,
+   "state": 5,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "224 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "87 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "80 km, Royaume-Uni",
+   "cohesion": "81 sur 100",
+   "density": "0,82 ha agricole par habitant",
+   "autonomy": "133,5 Md$ d'industrie avancée, 24 336 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "37 300 $ de recettes publiques par habitant",
+   "cyber": "90,9 sur 100"
+  }
+ },
+ {
+  "id": "IS",
+  "name": "Islande",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 5,
+   "density": 5,
+   "autonomy": 3,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "239 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "17 % importés (2024), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 030 km, Royaume-Uni",
+   "cohesion": "87 sur 100",
+   "density": "4,17 ha agricole par habitant",
+   "autonomy": "0,5 Md$ d'industrie avancée, 1 287 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "34 300 $ de recettes publiques par habitant",
+   "cyber": "98,8 sur 100"
+  }
+ },
+ {
+  "id": "IL",
+  "name": "Israël",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 4,
+   "target": 3,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "24 % des besoins couverts sans importations, stress hydrique 132 % (2022)",
+   "energy": "5 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 360 km, Russie, conflit armé en cours (21 440 morts au combat en 2024)",
+   "cohesion": "60 sur 100",
+   "density": "0,05 ha agricole par habitant",
+   "autonomy": "29,6 Md$ d'industrie avancée, 2 923 $ par habitant",
+   "target": "puissance nucléaire",
+   "state": "21 800 $ de recettes publiques par habitant",
+   "cyber": "93,8 sur 100"
+  }
+ },
+ {
+  "id": "IT",
+  "name": "Italie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 5,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "95 % des besoins couverts sans importations, stress hydrique 30 % (2022)",
+   "energy": "79 % importés (2024)",
+   "fuel": "7 % du pétrole consommé produit sur place",
+   "isolation": "240 km, France",
+   "cohesion": "71 sur 100",
+   "density": "0,22 ha agricole par habitant",
+   "autonomy": "159,9 Md$ d'industrie avancée, 2 714 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "29 500 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "JM",
+  "name": "Jamaïque",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "42 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
+   "energy": "100 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "870 km, États-Unis",
+   "cohesion": "67 sur 100",
+   "density": "0,15 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie avancée, 116 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 700 $ de recettes publiques par habitant",
+   "cyber": "58,0 sur 100"
+  }
+ },
+ {
+  "id": "JP",
+  "name": "Japon",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 5,
+   "target": 3,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "47 % des besoins couverts sans importations, stress hydrique 37 % (2022)",
+   "energy": "87 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "950 km, Russie",
+   "cohesion": "86 sur 100",
+   "density": "0,04 ha agricole par habitant",
+   "autonomy": "458,9 Md$ d'industrie avancée, 3 719 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "19 200 $ de recettes publiques par habitant",
+   "cyber": "97,6 sur 100"
+  }
+ },
+ {
+  "id": "JO",
+  "name": "Jordanie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 2,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "14 % des besoins couverts sans importations, stress hydrique 105 % (2022)",
+   "energy": "82 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "60 km, Israël",
+   "cohesion": "61 sur 100",
+   "density": "0,09 ha agricole par habitant",
+   "autonomy": "2,1 Md$ d'industrie avancée, 186 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 300 $ de recettes publiques par habitant",
+   "cyber": "98,6 sur 100"
+  }
+ },
+ {
+  "id": "KZ",
+  "name": "Kazakhstan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 5,
+   "autonomy": 3,
+   "target": 3,
+   "state": 3,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "315 % des besoins couverts sans importations, stress hydrique 35 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "290 km, Russie",
+   "cohesion": "57 sur 100",
+   "density": "10,26 ha agricole par habitant",
+   "autonomy": "8,4 Md$ d'industrie avancée, 404 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "9 600 $ de recettes publiques par habitant",
+   "cyber": "94,1 sur 100"
+  }
+ },
+ {
+  "id": "KE",
+  "name": "Kenya",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "65 % des besoins couverts sans importations, stress hydrique 33 % (2022)",
+   "energy": "22 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 430 km, Israël, conflit armé en cours (66 morts au combat en 2024)",
+   "cohesion": "48 sur 100",
+   "density": "0,51 ha agricole par habitant",
+   "autonomy": "1,6 Md$ d'industrie avancée, 28 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 400 $ de recettes publiques par habitant",
+   "cyber": "98,6 sur 100"
+  }
+ },
+ {
+  "id": "KG",
+  "name": "Kirghizistan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 3,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "129 % des besoins couverts sans importations, stress hydrique 50 % (2022)",
+   "energy": "41 % importés (2024)",
+   "fuel": "3 % du pétrole consommé produit sur place",
+   "isolation": "260 km, Chine",
+   "cohesion": "54 sur 100",
+   "density": "1,41 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 12 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "2 900 $ de recettes publiques par habitant",
+   "cyber": "65,6 sur 100"
+  }
+ },
+ {
+  "id": "KI",
+  "name": "Kiribati",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "509 % des besoins couverts sans importations (2022)",
+   "energy": "97 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 680 km, États-Unis",
+   "cohesion": "80 sur 100",
+   "density": "0,25 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "3 700 $ de recettes publiques par habitant",
+   "cyber": "55,6 sur 100"
+  }
+ },
+ {
+  "id": "XK",
+  "name": "Kosovo",
+  "region": "Europe",
+  "ranked": false,
+  "missing": [
+   "food",
+   "energy",
+   "fuel",
+   "density",
+   "autonomy",
+   "state",
+   "cyber"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "pas de donnée, compté 1 par prudence",
+   "isolation": "950 km, France",
+   "cohesion": "61 sur 100",
+   "density": "pas de donnée, compté 1 par prudence",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "pas de donnée, compté 1 par prudence"
+  }
+ },
+ {
+  "id": "KW",
+  "name": "Koweït",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 1,
+   "autonomy": 3,
+   "target": 5,
+   "state": 5,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "6 % des besoins couverts sans importations, stress hydrique 3 850 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "1 220 km, Israël",
+   "cohesion": "67 sur 100",
+   "density": "0,03 ha agricole par habitant",
+   "autonomy": "3,9 Md$ d'industrie avancée, 799 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "31 000 $ de recettes publiques par habitant",
+   "cyber": "60,7 sur 100"
+  }
+ },
+ {
+  "id": "LA",
+  "name": "Laos",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "251 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "370 km, Chine",
+   "cohesion": "62 sur 100",
+   "density": "0,28 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 8 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 700 $ de recettes publiques par habitant",
+   "cyber": "33,7 sur 100"
+  }
+ },
+ {
+  "id": "LS",
+  "name": "Lesotho",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 5,
+   "cohesion": 2,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "31 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "6 420 km, Inde",
+   "cohesion": "58 sur 100",
+   "density": "1,19 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "1 300 $ de recettes publiques par habitant",
+   "cyber": "30,6 sur 100"
+  }
+ },
+ {
+  "id": "LV",
+  "name": "Lettonie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 4,
+   "autonomy": 2,
+   "target": 3,
+   "state": 4,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "475 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "31 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "210 km, Russie",
+   "cohesion": "78 sur 100",
+   "density": "1,07 ha agricole par habitant",
+   "autonomy": "1,5 Md$ d'industrie avancée, 795 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "16 000 $ de recettes publiques par habitant",
+   "cyber": "82,6 sur 100"
+  }
+ },
+ {
+  "id": "LB",
+  "name": "Liban",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "53 % des besoins couverts sans importations, stress hydrique 59 % (2022)",
+   "energy": "89 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "60 km, Israël, conflit armé en cours (4 335 morts au combat en 2024)",
+   "cohesion": "42 sur 100",
+   "density": "0,11 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 8 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "2 900 $ de recettes publiques par habitant",
+   "cyber": "32,4 sur 100"
+  }
+ },
+ {
+  "id": "LR",
+  "name": "Liberia",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "56 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "89 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 180 km, France",
+   "cohesion": "54 sur 100",
+   "density": "0,34 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "600 $ de recettes publiques par habitant",
+   "cyber": "21,3 sur 100"
+  }
+ },
+ {
+  "id": "LY",
+  "name": "Libye",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 3,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "22 % des besoins couverts sans importations, stress hydrique 817 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "1 010 km, France",
+   "cohesion": "32 sur 100",
+   "density": "2,06 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie avancée, 41 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "8 300 $ de recettes publiques par habitant",
+   "cyber": "68,1 sur 100"
+  }
+ },
+ {
+  "id": "LI",
+  "name": "Liechtenstein",
+  "region": "Europe",
+  "ranked": false,
+  "missing": [
+   "food",
+   "energy",
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "150 km, France",
+   "cohesion": "90 sur 100",
+   "density": "0,13 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "52,0 sur 100"
+  }
+ },
+ {
+  "id": "LT",
+  "name": "Lituanie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 3,
+   "autonomy": 3,
+   "target": 3,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "629 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "69 % importés (2024)",
+   "fuel": "3 % du pétrole consommé produit sur place",
+   "isolation": "160 km, Russie",
+   "cohesion": "82 sur 100",
+   "density": "0,99 ha agricole par habitant",
+   "autonomy": "3,7 Md$ d'industrie avancée, 1 268 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "19 700 $ de recettes publiques par habitant",
+   "cyber": "92,7 sur 100"
+  }
+ },
+ {
+  "id": "LU",
+  "name": "Luxembourg",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 3,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "98 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "100 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "10 km, France",
+   "cohesion": "87 sur 100",
+   "density": "0,19 ha agricole par habitant",
+   "autonomy": "0,9 Md$ d'industrie avancée, 1 348 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "71 700 $ de recettes publiques par habitant",
+   "cyber": "98,7 sur 100"
+  }
+ },
+ {
+  "id": "MK",
+  "name": "Macédoine du Nord",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 2,
+   "target": 3,
+   "state": 3,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "96 % des besoins couverts sans importations, stress hydrique 53 % (2022)",
+   "energy": "66 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "980 km, France",
+   "cohesion": "64 sur 100",
+   "density": "0,68 ha agricole par habitant",
+   "autonomy": "1,0 Md$ d'industrie avancée, 546 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "8 400 $ de recettes publiques par habitant",
+   "cyber": "65,9 sur 100"
+  }
+ },
+ {
+  "id": "MG",
+  "name": "Madagascar",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "83 % des besoins couverts sans importations, stress hydrique 11 % (2022)",
+   "energy": "14 % importés (2017)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 120 km, Inde",
+   "cohesion": "50 sur 100",
+   "density": "1,25 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 1 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "300 $ de recettes publiques par habitant",
+   "cyber": "31,7 sur 100"
+  }
+ },
+ {
+  "id": "MY",
+  "name": "Malaisie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "fuel": 3,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 4,
+   "target": 5,
+   "state": 2,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "880 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
+   "energy": "8 % importés (2024)",
+   "fuel": "56 % du pétrole consommé produit sur place",
+   "isolation": "960 km, Inde",
+   "cohesion": "68 sur 100",
+   "density": "0,23 ha agricole par habitant",
+   "autonomy": "46,8 Md$ d'industrie avancée, 1 300 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "7 300 $ de recettes publiques par habitant",
+   "cyber": "98,8 sur 100"
+  }
+ },
+ {
+  "id": "MW",
+  "name": "Malawi",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "157 % des besoins couverts sans importations, stress hydrique 18 % (2022)",
+   "energy": "81 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 830 km, Israël",
+   "cohesion": "60 sur 100",
+   "density": "0,28 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 2 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "500 $ de recettes publiques par habitant",
+   "cyber": "80,4 sur 100"
+  }
+ },
+ {
+  "id": "MV",
+  "name": "Maldives",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "19 % des besoins couverts sans importations, stress hydrique 16 % (2022)",
+   "energy": "99 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "460 km, Inde",
+   "cohesion": "63 sur 100",
+   "density": "0,01 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 7 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "7 300 $ de recettes publiques par habitant",
+   "cyber": "14,8 sur 100"
+  }
+ },
+ {
+  "id": "ML",
+  "name": "Mali",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 4,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "150 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "96 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 430 km, France, conflit armé en cours (1 008 morts au combat en 2024)",
+   "cohesion": "30 sur 100",
+   "density": "1,65 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "800 $ de recettes publiques par habitant",
+   "cyber": "29,5 sur 100"
+  }
+ },
+ {
+  "id": "MT",
+  "name": "Malte",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 2,
+   "target": 5,
+   "state": 5,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "9 % des besoins couverts sans importations, stress hydrique 73 % (2022)",
+   "energy": "100 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "770 km, France",
+   "cohesion": "77 sur 100",
+   "density": "0,01 ha agricole par habitant",
+   "autonomy": "0,6 Md$ d'industrie avancée, 1 027 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "26 000 $ de recettes publiques par habitant",
+   "cyber": "93,4 sur 100"
+  }
+ },
+ {
+  "id": "MA",
+  "name": "Maroc",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 3,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "57 % des besoins couverts sans importations, stress hydrique 51 % (2022)",
+   "energy": "94 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 110 km, France",
+   "cohesion": "55 sur 100",
+   "density": "0,78 ha agricole par habitant",
+   "autonomy": "9,9 Md$ d'industrie avancée, 259 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 000 $ de recettes publiques par habitant",
+   "cyber": "97,5 sur 100"
+  }
+ },
+ {
+  "id": "MU",
+  "name": "Maurice",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "75 % des besoins couverts sans importations, stress hydrique 23 % (2022)",
+   "energy": "97 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 590 km, Inde",
+   "cohesion": "76 sur 100",
+   "density": "0,07 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 87 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "7 200 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "MR",
+  "name": "Mauritanie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "58 % des besoins couverts sans importations, stress hydrique 13 % (2022)",
+   "energy": "83 % importés (2023), estimation",
+   "fuel": "14 % du pétrole consommé produit sur place",
+   "isolation": "3 090 km, France",
+   "cohesion": "50 sur 100",
+   "density": "7,47 ha agricole par habitant",
+   "autonomy": "0,5 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "2 100 $ de recettes publiques par habitant",
+   "cyber": "39,3 sur 100"
+  }
+ },
+ {
+  "id": "MX",
+  "name": "Mexique",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 3,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 5,
+   "target": 5,
+   "state": 2,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "114 % des besoins couverts sans importations, stress hydrique 45 % (2022)",
+   "energy": "27 % importés (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "740 km, États-Unis",
+   "cohesion": "47 sur 100",
+   "density": "0,75 ha agricole par habitant",
+   "autonomy": "164,9 Md$ d'industrie avancée, 1 250 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 600 $ de recettes publiques par habitant",
+   "cyber": "85,8 sur 100"
+  }
+ },
+ {
+  "id": "FM",
+  "name": "Micronésie",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "387 % des besoins couverts sans importations (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 230 km, Russie",
+   "cohesion": "83 sur 100",
+   "density": "0,05 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "2 600 $ de recettes publiques par habitant",
+   "cyber": "8,8 sur 100"
+  }
+ },
+ {
+  "id": "MD",
+  "name": "Moldavie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "282 % des besoins couverts sans importations, stress hydrique 13 % (2022)",
+   "energy": "85 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "600 km, Russie",
+   "cohesion": "60 sur 100",
+   "density": "1,02 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie avancée, 127 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 800 $ de recettes publiques par habitant",
+   "cyber": "65,3 sur 100"
+  }
+ },
+ {
+  "id": "MC",
+  "name": "Monaco",
+  "region": "Europe",
+  "ranked": false,
+  "missing": [
+   "food",
+   "energy",
+   "fuel",
+   "density",
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "pas de donnée, compté 1 par prudence",
+   "isolation": "0 km, France",
+   "cohesion": "87 sur 100",
+   "density": "pas de donnée, compté 1 par prudence",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "75,4 sur 100"
+  }
+ },
+ {
+  "id": "MN",
+  "name": "Mongolie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 3,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "109 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "54 % du pétrole consommé produit sur place",
+   "isolation": "200 km, Russie",
+   "cohesion": "66 sur 100",
+   "density": "30,05 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 24 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 200 $ de recettes publiques par habitant",
+   "cyber": "56,4 sur 100"
+  }
+ },
+ {
+  "id": "ME",
+  "name": "Monténégro",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 1,
+   "target": 3,
+   "state": 3,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "19 % des besoins couverts sans importations (2022)",
+   "energy": "34 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "800 km, France",
+   "cohesion": "68 sur 100",
+   "density": "0,40 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 66 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "14 300 $ de recettes publiques par habitant",
+   "cyber": "74,8 sur 100"
+  }
+ },
+ {
+  "id": "MZ",
+  "name": "Mozambique",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 5,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "77 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "5 790 km, Inde, conflit armé en cours (151 morts au combat en 2024)",
+   "cohesion": "38 sur 100",
+   "density": "1,24 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie avancée, 4 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "400 $ de recettes publiques par habitant",
+   "cyber": "66,1 sur 100"
+  }
+ },
+ {
+  "id": "NA",
+  "name": "Namibie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 5,
+   "cohesion": 3,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "60 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "62 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "6 090 km, Israël",
+   "cohesion": "72 sur 100",
+   "density": "12,55 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 24 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 600 $ de recettes publiques par habitant",
+   "cyber": "36,9 sur 100"
+  }
+ },
+ {
+  "id": "NR",
+  "name": "Nauru",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 4,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "611 % des besoins couverts sans importations (2022)",
+   "energy": "97 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 340 km, États-Unis",
+   "cohesion": "75 sur 100",
+   "density": "0,03 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "16 300 $ de recettes publiques par habitant",
+   "cyber": "21,6 sur 100"
+  }
+ },
+ {
+  "id": "NP",
+  "name": "Népal",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "118 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "28 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "60 km, Chine",
+   "cohesion": "56 sur 100",
+   "density": "0,13 ha agricole par habitant",
+   "autonomy": "0,2 Md$ d'industrie avancée, 8 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 900 $ de recettes publiques par habitant",
+   "cyber": "69,8 sur 100"
+  }
+ },
+ {
+  "id": "NI",
+  "name": "Nicaragua",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "169 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "47 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 460 km, États-Unis",
+   "cohesion": "49 sur 100",
+   "density": "0,73 ha agricole par habitant",
+   "autonomy": "0,4 Md$ d'industrie avancée, 55 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "2 400 $ de recettes publiques par habitant",
+   "cyber": "20,6 sur 100"
+  }
+ },
+ {
+  "id": "NE",
+  "name": "Niger",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 3,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "115 % des besoins couverts sans importations, stress hydrique 11 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "64 % du pétrole consommé produit sur place",
+   "isolation": "3 170 km, France, conflit armé en cours (952 morts au combat en 2024)",
+   "cohesion": "37 sur 100",
+   "density": "1,67 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie avancée, 9 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "500 $ de recettes publiques par habitant",
+   "cyber": "41,9 sur 100"
+  }
+ },
+ {
+  "id": "NG",
+  "name": "Nigeria",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 2,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "132 % des besoins couverts sans importations, stress hydrique 10 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "3 600 km, France, conflit armé en cours (1 486 morts au combat en 2024)",
+   "cohesion": "39 sur 100",
+   "density": "0,30 ha agricole par habitant",
+   "autonomy": "8,0 Md$ d'industrie avancée, 34 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "82,4 sur 100"
+  }
+ },
+ {
+  "id": "NO",
+  "name": "Norvège",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 4,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "119 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "640 km, Royaume-Uni",
+   "cohesion": "88 sur 100",
+   "density": "0,18 ha agricole par habitant",
+   "autonomy": "13,2 Md$ d'industrie avancée, 2 346 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "58 200 $ de recettes publiques par habitant",
+   "cyber": "97,0 sur 100"
+  }
+ },
+ {
+  "id": "NZ",
+  "name": "Nouvelle-Zélande",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 2,
+   "isolation": 5,
+   "cohesion": 5,
+   "density": 4,
+   "autonomy": 3,
+   "target": 5,
+   "state": 4,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "474 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "35 % importés (2024)",
+   "fuel": "26 % du pétrole consommé produit sur place",
+   "isolation": "7 360 km, États-Unis",
+   "cohesion": "86 sur 100",
+   "density": "1,82 ha agricole par habitant",
+   "autonomy": "5,2 Md$ d'industrie avancée, 972 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "21 300 $ de recettes publiques par habitant",
+   "cyber": "82,6 sur 100"
+  }
+ },
+ {
+  "id": "OM",
+  "name": "Oman",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 3,
+   "target": 5,
+   "state": 3,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "24 % des besoins couverts sans importations, stress hydrique 117 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "370 km, Pakistan",
+   "cohesion": "71 sur 100",
+   "density": "0,27 ha agricole par habitant",
+   "autonomy": "4,8 Md$ d'industrie avancée, 881 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "14 200 $ de recettes publiques par habitant",
+   "cyber": "97,0 sur 100"
+  }
+ },
+ {
+  "id": "UG",
+  "name": "Ouganda",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "84 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "10 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 250 km, Israël",
+   "cohesion": "49 sur 100",
+   "density": "0,31 ha agricole par habitant",
+   "autonomy": "1,0 Md$ d'industrie avancée, 19 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "83,1 sur 100"
+  }
+ },
+ {
+  "id": "UZ",
+  "name": "Ouzbékistan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 3,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "104 % des besoins couverts sans importations, stress hydrique 123 % (2022)",
+   "energy": "28 % importés (2024)",
+   "fuel": "34 % du pétrole consommé produit sur place",
+   "isolation": "420 km, Chine",
+   "cohesion": "58 sur 100",
+   "density": "0,70 ha agricole par habitant",
+   "autonomy": "5,7 Md$ d'industrie avancée, 153 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 300 $ de recettes publiques par habitant",
+   "cyber": "89,2 sur 100"
+  }
+ },
+ {
+  "id": "PK",
+  "name": "Pakistan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 2,
+   "target": 1,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "117 % des besoins couverts sans importations, stress hydrique 110 % (2022)",
+   "energy": "30 % importés (2024)",
+   "fuel": "24 % du pétrole consommé produit sur place",
+   "isolation": "80 km, Inde, conflit armé en cours (1 534 morts au combat en 2024)",
+   "cohesion": "36 sur 100",
+   "density": "0,14 ha agricole par habitant",
+   "autonomy": "12,1 Md$ d'industrie avancée, 48 $ par habitant",
+   "target": "puissance nucléaire, alliance avec une puissance nucléaire",
+   "state": "1 000 $ de recettes publiques par habitant",
+   "cyber": "96,7 sur 100"
+  }
+ },
+ {
+  "id": "PW",
+  "name": "Palaos",
+  "region": "Océanie",
+  "ranked": false,
+  "missing": [
+   "food",
+   "energy",
+   "autonomy",
+   "cyber"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 3,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 540 km, Chine",
+   "cohesion": "83 sur 100",
+   "density": "0,24 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "9 300 $ de recettes publiques par habitant",
+   "cyber": "pas de donnée, compté 1 par prudence"
+  }
+ },
+ {
+  "id": "PS",
+  "name": "Palestine",
+  "region": "Asie",
+  "ranked": false,
+  "missing": [
+   "food",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "98 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "30 km, Israël",
+   "cohesion": "37 sur 100",
+   "density": "0,07 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 24 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "37,6 sur 100"
+  }
+ },
+ {
+  "id": "PA",
+  "name": "Panama",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "94 % des besoins couverts sans importations, stress hydrique 1 % (2022)",
+   "energy": "100 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 750 km, États-Unis",
+   "cohesion": "62 sur 100",
+   "density": "0,37 ha agricole par habitant",
+   "autonomy": "0,3 Md$ d'industrie avancée, 62 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "7 900 $ de recettes publiques par habitant",
+   "cyber": "66,5 sur 100"
+  }
+ },
+ {
+  "id": "PG",
+  "name": "Papouasie-Nouvelle-Guinée",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "236 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "exportateur net (2023), estimation",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "4 880 km, Chine",
+   "cohesion": "53 sur 100",
+   "density": "0,13 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 6 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "900 $ de recettes publiques par habitant",
+   "cyber": "62,8 sur 100"
+  }
+ },
+ {
+  "id": "PY",
+  "name": "Paraguay",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 5,
+   "cohesion": 2,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "551 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "17 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "6 100 km, États-Unis",
+   "cohesion": "58 sur 100",
+   "density": "3,06 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 21 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 700 $ de recettes publiques par habitant",
+   "cyber": "74,9 sur 100"
+  }
+ },
+ {
+  "id": "NL",
+  "name": "Pays-Bas",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 5,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "139 % des besoins couverts sans importations, stress hydrique 17 % (2022)",
+   "energy": "88 % importés (2024)",
+   "fuel": "3 % du pétrole consommé produit sur place",
+   "isolation": "210 km, France",
+   "cohesion": "81 sur 100",
+   "density": "0,10 ha agricole par habitant",
+   "autonomy": "72,8 Md$ d'industrie avancée, 4 025 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "38 500 $ de recettes publiques par habitant",
+   "cyber": "99,2 sur 100"
+  }
+ },
+ {
+  "id": "PE",
+  "name": "Pérou",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 4,
+   "fuel": 2,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 2,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "126 % des besoins couverts sans importations, stress hydrique 5 % (2022)",
+   "energy": "16 % importés (2024)",
+   "fuel": "40 % du pétrole consommé produit sur place",
+   "isolation": "4 100 km, États-Unis",
+   "cohesion": "52 sur 100",
+   "density": "0,70 ha agricole par habitant",
+   "autonomy": "4,4 Md$ d'industrie avancée, 127 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 800 $ de recettes publiques par habitant",
+   "cyber": "83,6 sur 100"
+  }
+ },
+ {
+  "id": "PH",
+  "name": "Philippines",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 3,
+   "target": 3,
+   "state": 1,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "125 % des besoins couverts sans importations, stress hydrique 28 % (2022)",
+   "energy": "58 % importés (2024)",
+   "fuel": "5 % du pétrole consommé produit sur place",
+   "isolation": "1 040 km, Chine, conflit armé en cours (176 morts au combat en 2024)",
+   "cohesion": "51 sur 100",
+   "density": "0,11 ha agricole par habitant",
+   "autonomy": "32,2 Md$ d'industrie avancée, 276 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "2 600 $ de recettes publiques par habitant",
+   "cyber": "93,5 sur 100"
+  }
+ },
+ {
+  "id": "PL",
+  "name": "Pologne",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 4,
+   "target": 3,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "268 % des besoins couverts sans importations, stress hydrique 32 % (2022)",
+   "energy": "47 % importés (2024)",
+   "fuel": "3 % du pétrole consommé produit sur place",
+   "isolation": "240 km, Russie",
+   "cohesion": "73 sur 100",
+   "density": "0,39 ha agricole par habitant",
+   "autonomy": "52,9 Md$ d'industrie avancée, 1 453 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "21 400 $ de recettes publiques par habitant",
+   "cyber": "93,5 sur 100"
+  }
+ },
+ {
+  "id": "PT",
+  "name": "Portugal",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 3,
+   "target": 3,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "72 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
+   "energy": "74 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "800 km, France",
+   "cohesion": "77 sur 100",
+   "density": "0,35 ha agricole par habitant",
+   "autonomy": "10,4 Md$ d'industrie avancée, 959 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "23 100 $ de recettes publiques par habitant",
+   "cyber": "99,9 sur 100"
+  }
+ },
+ {
+  "id": "QA",
+  "name": "Qatar",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 4,
+   "target": 5,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "1 % des besoins couverts sans importations, stress hydrique 431 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "1 010 km, Pakistan",
+   "cohesion": "76 sur 100",
+   "density": "0,02 ha agricole par habitant",
+   "autonomy": "10,3 Md$ d'industrie avancée, 3 474 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "41 000 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "CD",
+  "name": "RD Congo",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 2,
+   "energy": 4,
+   "fuel": 4,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "87 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "1 % importés (2024)",
+   "fuel": "93 % du pétrole consommé produit sur place",
+   "isolation": "4 300 km, Israël, conflit armé en cours (1 138 morts au combat en 2024)",
+   "cohesion": "30 sur 100",
+   "density": "0,33 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "300 $ de recettes publiques par habitant",
+   "cyber": "56,8 sur 100"
+  }
+ },
+ {
+  "id": "CF",
+  "name": "République centrafricaine",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "129 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "90 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 280 km, Israël, conflit armé en cours (177 morts au combat en 2024)",
+   "cohesion": "33 sur 100",
+   "density": "1,06 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 8 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "200 $ de recettes publiques par habitant",
+   "cyber": "4,8 sur 100"
+  }
+ },
+ {
+  "id": "DO",
+  "name": "République dominicaine",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "102 % des besoins couverts sans importations, stress hydrique 40 % (2022)",
+   "energy": "94 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 310 km, États-Unis",
+   "cohesion": "66 sur 100",
+   "density": "0,22 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "4 300 $ de recettes publiques par habitant",
+   "cyber": "75,8 sur 100"
+  }
+ },
+ {
+  "id": "RO",
+  "name": "Roumanie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 3,
+   "autonomy": 3,
+   "target": 3,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "245 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "30 % importés (2024)",
+   "fuel": "24 % du pétrole consommé produit sur place",
+   "isolation": "830 km, Russie",
+   "cohesion": "66 sur 100",
+   "density": "0,67 ha agricole par habitant",
+   "autonomy": "21,8 Md$ d'industrie avancée, 1 145 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "15 300 $ de recettes publiques par habitant",
+   "cyber": "91,6 sur 100"
+  }
+ },
+ {
+  "id": "GB",
+  "name": "Royaume-Uni",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 5,
+   "target": 1,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "115 % des besoins couverts sans importations, stress hydrique 14 % (2022)",
+   "energy": "48 % importés (2024)",
+   "fuel": "48 % du pétrole consommé produit sur place",
+   "isolation": "140 km, France",
+   "cohesion": "75 sur 100",
+   "density": "0,24 ha agricole par habitant",
+   "autonomy": "139,5 Md$ d'industrie avancée, 2 008 $ par habitant",
+   "target": "puissance nucléaire, alliance avec une puissance nucléaire, grand parc de calcul IA",
+   "state": "24 000 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "RU",
+  "name": "Russie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 4,
+   "target": 1,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "310 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "2 120 km, France, conflit armé en cours (7 670 morts au combat en 2024)",
+   "cohesion": "43 sur 100",
+   "density": "1,50 ha agricole par habitant",
+   "autonomy": "117,9 Md$ d'industrie avancée, 821 $ par habitant",
+   "target": "puissance nucléaire, alliance avec une puissance nucléaire",
+   "state": "16 400 $ de recettes publiques par habitant",
+   "cyber": "92,1 sur 100"
+  }
+ },
+ {
+  "id": "RW",
+  "name": "Rwanda",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "78 % des besoins couverts sans importations, stress hydrique 20 % (2022)",
+   "energy": "12 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 530 km, Israël",
+   "cohesion": "64 sur 100",
+   "density": "0,12 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 7 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 000 $ de recettes publiques par habitant",
+   "cyber": "98,1 sur 100"
+  }
+ },
+ {
+  "id": "KN",
+  "name": "Saint-Christophe-et-Niévès",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 3,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "32 % des besoins couverts sans importations, stress hydrique 51 % (2022)",
+   "energy": "98 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 020 km, États-Unis",
+   "cohesion": "77 sur 100",
+   "density": "0,13 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "8 900 $ de recettes publiques par habitant",
+   "cyber": "31,6 sur 100"
+  }
+ },
+ {
+  "id": "SM",
+  "name": "Saint-Marin",
+  "region": "Europe",
+  "ranked": false,
+  "missing": [
+   "food",
+   "energy",
+   "fuel",
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 4,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "pas de donnée, compté 1 par prudence",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "pas de donnée, compté 1 par prudence",
+   "isolation": "260 km, France",
+   "cohesion": "87 sur 100",
+   "density": "0,08 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "16 300 $ de recettes publiques par habitant",
+   "cyber": "25,9 sur 100"
+  }
+ },
+ {
+  "id": "VC",
+  "name": "Saint-Vincent-et-les-Grenadines",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "58 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "98 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 410 km, États-Unis",
+   "cohesion": "78 sur 100",
+   "density": "0,07 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "6 500 $ de recettes publiques par habitant",
+   "cyber": "26,6 sur 100"
+  }
+ },
+ {
+  "id": "LC",
+  "name": "Sainte-Lucie",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "35 % des besoins couverts sans importations, stress hydrique 14 % (2022)",
+   "energy": "100 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 370 km, États-Unis",
+   "cohesion": "77 sur 100",
+   "density": "0,06 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 41 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "6 800 $ de recettes publiques par habitant",
+   "cyber": "26,2 sur 100"
+  }
+ },
+ {
+  "id": "SV",
+  "name": "Salvador",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "108 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
+   "energy": "62 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 430 km, États-Unis",
+   "cohesion": "57 sur 100",
+   "density": "0,19 ha agricole par habitant",
+   "autonomy": "0,9 Md$ d'industrie avancée, 140 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 000 $ de recettes publiques par habitant",
+   "cyber": "37,3 sur 100"
+  }
+ },
+ {
+  "id": "WS",
+  "name": "Samoa",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "108 % des besoins couverts sans importations (2022)",
+   "energy": "95 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 050 km, États-Unis",
+   "cohesion": "83 sur 100",
+   "density": "0,23 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "3 100 $ de recettes publiques par habitant",
+   "cyber": "43,2 sur 100"
+  }
+ },
+ {
+  "id": "ST",
+  "name": "Sao Tomé-et-Principe",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "76 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "98 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 410 km, Israël",
+   "cohesion": "63 sur 100",
+   "density": "0,18 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "1 300 $ de recettes publiques par habitant",
+   "cyber": "20,4 sur 100"
+  }
+ },
+ {
+  "id": "SN",
+  "name": "Sénégal",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "101 % des besoins couverts sans importations, stress hydrique 16 % (2022)",
+   "energy": "76 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 500 km, France",
+   "cohesion": "59 sur 100",
+   "density": "0,50 ha agricole par habitant",
+   "autonomy": "1,1 Md$ d'industrie avancée, 57 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 100 $ de recettes publiques par habitant",
+   "cyber": "67,3 sur 100"
+  }
+ },
+ {
+  "id": "RS",
+  "name": "Serbie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 2,
+   "isolation": 2,
+   "cohesion": 2,
+   "density": 3,
+   "autonomy": 3,
+   "target": 5,
+   "state": 3,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "298 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "41 % importés (2024)",
+   "fuel": "29 % du pétrole consommé produit sur place",
+   "isolation": "900 km, France",
+   "cohesion": "57 sur 100",
+   "density": "0,51 ha agricole par habitant",
+   "autonomy": "3,3 Md$ d'industrie avancée, 506 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "13 200 $ de recettes publiques par habitant",
+   "cyber": "96,8 sur 100"
+  }
+ },
+ {
+  "id": "SC",
+  "name": "Seychelles",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 2,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 4,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 3,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "95 % des besoins couverts sans importations (2022)",
+   "energy": "97 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "2 420 km, Inde",
+   "cohesion": "77 sur 100",
+   "density": "0,01 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "12 900 $ de recettes publiques par habitant",
+   "cyber": "50,4 sur 100"
+  }
+ },
+ {
+  "id": "SL",
+  "name": "Sierra Leone",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "110 % des besoins couverts sans importations, stress hydrique 0 % (2022)",
+   "energy": "96 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 010 km, France",
+   "cohesion": "52 sur 100",
+   "density": "0,45 ha agricole par habitant",
+   "autonomy": "0,5 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "56,6 sur 100"
+  }
+ },
+ {
+  "id": "SG",
+  "name": "Singapour",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 5,
+   "target": 5,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "presque aucune terre agricole, stress hydrique 33 %",
+   "energy": "100 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "1 260 km, Inde",
+   "cohesion": "86 sur 100",
+   "density": "0 ha agricole par habitant",
+   "autonomy": "81,6 Md$ d'industrie avancée, 13 357 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "34 800 $ de recettes publiques par habitant",
+   "cyber": "99,9 sur 100"
+  }
+ },
+ {
+  "id": "SK",
+  "name": "Slovaquie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 4,
+   "target": 3,
+   "state": 4,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "225 % des besoins couverts sans importations, stress hydrique 2 % (2022)",
+   "energy": "53 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "670 km, France",
+   "cohesion": "72 sur 100",
+   "density": "0,34 ha agricole par habitant",
+   "autonomy": "13,1 Md$ d'industrie avancée, 2 417 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "18 500 $ de recettes publiques par habitant",
+   "cyber": "94,4 sur 100"
+  }
+ },
+ {
+  "id": "SI",
+  "name": "Slovénie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 4,
+   "target": 3,
+   "state": 4,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "102 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "46 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "530 km, France",
+   "cohesion": "77 sur 100",
+   "density": "0,29 ha agricole par habitant",
+   "autonomy": "7,4 Md$ d'industrie avancée, 3 495 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "24 600 $ de recettes publiques par habitant",
+   "cyber": "96,5 sur 100"
+  }
+ },
+ {
+  "id": "SO",
+  "name": "Somalie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "26 % des besoins couverts sans importations, stress hydrique 25 % (2022)",
+   "energy": "97 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "3 100 km, Pakistan, conflit armé en cours (2 284 morts au combat en 2024)",
+   "cohesion": "25 sur 100",
+   "density": "2,25 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "100 $ de recettes publiques par habitant",
+   "cyber": "37,4 sur 100"
+  }
+ },
+ {
+  "id": "SD",
+  "name": "Soudan",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 4,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "99 % des besoins couverts sans importations, stress hydrique 119 % (2022)",
+   "energy": "15 % importés (2024)",
+   "fuel": "42 % du pétrole consommé produit sur place",
+   "isolation": "1 560 km, Israël, conflit armé en cours (4 680 morts au combat en 2024)",
+   "cohesion": "29 sur 100",
+   "density": "2,18 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "100 $ de recettes publiques par habitant",
+   "cyber": "48,2 sur 100"
+  }
+ },
+ {
+  "id": "SS",
+  "name": "Soudan du Sud",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "95 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "2 520 km, Israël",
+   "cohesion": "32 sur 100",
+   "density": "2,32 ha agricole par habitant",
+   "autonomy": "0,4 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "600 $ de recettes publiques par habitant",
+   "cyber": "34,4 sur 100"
+  }
+ },
+ {
+  "id": "LK",
+  "name": "Sri Lanka",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "90 % des besoins couverts sans importations, stress hydrique 91 % (2022)",
+   "energy": "60 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "260 km, Inde",
+   "cohesion": "60 sur 100",
+   "density": "0,14 ha agricole par habitant",
+   "autonomy": "1,7 Md$ d'industrie avancée, 78 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "2 700 $ de recettes publiques par habitant",
+   "cyber": "87,0 sur 100"
+  }
+ },
+ {
+  "id": "SE",
+  "name": "Suède",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 5,
+   "target": 3,
+   "state": 5,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "175 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "28 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "480 km, Russie",
+   "cohesion": "84 sur 100",
+   "density": "0,28 ha agricole par habitant",
+   "autonomy": "46,8 Md$ d'industrie avancée, 4 415 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "35 600 $ de recettes publiques par habitant",
+   "cyber": "99,3 sur 100"
+  }
+ },
+ {
+  "id": "CH",
+  "name": "Suisse",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 5,
+   "density": 1,
+   "autonomy": 5,
+   "target": 5,
+   "state": 5,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "71 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "48 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "60 km, France",
+   "cohesion": "86 sur 100",
+   "density": "0,16 ha agricole par habitant",
+   "autonomy": "140,4 Md$ d'industrie avancée, 15 445 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "34 200 $ de recettes publiques par habitant",
+   "cyber": "91,3 sur 100"
+  }
+ },
+ {
+  "id": "SR",
+  "name": "Suriname",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 4,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 3,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "134 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "14 % importés (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "3 440 km, États-Unis",
+   "cohesion": "66 sur 100",
+   "density": "0,12 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 158 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 900 $ de recettes publiques par habitant",
+   "cyber": "34,8 sur 100"
+  }
+ },
+ {
+  "id": "SY",
+  "name": "Syrie",
+  "region": "Asie",
+  "ranked": false,
+  "missing": [
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 3,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "65 % des besoins couverts sans importations, stress hydrique 124 % (2022)",
+   "energy": "42 % importés (2024)",
+   "fuel": "26 % du pétrole consommé produit sur place",
+   "isolation": "40 km, Israël, conflit armé en cours (2 732 morts au combat en 2024)",
+   "cohesion": "27 sur 100",
+   "density": "0,53 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "51,6 sur 100"
+  }
+ },
+ {
+  "id": "TJ",
+  "name": "Tadjikistan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 3,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "71 % des besoins couverts sans importations, stress hydrique 70 % (2022)",
+   "energy": "32 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "340 km, Pakistan",
+   "cohesion": "49 sur 100",
+   "density": "0,36 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie avancée, 8 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "1 600 $ de recettes publiques par habitant",
+   "cyber": "25,4 sur 100"
+  }
+ },
+ {
+  "id": "TW",
+  "name": "Taïwan",
+  "region": "Asie",
+  "ranked": false,
+  "missing": [
+   "cohesion",
+   "density",
+   "autonomy",
+   "state",
+   "cyber"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 1,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "40 % des besoins couverts sans importations (2022)",
+   "energy": "91 % importés (2024), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "180 km, Chine",
+   "cohesion": "pas de donnée, compté 1 par prudence",
+   "density": "pas de donnée, compté 1 par prudence",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "pas de donnée, compté 1 par prudence"
+  }
+ },
+ {
+  "id": "TZ",
+  "name": "Tanzanie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "115 % des besoins couverts sans importations, stress hydrique 13 % (2022)",
+   "energy": "15 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 060 km, Israël",
+   "cohesion": "53 sur 100",
+   "density": "0,57 ha agricole par habitant",
+   "autonomy": "0,4 Md$ d'industrie avancée, 6 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "700 $ de recettes publiques par habitant",
+   "cyber": "99,3 sur 100"
+  }
+ },
+ {
+  "id": "TD",
+  "name": "Tchad",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "105 % des besoins couverts sans importations, stress hydrique 4 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "2 820 km, Israël, conflit armé en cours (69 morts au combat en 2024)",
+   "cohesion": "37 sur 100",
+   "density": "2,40 ha agricole par habitant",
+   "autonomy": "1,3 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "500 $ de recettes publiques par habitant",
+   "cyber": "48,7 sur 100"
+  }
+ },
+ {
+  "id": "CZ",
+  "name": "Tchéquie",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 5,
+   "target": 3,
+   "state": 5,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "258 % des besoins couverts sans importations, stress hydrique 22 % (2022)",
+   "energy": "40 % importés (2024)",
+   "fuel": "1 % du pétrole consommé produit sur place",
+   "isolation": "470 km, France",
+   "cohesion": "81 sur 100",
+   "density": "0,32 ha agricole par habitant",
+   "autonomy": "41,1 Md$ d'industrie avancée, 3 775 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "25 500 $ de recettes publiques par habitant",
+   "cyber": "87,9 sur 100"
+  }
+ },
+ {
+  "id": "TH",
+  "name": "Thaïlande",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 4,
+   "target": 5,
+   "state": 2,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "350 % des besoins couverts sans importations, stress hydrique 23 % (2022)",
+   "energy": "57 % importés (2024)",
+   "fuel": "22 % du pétrole consommé produit sur place",
+   "isolation": "800 km, Inde, conflit armé en cours (35 morts au combat en 2024)",
+   "cohesion": "56 sur 100",
+   "density": "0,31 ha agricole par habitant",
+   "autonomy": "46,2 Md$ d'industrie avancée, 645 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "5 600 $ de recettes publiques par habitant",
+   "cyber": "99,2 sur 100"
+  }
+ },
+ {
+  "id": "TL",
+  "name": "Timor oriental",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "57 % des besoins couverts sans importations, stress hydrique 28 % (2022)",
+   "energy": "exportateur net (2023), estimation",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "3 450 km, Chine",
+   "cohesion": "62 sur 100",
+   "density": "0,24 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "1 100 $ de recettes publiques par habitant",
+   "cyber": "16,8 sur 100"
+  }
+ },
+ {
+  "id": "TG",
+  "name": "Togo",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 2,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "95 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
+   "energy": "18 % importés (2018)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 000 km, France, conflit armé en cours (46 morts au combat en 2024)",
+   "cohesion": "49 sur 100",
+   "density": "0,44 ha agricole par habitant",
+   "autonomy": "1,2 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "1 000 $ de recettes publiques par habitant",
+   "cyber": "90,1 sur 100"
+  }
+ },
+ {
+  "id": "TO",
+  "name": "Tonga",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 4,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "224 % des besoins couverts sans importations (2022)",
+   "energy": "99 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 940 km, États-Unis",
+   "cohesion": "80 sur 100",
+   "density": "0,34 ha agricole par habitant",
+   "autonomy": "0 Md$ d'industrie avancée, 6 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "3 700 $ de recettes publiques par habitant",
+   "cyber": "33,8 sur 100"
+  }
+ },
+ {
+  "id": "TT",
+  "name": "Trinité-et-Tobago",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 3,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 2,
+   "target": 5,
+   "state": 3,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "45 % des besoins couverts sans importations, stress hydrique 20 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "2 560 km, États-Unis",
+   "cohesion": "63 sur 100",
+   "density": "0,04 ha agricole par habitant",
+   "autonomy": "1,5 Md$ d'industrie avancée, 1 064 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "10 600 $ de recettes publiques par habitant",
+   "cyber": "56,2 sur 100"
+  }
+ },
+ {
+  "id": "TN",
+  "name": "Tunisie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 2,
+   "fuel": 2,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "74 % des besoins couverts sans importations, stress hydrique 98 % (2022)",
+   "energy": "66 % importés (2024)",
+   "fuel": "30 % du pétrole consommé produit sur place",
+   "isolation": "520 km, France",
+   "cohesion": "53 sur 100",
+   "density": "0,78 ha agricole par habitant",
+   "autonomy": "2,6 Md$ d'industrie avancée, 212 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 300 $ de recettes publiques par habitant",
+   "cyber": "81,9 sur 100"
+  }
+ },
+ {
+  "id": "TM",
+  "name": "Turkménistan",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [
+   "autonomy"
+  ],
+  "scores": {
+   "food": 2,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 5,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "116 % des besoins couverts sans importations, stress hydrique 135 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "930 km, Pakistan",
+   "cohesion": "53 sur 100",
+   "density": "5,20 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "3 000 $ de recettes publiques par habitant",
+   "cyber": "25,9 sur 100"
+  }
+ },
+ {
+  "id": "TR",
+  "name": "Turquie",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 2,
+   "fuel": 1,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 2,
+   "autonomy": 4,
+   "target": 3,
+   "state": 3,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "143 % des besoins couverts sans importations, stress hydrique 48 % (2022)",
+   "energy": "70 % importés (2024)",
+   "fuel": "5 % du pétrole consommé produit sur place",
+   "isolation": "650 km, Russie, conflit armé en cours (34 morts au combat en 2024)",
+   "cohesion": "48 sur 100",
+   "density": "0,45 ha agricole par habitant",
+   "autonomy": "81,7 Md$ d'industrie avancée, 952 $ par habitant",
+   "target": "alliance avec une puissance nucléaire",
+   "state": "14 100 $ de recettes publiques par habitant",
+   "cyber": "100,0 sur 100"
+  }
+ },
+ {
+  "id": "TV",
+  "name": "Tuvalu",
+  "region": "Océanie",
+  "ranked": false,
+  "missing": [
+   "energy",
+   "autonomy"
+  ],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 5,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 2,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "203 % des besoins couverts sans importations (2022)",
+   "energy": "pas de donnée, compté 1 par prudence",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "4 050 km, États-Unis",
+   "cohesion": "86 sur 100",
+   "density": "0,27 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "6 800 $ de recettes publiques par habitant",
+   "cyber": "20,3 sur 100"
+  }
+ },
+ {
+  "id": "UA",
+  "name": "Ukraine",
+  "region": "Europe",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 4,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 2,
+   "target": 5,
+   "state": 2,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "560 % des besoins couverts sans importations, stress hydrique 6 % (2022)",
+   "energy": "23 % importés (2024)",
+   "fuel": "26 % du pétrole consommé produit sur place",
+   "isolation": "200 km, Russie, conflit armé en cours (68 097 morts au combat en 2024)",
+   "cohesion": "53 sur 100",
+   "density": "1,06 ha agricole par habitant",
+   "autonomy": "5,5 Md$ d'industrie avancée, 142 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "7 200 $ de recettes publiques par habitant",
+   "cyber": "83,9 sur 100"
+  }
+ },
+ {
+  "id": "UY",
+  "name": "Uruguay",
+  "region": "Amériques",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 3,
+   "fuel": 1,
+   "isolation": 5,
+   "cohesion": 4,
+   "density": 5,
+   "autonomy": 2,
+   "target": 5,
+   "state": 3,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "432 % des besoins couverts sans importations, stress hydrique 12 % (2022)",
+   "energy": "38 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "7 130 km, États-Unis",
+   "cohesion": "81 sur 100",
+   "density": "4,52 ha agricole par habitant",
+   "autonomy": "1,7 Md$ d'industrie avancée, 504 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "11 300 $ de recettes publiques par habitant",
+   "cyber": "94,7 sur 100"
+  }
+ },
+ {
+  "id": "VU",
+  "name": "Vanuatu",
+  "region": "Océanie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 5,
+   "energy": 1,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 3,
+   "density": 2,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 3
+  },
+  "measures": {
+   "food": "389 % des besoins couverts sans importations (2022)",
+   "energy": "98 % importés (2023), estimation",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "5 570 km, États-Unis",
+   "cohesion": "75 sur 100",
+   "density": "0,48 ha agricole par habitant",
+   "autonomy": "0,1 Md$ d'industrie au total",
+   "target": "aucun des trois facteurs",
+   "state": "1 300 $ de recettes publiques par habitant",
+   "cyber": "69,3 sur 100"
+  }
+ },
+ {
+  "id": "VE",
+  "name": "Venezuela",
+  "region": "Amériques",
+  "ranked": false,
+  "missing": [
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 2,
+   "energy": 5,
+   "fuel": 5,
+   "isolation": 3,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "69 % des besoins couverts sans importations, stress hydrique 8 % (2022)",
+   "energy": "exportateur net (2024)",
+   "fuel": "produit plus de pétrole qu'il n'en consomme",
+   "isolation": "2 160 km, États-Unis",
+   "cohesion": "31 sur 100",
+   "density": "0,76 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "40,5 sur 100"
+  }
+ },
+ {
+  "id": "VN",
+  "name": "Viêt Nam",
+  "region": "Asie",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 4,
+   "energy": 3,
+   "fuel": 2,
+   "isolation": 1,
+   "cohesion": 2,
+   "density": 1,
+   "autonomy": 3,
+   "target": 5,
+   "state": 2,
+   "cyber": 5
+  },
+  "measures": {
+   "food": "145 % des besoins couverts sans importations, stress hydrique 18 % (2022)",
+   "energy": "48 % importés (2024)",
+   "fuel": "25 % du pétrole consommé produit sur place",
+   "isolation": "130 km, Chine",
+   "cohesion": "62 sur 100",
+   "density": "0,12 ha agricole par habitant",
+   "autonomy": "50,2 Md$ d'industrie avancée, 494 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "4 200 $ de recettes publiques par habitant",
+   "cyber": "99,7 sur 100"
+  }
+ },
+ {
+  "id": "YE",
+  "name": "Yémen",
+  "region": "Asie",
+  "ranked": false,
+  "missing": [
+   "autonomy",
+   "state"
+  ],
+  "scores": {
+   "food": 1,
+   "energy": 2,
+   "fuel": 2,
+   "isolation": 2,
+   "cohesion": 1,
+   "density": 3,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 1
+  },
+  "measures": {
+   "food": "15 % des besoins couverts sans importations, stress hydrique 170 % (2022)",
+   "energy": "72 % importés (2024)",
+   "fuel": "31 % du pétrole consommé produit sur place",
+   "isolation": "1 840 km, Israël, conflit armé en cours (918 morts au combat en 2024)",
+   "cohesion": "24 sur 100",
+   "density": "0,56 ha agricole par habitant",
+   "autonomy": "pas de donnée, compté 1 par prudence",
+   "target": "aucun des trois facteurs",
+   "state": "pas de donnée, compté 1 par prudence",
+   "cyber": "7,2 sur 100"
+  }
+ },
+ {
+  "id": "ZM",
+  "name": "Zambie",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 3,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 2,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 4
+  },
+  "measures": {
+   "food": "112 % des besoins couverts sans importations, stress hydrique 3 % (2022)",
+   "energy": "13 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "5 040 km, Israël",
+   "cohesion": "58 sur 100",
+   "density": "1,09 ha agricole par habitant",
+   "autonomy": "0,5 Md$ d'industrie avancée, 21 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "800 $ de recettes publiques par habitant",
+   "cyber": "92,6 sur 100"
+  }
+ },
+ {
+  "id": "ZW",
+  "name": "Zimbabwe",
+  "region": "Afrique",
+  "ranked": true,
+  "missing": [],
+  "scores": {
+   "food": 1,
+   "energy": 4,
+   "fuel": 1,
+   "isolation": 4,
+   "cohesion": 1,
+   "density": 4,
+   "autonomy": 1,
+   "target": 5,
+   "state": 1,
+   "cyber": 2
+  },
+  "measures": {
+   "food": "87 % des besoins couverts sans importations, stress hydrique 46 % (2022)",
+   "energy": "15 % importés (2024)",
+   "fuel": "tout le pétrole est importé",
+   "isolation": "5 280 km, Israël",
+   "cohesion": "44 sur 100",
+   "density": "1,10 ha agricole par habitant",
+   "autonomy": "0,7 Md$ d'industrie avancée, 43 $ par habitant",
+   "target": "aucun des trois facteurs",
+   "state": "1 000 $ de recettes publiques par habitant",
+   "cyber": "39,9 sur 100"
   }
  }
 ]

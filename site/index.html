@@ -77,6 +77,26 @@ button:hover{background:var(--lake)}
 #rules{display:grid;gap:26px 56px;margin-top:18px}
 .rule{border-bottom:1px solid var(--line);padding:6px 0}.rule summary{cursor:pointer;min-height:40px;display:list-item;padding:6px 0;font-weight:500}
 section{padding-top:58px}
+#atlas{padding-top:26px}
+.tools{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between;margin:14px 0 12px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button{margin:0;padding:6px 14px;min-height:40px;border-color:var(--line);color:var(--ink);font-size:1.02rem}
+.chips button[aria-pressed=true]{background:var(--action);border-color:var(--action);color:#fff}
+.pick{margin:0;display:flex;align-items:center;gap:8px;font-size:1.02rem}
+select,input[type=search]{font:inherit;color:inherit;background:#fff;border:1.5px solid var(--line);border-radius:22px;min-height:44px;padding:6px 16px}
+input[type=search]{width:100%;margin:6px 0 4px}
+#map{position:relative;border-radius:26px;overflow:hidden;background:linear-gradient(#e3f4f5,#d3ecee)}
+#map svg{display:block;width:100%;height:clamp(236px,48vw,500px);user-select:none;-webkit-user-select:none}
+#map path{stroke:#fbfefb;stroke-width:.8;vector-effect:non-scaling-stroke;stroke-linejoin:round;transition:fill .5s}
+#map circle{stroke:#fff;transition:fill .5s}
+#map .ring{fill:none;stroke:var(--ink);stroke-width:2.2;pointer-events:none}
+#map g g{pointer-events:none}#map g g circle{fill:var(--sun);stroke:var(--ink);stroke-width:1.2}#map text{font:700 13px "Alegreya Sans",sans-serif;fill:var(--ink)}
+.tip{position:absolute;transform:translate(-50%,-100%);background:var(--ink);color:#fff;padding:3px 11px;border-radius:12px;font-size:1rem;white-space:nowrap;pointer-events:none}
+.zoom{position:absolute;left:12px;bottom:12px;display:flex;gap:8px}.zoom button{margin:0;width:44px;padding:0;background:#fff;border-color:var(--line);font-size:1.5rem;line-height:1}
+#scale{list-style:none;display:flex;flex-wrap:wrap;gap:4px 16px;margin:10px 0 0;padding:0;font-size:.98rem;color:var(--soft)}#scale i{display:inline-block;width:15px;height:15px;border-radius:50%;margin-right:6px;vertical-align:-2px;border:1px solid var(--line)}
+#card:not(:empty){margin-top:16px;padding:18px 20px;background:var(--lake);border-radius:22px}
+.head{display:grid;grid-template-columns:1fr 104px auto;gap:0 14px;align-items:center}.head h3{font-size:1.6rem}.head .score{font-size:1.9rem}
+#card p{margin:8px 0 0}.links{display:flex;flex-wrap:wrap;gap:10px}#card button{margin-top:14px;background:#fff}
 .item{padding:16px 0;border-bottom:1px solid var(--line)}
 .item>p:first-child{font-size:1.2rem;line-height:1.35;margin:0}
 .item p{margin:5px 0 0}
@@ -96,22 +116,30 @@ footer{padding:20px 0 44px;background:var(--meadow)}footer p{font-size:1.2rem;ma
 <body>
 <header>
 <div class="wrap"><h1>Où bien vivre, quoi qu'il arrive ?</h1>
-<p>22 pays comparés pour aborder l'ère de l'IA avancée l'esprit tranquille.</p></div>
+<p>180 pays comparés pour aborder l'ère de l'IA avancée l'esprit tranquille.</p></div>
 <svg id="scene" aria-hidden="true"></svg>
 </header>
 <div class="water"><ul class="legend" id="legend"></ul><p class="wrap" id="lead" aria-live="polite"></p></div>
 <main class="wrap">
+<section id="atlas"><h2>Le monde en un regard</h2>
+<p class="quiet">Plus un pays est foncé, mieux il est préparé. Touche un pays pour le découvrir.</p>
+<div class="tools"><div class="chips" id="regions" role="group" aria-label="Région"></div>
+<label class="pick">Colorer selon <select id="layer"></select></label></div>
+<div id="map"><svg role="img" aria-label="Carte du monde colorée selon la note de chaque pays. La liste du classement donne les mêmes informations."></svg><div class="tip" hidden></div>
+<div class="zoom"><button type="button" id="zoomIn" aria-label="Zoomer">+</button><button type="button" id="zoomOut" aria-label="Dézoomer">−</button></div></div>
+<ul id="scale"></ul>
+<div id="card" aria-live="polite"></div></section>
 <div class="grid">
 <details id="fears"><summary>Choisir à quoi te préparer</summary>
 <p class="quiet" style="margin-top:8px">Donne à chaque scénario l'importance qu'il a pour toi. Ce ne sont pas des probabilités.</p>
 <div id="sliders"></div><button id="reset" type="button">Revenir aux poids du jour</button></details>
-<div><h2>Les pays où se poser</h2><p class="quiet" id="useless"></p><ol id="ranking"></ol><button id="more" type="button"></button></div>
+<div><h2>Les pays où se poser</h2><p class="quiet" id="useless"></p><input id="search" type="search" placeholder="Chercher un pays" aria-label="Chercher un pays"><p class="quiet" id="filter" hidden></p><ol id="ranking"></ol><button id="more" type="button"></button><p class="quiet" id="unranked"></p></div>
 </div>
 <section><h2>Les nouvelles, au calme</h2><p class="quiet" id="status"></p><div id="news"></div><button id="moreNews" type="button" hidden>Voir toutes les nouvelles</button></section>
 <section class="two">
 <div><h2>Les probabilités publiées</h2><p class="quiet">Relevées telles quelles, hors calcul : événements et horizons diffèrent.</p><div id="probs"></div></div>
 <div><h2>Comment lire tout ça</h2>
-<p>Chaque pays est noté de 1 à 5 sur neuf critères, rangés en quatre catégories. Un scénario donne un poids à chaque catégorie, jamais à un critère : en ajouter un affine l'image sans la déformer.</p>
+<p>Chaque pays est noté de 1 à 5 sur dix critères, rangés en quatre catégories. Un scénario donne un poids à chaque catégorie, jamais à un critère : en ajouter un affine l'image sans la déformer.</p>
 <p><strong>Les notes viennent de données publiques, les seuils et les poids sont des choix.</strong> Le rang plausible montre ce qui se passe si chaque note se trompe d'un point au plus. Si deux pays se recouvrent, leur ordre ne veut pas dire grand-chose.</p>
 <p>La veille ajuste seulement l'importance des scénarios, lentement. Elle ne change jamais la note d'un pays.</p>
 <div id="ideas"></div></div>
@@ -122,6 +150,7 @@ footer{padding:20px 0 44px;background:var(--meadow)}footer p{font-size:1.2rem;ma
 <footer><div class="wrap"><p>Rien de tout cela n'est écrit. Prends ce qui t'aide à choisir, puis va prendre l'air.</p><div class="quiet">Données et code ouverts sur <a href="https://github.com/Dubrzr/where-to-live">GitHub</a>. Ceci n'est pas un conseil d'expatriation.</div></div></footer>
 <script src="model.js"></script>
 <script src="garden.js"></script>
+<script src="map.js"></script>
 <script>
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
@@ -133,11 +162,14 @@ const get = async n => { if (window.PREVIEW) return window.PREVIEW[n]; const r =
 const wide = window.matchMedia("(min-width:860px)");
 
 async function start() {
-  const [countries, scenarios, criteria, categories, news, history] =
-    await Promise.all(["countries", "scenarios", "criteria", "categories", "news", "history"].map(get));
+  const [everyone, scenarios, criteria, categories, news, history, shapes] =
+    await Promise.all(["countries", "scenarios", "criteria", "categories", "news", "history", "map"].map(get));
+  const countries = everyone.filter(c => c.ranked), byId = Object.fromEntries(everyone.map(c => [c.id, c]));
+  const cats = Object.fromEntries(everyone.map(c => [c.id, categoryScores(c, criteria)]));
+  const plain = t => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
   const last = history.at(-1);
   const base = last ? last.weights : Object.fromEntries(scenarios.map(s => [s.id, s.prior]));
-  let weights = { ...base }, all = false;
+  let weights = { ...base }, all = false, region = "Monde", picked = null, order = [], sc = {}, rg = {}, timer = 0;
   const open = new Set(), color = id => `var(--${id})`;
   $("fears").open = wide.matches;
 
@@ -151,6 +183,13 @@ async function start() {
   let width = 0;
   new ResizeObserver(() => { if (innerWidth !== width) { width = innerWidth; paint(); } }).observe(document.body);
   width = innerWidth; paint(); $("scene").getBoundingClientRect();
+
+  // Points forts et points faibles, déduits des notes.
+  function summary(c) {
+    const list = test => criteria.filter(k => test(c.scores[k.id])).map(k => k.name.toLowerCase());
+    const strong = list(n => n === 5), weak = list(n => n === 1);
+    return (strong.length ? `Points forts : ${strong.join(", ")}. ` : "") + (weak.length ? `Points faibles : ${weak.join(", ")}.` : "Aucun point très faible.");
+  }
 
   function detail(c, cat) {
     const cats = el("div", "cats");
@@ -166,7 +205,7 @@ async function start() {
       }
       cats.append(box);
     }
-    return add(el("div", "detail"), el("p", "", c.note), cats);
+    return add(el("div", "detail"), el("p", "", summary(c)), cats);
   }
 
   const outs = {};
@@ -176,24 +215,80 @@ async function start() {
     $("useless").textContent = usable
       ? share("hostile") ? `Une ASI hostile (${share("hostile")} % de tes réglages) ne dépend pas du pays. Le classement porte sur le reste, là où ton choix compte.` : "Le classement suit tes réglages."
       : "Avec ces réglages, aucun pays ne protège mieux qu'un autre. Augmente un autre scénario pour voir où ton choix compte.";
-    $("ranking").hidden = $("more").hidden = !usable;
-    if (!usable) { $("lead").textContent = "Ici, le pays ne change rien."; grow(Object.fromEntries(categories.map(c => [c.id, 1]))); $("legend").querySelectorAll("b").forEach(b => b.textContent = ""); return; }
-    const sc = scores(countries, scenarios, weights, criteria), rg = rankRanges(countries, scenarios, weights, criteria);
-    const order = [...countries].sort((a, b) => sc[b.id] - sc[a.id]);
-    const top = categoryScores(order[0], criteria);
+    $("ranking").hidden = $("search").hidden = !usable;
+    if (!usable) { $("lead").textContent = "Ici, le pays ne change rien."; grow(Object.fromEntries(categories.map(c => [c.id, 1]))); $("legend").querySelectorAll("b").forEach(b => b.textContent = ""); $("more").hidden = true; paintMap(); card(); return; }
+    sc = scores(countries, scenarios, weights, criteria);
+    order = [...countries].sort((a, b) => sc[b.id] - sc[a.id]);
+    const top = cats[order[0].id];
     grow(top);
     categories.forEach((c, i) => { $("legend").children[i].querySelector("b").textContent = num(top[c.id]); });
     $("lead").textContent = `${order[0].name} : le jardin le plus solide avec tes réglages. Notes sur 5.`;
-    $("ranking").replaceChildren(...order.slice(0, all ? undefined : 10).map((c, i) => {
-      const cat = categoryScores(c, criteria), [lo, hi] = rg[c.id];
-      const d = el("details"); d.open = open.has(c.id);
-      const name = add(el("span", "name", c.name), el("small", "", lo === hi ? `rang plausible : ${lo}` : `rang plausible : ${lo} à ${hi}`));
-      add(d, add(el("summary"), el("span", "rank", i + 1), name, mini(cat), el("span", "score", Math.round(sc[c.id]))), detail(c, cat));
-      d.ontoggle = () => d.open ? open.add(c.id) : open.delete(c.id);
+    clearTimeout(timer);
+    timer = setTimeout(() => { rg = rankRanges(countries, scenarios, weights, criteria); list(); }, Object.keys(rg).length ? 220 : 0);
+    list(); paintMap(); card();
+  }
+
+  const range = id => !rg[id] ? "" : rg[id][0] === rg[id][1] ? `rang plausible : ${rg[id][0]}` : `rang plausible : ${rg[id][0]} à ${rg[id][1]}`;
+  function list() {
+    const query = plain($("search").value.trim());
+    const found = order.map((c, i) => [c, i + 1]).filter(([c]) => (region === "Monde" || c.region === region) && plain(c.name).includes(query));
+    $("filter").hidden = region === "Monde";
+    $("filter").textContent = `Région affichée : ${region}. Les rangs sont mondiaux.`;
+    $("ranking").replaceChildren(...found.slice(0, all || query ? undefined : 10).map(([c, rank]) => {
+      const d = el("details"); d.open = open.has(c.id); d.id = "row-" + c.id;
+      const name = add(el("span", "name", c.name), el("small", "", range(c.id)));
+      add(d, add(el("summary"), el("span", "rank", rank), name, mini(cats[c.id]), el("span", "score", Math.round(sc[c.id]))));
+      // Le détail n'est construit qu'à l'ouverture : la liste peut contenir 180 pays.
+      const fillIn = () => { if (d.open && !d.querySelector(".detail")) d.append(detail(c, cats[c.id])); };
+      fillIn();
+      d.ontoggle = () => { d.open ? open.add(c.id) : open.delete(c.id); fillIn(); };
       return add(el("li"), d);
     }));
-    $("more").textContent = all ? "Voir seulement les 10 premiers" : `Voir les ${countries.length} pays`;
+    if (!found.length) {
+      const other = everyone.find(c => !c.ranked && query && plain(c.name).includes(query));
+      $("ranking").append(el("li", "quiet", other ? `${other.name} n'est pas classé : il manque trop de données.` : "Aucun pays trouvé. Vérifie l'orthographe ou choisis « Monde » sur la carte."));
+    }
+    $("more").hidden = !!query || found.length <= 10;
+    $("more").textContent = all ? "Voir seulement les 10 premiers" : `Voir les ${found.length} pays`;
   }
+
+  // ---- Carte
+  const map = WorldMap($("map"), shapes, Object.fromEntries(everyone.map(c => [c.id, c.name])), id => { picked = id; map.pick(id, false); card(); });
+  function paintMap() {
+    const layer = $("layer").value, usable = !$("ranking").hidden;
+    const value = c => !c.ranked || (!layer && !usable) ? null : layer ? cats[c.id][layer] * 20 : sc[c.id];
+    const values = Object.fromEntries(everyone.map(c => [c.id, value(c)]));
+    map.paint(values, layer || !usable ? [] : order.slice(0, 5).map(c => c.id));
+  }
+  function card() {
+    const c = byId[picked];
+    if (!c) return $("card").replaceChildren();
+    const rank = order.indexOf(c) + 1, usable = c.ranked && !$("ranking").hidden;
+    const head = add(el("div", "head"), add(el("h3", "", c.name)), mini(cats[c.id]), el("span", "score", usable ? Math.round(sc[c.id]) : ""));
+    const close = el("button", "", "Fermer"), more = el("button", "", "Voir le détail");
+    close.type = more.type = "button";
+    close.onclick = () => { picked = null; map.pick(null); card(); };
+    more.onclick = () => {
+      $("search").value = c.name; open.add(c.id); list();
+      $("row-" + c.id).scrollIntoView({ behavior: "smooth", block: "center" });
+    };
+    const missing = criteria.filter(k => c.missing.includes(k.id)).map(k => k.name.toLowerCase()).join(", ");
+    const text = c.ranked ? (usable ? `${rank}${rank === 1 ? "er" : "e"} sur ${countries.length}. ` : "") + summary(c) : `Pas de rang : il manque des données (${missing}).`;
+    $("card").replaceChildren(head, el("p", "", text), usable ? add(el("div", "links"), more, close) : close);
+  }
+  $("layer").append(new Option("la note globale", ""), ...categories.map(c => new Option(c.name.toLowerCase(), c.id)));
+  $("layer").onchange = paintMap;
+  $("regions").append(...map.regions.map(name => {
+    const b = el("button", "", name); b.type = "button"; b.setAttribute("aria-pressed", name === region);
+    b.onclick = () => { region = name; all = false; $("search").value = ""; [...$("regions").children].forEach(x => x.setAttribute("aria-pressed", x === b)); map.region(name); list(); };
+    return b;
+  }));
+  $("scale").append(...map.legend.map(([c, text]) => { const i = el("i"); i.style.background = c; return add(el("li"), i, text); }));
+  $("zoomIn").onclick = () => map.zoom(.6);
+  $("zoomOut").onclick = () => map.zoom(1.65);
+  $("search").oninput = list;
+  const others = everyone.filter(c => !c.ranked);
+  $("unranked").textContent = `Sans rang, faute de données : ${others.map(c => c.name).join(", ")}.`;
 
   const inputs = scenarios.map(s => {
     const input = Object.assign(el("input"), { type: "range", min: 0, max: 60, step: 1, value: base[s.id] });
@@ -203,7 +298,7 @@ async function start() {
     return input;
   });
   $("reset").onclick = () => { weights = { ...base }; scenarios.forEach((s, i) => inputs[i].value = base[s.id]); render(); };
-  $("more").onclick = () => { all = !all; render(); };
+  $("more").onclick = () => { all = !all; list(); };
   render();
 
   $("status").textContent = last

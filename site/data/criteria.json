@@ -4,7 +4,7 @@
   "name": "Nourriture et eau",
   "question": "Le pays peut-il nourrir et abreuver sa population sans importations ?",
   "category": "living",
-  "share": 60,
+  "share": 50,
   "basis": "FAO, bilans alimentaires 2022, et Banque mondiale pour l'eau",
   "source": "https://www.fao.org/faostat/en/#data/FBS",
   "rule": "Part des besoins en calories couverte si les échanges s'arrêtent. 200 % donne 5 : le pays tient même si la récolte est divisée par deux. 100 % donne 3. Un point de moins si le pays puise plus de 25 % de son eau renouvelable.",
@@ -12,25 +12,36 @@
  },
  {
   "id": "energy",
-  "name": "Énergie et intrants",
-  "question": "Électricité, carburant, engrais disponibles sur place.",
+  "name": "Énergie",
+  "question": "Le pays produit-il l'énergie qu'il consomme ?",
   "category": "living",
-  "share": 40,
+  "share": 25,
   "basis": "Banque mondiale, importations nettes d'énergie",
   "source": "https://data.worldbank.org/indicator/EG.IMP.CONS.ZS",
   "rule": "Exportateur net : 5. Moins de 25 % importés : 4. Plus de 75 % : 1.",
-  "limit": "Ne voit pas le carburant : un pays peut exporter du charbon et importer tout son diesel. Islande, Bhoutan et Guyana sont estimés avec Our World in Data."
+  "limit": "Quelques pays absents de la Banque mondiale sont estimés avec Our World in Data, et signalés."
+ },
+ {
+  "id": "fuel",
+  "name": "Carburant",
+  "question": "De quoi faire rouler tracteurs et camions sans importations.",
+  "category": "living",
+  "share": 25,
+  "basis": "Our World in Data, production et consommation de pétrole",
+  "source": "https://github.com/owid/energy-data",
+  "rule": "Part du pétrole consommé qui est extraite sur place. Plus de 100 % : 5. Moins de 25 % : 1.",
+  "limit": "Compte le pétrole brut. Un pays sans raffinerie reste dépendant malgré une bonne note."
  },
  {
   "id": "isolation",
   "name": "Isolement",
-  "question": "Distance des conflits probables et difficulté d'invasion.",
+  "question": "Distance des puissances nucléaires et absence de conflit armé.",
   "category": "shelter",
   "share": 50,
-  "basis": "Natural Earth, calcul du projet",
+  "basis": "Natural Earth et UCDP, calcul du projet",
   "source": "https://www.naturalearthdata.com/",
-  "rule": "Distance entre la capitale et l'État doté de l'arme nucléaire le plus proche. Plus de 6 000 km : 5. Moins de 500 km : 1.",
-  "limit": "Un voisin ami compte aussi, car une frappe sur lui a des retombées. Les conflits locaux n'apparaissent pas."
+  "rule": "Distance entre la capitale et l'État doté de l'arme nucléaire le plus proche. Plus de 6 000 km : 5. Moins de 500 km : 1. Conflit armé en cours : 1 point de moins, 2 au-delà de 1 000 morts au combat par an.",
+  "limit": "Un voisin ami compte aussi, car une frappe sur lui a des retombées."
  },
  {
   "id": "cohesion",
@@ -73,7 +84,7 @@
   "share": 30,
   "basis": "Règle du projet, parcs de calcul d'après Epoch AI",
   "source": "https://epoch.ai/data/gpu-clusters",
-  "rule": "On part de 5. Alliance militaire avec les États-Unis : 2 points de moins. Puissance nucléaire : 2 de moins. Dix premiers parcs de calcul IA : 1 de moins.",
+  "rule": "On part de 5. Alliance de défense avec une puissance nucléaire : 2 points de moins. Puissance nucléaire : 2 de moins. Dix premiers parcs de calcul IA : 1 de moins.",
   "limit": "C'est la règle la plus discutable de la grille."
  },
  {

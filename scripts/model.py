@@ -7,6 +7,7 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent.parent / "site" / "data"
 HALF_LIFE_DAYS = 30   # un signal perd la moitié de son poids en 30 jours
 MAX_SHIFT = 0.35      # borne : la veille multiplie un poids par e^-0,35 à e^0,35
+TOP = 20              # pays gardés dans l'historique
 SATURATION = 15       # nombre de jours de signal maximal avant de plafonner
 
 
@@ -74,6 +75,8 @@ def recompute(day):
     scenarios = load("scenarios.json")
     weights = scenario_weights(scenarios, load("news.json"), date.fromisoformat(day))
     history = [h for h in load("history.json") if h["date"] != day]
+    ranked = [c for c in load("countries.json") if c["ranked"]]
+    scores = country_scores(ranked, scenarios, weights, load("criteria.json"))
     history.append({"date": day, "weights": {k: round(v, 2) for k, v in weights.items()},
-                    "scores": country_scores(load("countries.json"), scenarios, weights, load("criteria.json"))})
+                    "scores": dict(sorted(scores.items(), key=lambda x: -x[1])[:TOP])})
     save("history.json", sorted(history, key=lambda h: h["date"]))

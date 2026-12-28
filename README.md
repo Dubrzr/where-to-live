@@ -1,6 +1,6 @@
 # Où vivre face à l'IA avancée ?
 
-Classement ouvert et réglable de 22 pays selon leur résilience aux risques liés à l'AGI et à l'ASI, publié sur GitHub Pages et alimenté par une veille quotidienne.
+Carte et classement ouverts et réglables de 180 pays selon leur résilience aux risques liés à l'AGI et à l'ASI, publié sur GitHub Pages et alimenté par une veille quotidienne.
 
 ## Principe
 
@@ -46,9 +46,14 @@ Python 3.13 et Node (pour un test), sans dépendance à installer.
 
 Police Alegreya Sans sous licence SIL OFL (`site/fonts/LICENSE`).
 
+## Carte
+
+Contours : Natural Earth (domaine public), projection Equal Earth, `site/data/map.json` produit par `scripts/indicators.py`. La Crimée est rattachée à l'Ukraine, conformément à la position de l'ONU.
+
 ## Limites
 
+- Une donnée manquante compte comme la note la plus basse. Au-delà d'une donnée manquante, le pays n'est pas classé.
 - Les notes sont calculées, mais les seuils, les parts des critères et les poids des catégories restent des choix.
-- FAO et Banque mondiale sont lues par les miroirs GitHub d'Open Numbers. Les recettes publiques (FMI) et l'indice cyber (UIT) ont été relevés sur des sites qui les republient, puis recopiés dans le script.
+- FAO et Banque mondiale sont lues par les miroirs GitHub d'Open Numbers. L'indice cyber (UIT) a été relevé sur un site qui le republie (`scripts/cyber_2024.json`).
 - La sélection des articles dépend des recherches de Claude, un modèle d'Anthropic, y compris quand un article parle d'Anthropic.
 - Aucun pays ne protège d'une ASI hostile.
