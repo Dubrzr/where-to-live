@@ -148,16 +148,18 @@ footer{padding:20px 0 44px;background:var(--meadow)}footer p{font-size:1.2rem;ma
 </main>
 <svg id="meadow" aria-hidden="true"></svg>
 <footer><div class="wrap"><p>Rien de tout cela n'est écrit. Prends ce qui t'aide à choisir, puis va prendre l'air.</p><div class="quiet">Données et code ouverts sur <a href="https://github.com/Dubrzr/where-to-live">GitHub</a>. Ceci n'est pas un conseil d'expatriation.</div></div></footer>
-<script src="model.js"></script>
-<script src="garden.js"></script>
-<script src="map.js"></script>
+<script src="model.js?v=dev"></script>
+<script src="garden.js?v=dev"></script>
+<script src="map.js?v=dev"></script>
 <script>
+// « dev » est remplacé à chaque publication : page, scripts et données restent de la même version.
+const VERSION = "dev";
 const $ = id => document.getElementById(id);
 const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
 const add = (p, ...k) => (p.append(...k), p);
 const num = (n, d = 1) => n.toLocaleString("fr-FR", { minimumFractionDigits: d, maximumFractionDigits: d });
 const day = d => new Date(d + "T12:00:00").toLocaleDateString("fr-FR", { day: "numeric", month: "long", year: "numeric" });
-const get = async n => { if (window.PREVIEW) return window.PREVIEW[n]; const r = await fetch(`data/${n}.json`); if (!r.ok) throw Error(n); return r.json(); };
+const get = async n => { if (window.PREVIEW) return window.PREVIEW[n]; const r = await fetch(`data/${n}.json?v=${VERSION}`); if (!r.ok) throw Error(n); return r.json(); };
 
 const wide = window.matchMedia("(min-width:860px)");
 
@@ -327,5 +329,10 @@ async function start() {
     }));
   }));
 }
-start().catch(() => { $("lead").textContent = "Impossible de charger les données. Recharge la page."; });
+start().catch(error => {
+  console.error(error);
+  // Un vieux fichier en cache peut casser la page : on la recharge une fois à neuf.
+  if (!location.search.includes("neuf=")) location.replace(location.pathname + "?neuf=" + Date.now());
+  else $("lead").textContent = "Impossible de charger les données. Vérifie ta connexion, puis réessaie dans quelques minutes.";
+});
 </script></body></html>
