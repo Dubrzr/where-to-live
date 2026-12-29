@@ -1,5 +1,39 @@
 [
  {
+  "analyzed": "2026-12-29",
+  "source": "TechCrunch",
+  "title": "Asia-Pacific ends 2026 on high cyber alert",
+  "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert",
+  "published": "2026-12-27",
+  "summary": "En Chine, plus de 50 sociétés de paiement auraient subi pendant la semaine de Noël des attaques assistées par IA, avec des virements frauduleux. Le nom des outils d'IA utilisés n'est pas connu, et le rôle de l'IA reste à confirmer dans d'autres attaques de la région.",
+  "signals": [
+   {
+    "scenario": "infra",
+    "direction": 1,
+    "quote": "More than 50 third-party payment firms in China were reportedly hit by AI-assisted cyberattacks"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2026-12-29",
+  "source": "The Currency Analytics",
+  "title": "Most AI-Exposed Job Losses Predated ChatGPT, Study Finds",
+  "url": "https://thecurrencyanalytics.com/technology/ai-exposed-jobs-decline-predated-chatgpt-launch-316916",
+  "published": "2026-12-28",
+  "summary": "Aux États-Unis, l'essentiel du recul de l'emploi des jeunes dans les métiers exposés à l'IA daterait d'avant 2023, sans accélération nette après ChatGPT. Reprise d'une étude d'un seul auteur, non relue par des pairs et aux marges d'erreur larges.",
+  "signals": [
+   {
+    "scenario": "socio",
+    "direction": -1,
+    "quote": "most AI-exposed occupations had already taken place by 2022"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
   "analyzed": "2026-12-28",
   "source": "The Hacker News",
   "title": "FBI Warns Hackers Are Using Autonomous AI to Attack Government and Critical Infrastructure",
