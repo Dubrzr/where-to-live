@@ -1,5 +1,39 @@
 [
  {
+  "analyzed": "2026-12-30",
+  "source": "American Enterprise Institute",
+  "title": "China & Taiwan Update, December 29, 2026",
+  "url": "https://www.aei.org/commentary/china-taiwan-update-december-29-2026/",
+  "published": "2026-12-29",
+  "summary": "Du 23 au 26 décembre, la Chine a mené à l'est de Taïwan une deuxième opération de contrôle du trafic maritime et affirme avoir inspecté 205 navires. La nature de ces inspections n'est pas établie, et le lien avec un futur blocus est une lecture des analystes.",
+  "signals": [
+   {
+    "scenario": "conflict",
+    "direction": 1,
+    "quote": "special maritime traffic law enforcement operation"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2026-12-30",
+  "source": "Daily Caller",
+  "title": "AI Shutting Young Workers Out Of Some Tech Jobs Before They Get Their Start",
+  "url": "https://dailycaller.com/2026/12/29/ai-is-shutting-young-workers-out-of-some-tech-jobs-before-they-get-their-start/",
+  "published": "2026-12-29",
+  "summary": "Dans de grandes entreprises, l'adoption de GitHub Copilot aurait réduit d'environ 40 % les embauches de développeurs débutants, sans hausse des départs ni baisse visible des effectifs techniques. Reprise d'un document de travail de novembre, limité à de grands groupes très équipés.",
+  "signals": [
+   {
+    "scenario": "socio",
+    "direction": 1,
+    "quote": "cut hiring of junior software engineers by roughly 40%"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
   "analyzed": "2026-12-29",
   "source": "TechCrunch",
   "title": "Asia-Pacific ends 2026 on high cyber alert",
