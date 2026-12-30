@@ -14,7 +14,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "inaccessible"
  },
  {
   "analyzed": "2026-12-30",
@@ -31,7 +32,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  },
  {
   "analyzed": "2026-12-29",
