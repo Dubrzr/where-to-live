@@ -1,5 +1,22 @@
 [
  {
+  "analyzed": "2026-12-31",
+  "source": "Legis1",
+  "title": "No Widespread AI Layoffs, But Some Sectors Show Hiring Dips",
+  "url": "https://legis1.com/news/ai-layoffs-crs-no-widespread-but-some-sectors",
+  "published": "2026-12-30",
+  "summary": "Le service de recherche du Congrès américain ne trouve pas de trace de licenciements massifs dus à l'IA, et le taux de licenciement reste stable depuis 2021. Des études externes relient toutefois l'IA à une baisse des embauches dans certains métiers, dont les développeurs débutants.",
+  "signals": [
+   {
+    "scenario": "socio",
+    "direction": -1,
+    "quote": "it found no evidence of widespread layoffs"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
   "analyzed": "2026-12-30",
   "source": "American Enterprise Institute",
   "title": "China & Taiwan Update, December 29, 2026",
