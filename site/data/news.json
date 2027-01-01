@@ -1,5 +1,22 @@
 [
  {
+  "analyzed": "2027-01-01",
+  "source": "Security Boulevard",
+  "title": "Daily OT Security News: December 31, 2026",
+  "url": "https://securityboulevard.com/2026/12/daily-ot-security-news-december-31-2026/",
+  "published": "2026-12-31",
+  "summary": "Des incidents chez deux prestataires américains ont coupé la facturation et le paiement en ligne de services municipaux dans plusieurs États, sans effet signalé sur la distribution d'eau ni rôle établi de l'IA.",
+  "signals": [
+   {
+    "scenario": "infra",
+    "direction": 1,
+    "quote": "Municipal utility billing and payment services in several states have been disrupted."
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
   "analyzed": "2026-12-31",
   "source": "Legis1",
   "title": "No Widespread AI Layoffs, But Some Sectors Show Hiring Dips",
