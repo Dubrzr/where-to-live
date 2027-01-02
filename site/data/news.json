@@ -14,7 +14,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": ""
+  "criterion_idea": "",
+  "check": "ok"
  },
  {
   "analyzed": "2027-01-02",
@@ -31,7 +32,8 @@
    }
   ],
   "probabilities": [],
-  "criterion_idea": "Encadrement légal de la surveillance par l'IA (catégorie society)"
+  "criterion_idea": "Encadrement légal de la surveillance par l'IA (catégorie society)",
+  "check": "inaccessible"
  },
  {
   "analyzed": "2027-01-01",
