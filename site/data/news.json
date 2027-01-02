@@ -1,5 +1,39 @@
 [
  {
+  "analyzed": "2027-01-02",
+  "source": "The National",
+  "title": "Europe fears cold winter of Iranian cyber attacks on energy networks",
+  "url": "https://thenationalnews.com/news/europe/2027/01/01/europe-faces-cold-winter-of-iranian-cyber-attacks",
+  "published": "2027-01-01",
+  "summary": "Un rapport recense au moins 88 entreprises européennes de l'énergie et fournisseurs cités par des groupes de rançon, et 22 offres d'accès à des réseaux du secteur. Rien ne montre que l'Iran ait exploité ces accès, et aucun rôle de l'IA n'est établi.",
+  "signals": [
+   {
+    "scenario": "infra",
+    "direction": 1,
+    "quote": "at least 88 European energy companies and suppliers named by ransomware and extortion gangs"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": ""
+ },
+ {
+  "analyzed": "2027-01-02",
+  "source": "The Defiant",
+  "title": "California's AI Workplace Surveillance Limits Take Effect",
+  "url": "https://thedefiant.io/frontier/regulation/california-s-ai-workplace-surveillance-limits-take-effect",
+  "published": "2027-01-01",
+  "summary": "Depuis le 1er janvier, la Californie limite l'usage par les employeurs d'outils d'IA qui déduisent les émotions des salariés ou collectent leurs données neuronales. Portée modeste : 500 dollars au plus par infraction, et ni candidats ni indépendants expressément couverts.",
+  "signals": [
+   {
+    "scenario": "socio",
+    "direction": -1,
+    "quote": "The restrictions cover employees of private businesses and state and local public employers"
+   }
+  ],
+  "probabilities": [],
+  "criterion_idea": "Encadrement légal de la surveillance par l'IA (catégorie society)"
+ },
+ {
   "analyzed": "2027-01-01",
   "source": "Security Boulevard",
   "title": "Daily OT Security News: December 31, 2026",
